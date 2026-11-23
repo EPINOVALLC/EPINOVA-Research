@@ -226,6 +226,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Policy Briefs
 
+- **EPINOVA-PB-2026-079** (2026-11-23)  
+  **Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power**  
+  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
+  DOI: [10.67037/epinova.pb.2026.079](https://doi.org/10.67037/epinova.pb.2026.079)  
+  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-79/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-79)  
+  Source PDF: [`Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-79/Beyond%20SpaceX%20The%20Philippines%20and%20the%20Networked%20Restructuring%20of%20Indo-Pacific%20Strategic%20Power.pdf)
+
 - **EPINOVA-PB-2026-078** (2026-11-16)  
   **AI in China's Higher Education: From National Strategy to Educational Value: Faculty Development, Disciplinary Implementation, and the Evidence Needed to Assess Learning**  
   Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
@@ -253,13 +260,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.pb.2026.075](https://doi.org/10.67037/epinova.pb.2026.075)  
   Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-75/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-75)  
   Source PDF: [`The Reconfiguration of War Power Cross-Theater Coupling, Strategic Capacity, and Asymmetric War Termination.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-75/The%20Reconfiguration%20of%20War%20Power%20Cross-Theater%20Coupling%2C%20Strategic%20Capacity%2C%20and%20Asymmetric%20War%20Termination.pdf)
-
-- **EPINOVA-PB-2026-074** (2026-10-19)  
-  **South Korea’s AI Power Under Uneven Interdependence: Semiconductor Depth, National Conversion, and the KIC Model-Selection Case**  
-  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
-  DOI: [10.67037/epinova.pb.2026.074](https://doi.org/10.67037/epinova.pb.2026.074)  
-  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-74/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-74)  
-  Source PDF: [`South Korea’s AI Power under Uneven Interdependence Semiconductor Depth, National Conversion, and the KIC Model-Selection Case.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-74/South%20Korea%E2%80%99s%20AI%20Power%20under%20Uneven%20Interdependence%20Semiconductor%20Depth%2C%20National%20Conversion%2C%20and%20the%20KIC%20Model-Selection%20Case.pdf)
 
 ---
 

@@ -1,13 +1,7 @@
-Articles/undated_who-gets-to-define-legitimate-ai-use/article.html
-Articles/undated_who-gets-to-define-legitimate-ai-use/article.md
-Articles/undated_who-gets-to-define-legitimate-ai-use/article.txt
-Articles/undated_who-gets-to-define-legitimate-ai-use/assets/image-001.jpg
-Articles/undated_who-gets-to-define-legitimate-ai-use/metadata.json
-docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.html
-docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.md
-docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.txt
-docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/assets/image-001.jpg
-docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/metadata.json
+Policy Brief/2026/EPINOVA–2026–PB-79/Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf
+Policy Brief/2026/EPINOVA–2026–PB-79/metadata.json
+docs/epinova-pb-2026-079/index.html
+docs/files/epinova-pb-2026-079/Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf
 .gitignore
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.html
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.md
@@ -653,6 +647,11 @@ Articles/undated_the-limits-of-americas-political-reset/article.md
 Articles/undated_the-limits-of-americas-political-reset/article.txt
 Articles/undated_the-limits-of-americas-political-reset/assets/image-001.jpg
 Articles/undated_the-limits-of-americas-political-reset/metadata.json
+Articles/undated_who-gets-to-define-legitimate-ai-use/article.html
+Articles/undated_who-gets-to-define-legitimate-ai-use/article.md
+Articles/undated_who-gets-to-define-legitimate-ai-use/article.txt
+Articles/undated_who-gets-to-define-legitimate-ai-use/assets/image-001.jpg
+Articles/undated_who-gets-to-define-legitimate-ai-use/metadata.json
 Book/EPINOVA-BK-2026-001/ChatGPT Image 2026年9月10日 04_19_37.png
 Book/EPINOVA-BK-2026-001/ChatGPT Image 2026年9月10日 04_39_18.png
 Book/EPINOVA-BK-2026-001/cover.pdf
@@ -1563,6 +1562,11 @@ docs/articles/archive/undated_the-limits-of-americas-political-reset/article.md
 docs/articles/archive/undated_the-limits-of-americas-political-reset/article.txt
 docs/articles/archive/undated_the-limits-of-americas-political-reset/assets/image-001.jpg
 docs/articles/archive/undated_the-limits-of-americas-political-reset/metadata.json
+docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.html
+docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.md
+docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/article.txt
+docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/assets/image-001.jpg
+docs/articles/archive/undated_who-gets-to-define-legitimate-ai-use/metadata.json
 docs/articles/index.html
 docs/assets/global-ai-governance-logo.png
 docs/books/index.html

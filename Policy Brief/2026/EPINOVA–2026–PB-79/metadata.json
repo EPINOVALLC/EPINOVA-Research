@@ -1,0 +1,517 @@
+{
+  "epinova_id": "EPINOVA-PB-2026-079",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Policy Brief",
+  "category": "policy-briefs",
+  "publication_series": "EPINOVA Policy Brief Series",
+  "series_code": "PB",
+  "series_number": "2026-079",
+  "title": "Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power",
+  "subtitle": "",
+  "full_title": "Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power",
+  "title_normalized": "beyond spacex the philippines and the networked restructuring of indo pacific strategic power",
+  "publication_date": "2026-11-23",
+  "version": "v1.0",
+  "language": "en",
+  "status": "Published",
+  "visibility": "Public",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232"
+    }
+  ],
+  "contributors": [],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.pb.2026.079",
+  "landing_page": "https://publications.epinova.org/epinova-pb-2026-079/",
+  "official_page": "https://epinova.org/policy-brief-1",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–2026–PB–79",
+      "scheme": "EPINOVA publication number",
+      "description": "Identifier printed on PDF cover"
+    },
+    {
+      "identifier": "Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf",
+      "scheme": "Source PDF filename"
+    }
+  ],
+  "description": "This policy brief examines reports of SpaceX interest in Philippine islands within the wider evolution of space, connectivity, digital infrastructure, and security cooperation in the Indo-Pacific. Drawing on official records, corporate disclosures, geographic screening, and contemporary reporting, it distinguishes unverified property claims from documented agreements and actual services. The analysis compares regional functions in Mindanao, Cagayan, Palawan, and surrounding corridors, and applies the Node, Boundary, Network, and System (NBNS) framework to assess access rights, operational control, network connections, and strategic agency. It finds expanding institutional options and selected operational interfaces, including Starlink use during a military exercise, but no verified Musk-linked island project, unified infrastructure network, or measured system-wide shift in strategic power.",
+  "short_description": "This policy brief investigates reported SpaceX activity in the Philippines and the wider development of Indo-Pacific infrastructure and security networks. Applying the NBNS framework, it distinguishes unverified island claims from documented cooperation and operational connectivity. It argues that strategic power depends on authorized access, functional control, resilience, and substitutable connections, not geographic proximity or ownership alone.",
+  "abstract": "This policy brief examines how reported SpaceX interest in Philippine islands relates to the broader restructuring of strategic power in the Indo-Pacific. Drawing on government documents, corporate filings, contemporary reporting, legal texts, and geographic evidence available through November 22, 2026, it distinguishes unverified island-development claims from documented space, communications, digital infrastructure, and defense cooperation. The study assesses regional functions in eastern Mindanao, Cagayan, Palawan, and other Philippine locations without treating them as confirmed SpaceX sites. It compares commercial and public initiatives involving SpaceX, Astranis, the Philippine Space Agency, and partners in the United States, Japan, and Australia. Applying the Node, Boundary, Network, and System (NBNS) approach, it separates geographic proximity, legal authorization, actual operational service, and measured system-level consequences. The evidence supports expanding institutional arrangements and selected functional connections, including Starlink integration into Balikatan 2025 communications, but does not establish a specific Musk-linked island property, common command over these projects, or a quantified redistribution of regional strategic power. The brief argues that effective strategic agency depends on verified access rights, permitted uses, operational control, resilience, and substitutable network links rather than geographic ownership or announced infrastructure alone. Its regional estimates and network classifications are conditional and not engineering certifications or predictions.",
+  "keywords": [
+    "Philippines",
+    "SpaceX",
+    "Elon Musk",
+    "Starlink",
+    "Indo-Pacific strategic power",
+    "networked power",
+    "Node–Boundary–Network–System",
+    "NBNS",
+    "infrastructure governance",
+    "strategic autonomy",
+    "boundary control",
+    "network connectivity",
+    "space launch infrastructure",
+    "Philippine Space Agency",
+    "Lal-lo",
+    "Cagayan",
+    "Mati",
+    "Davao Oriental",
+    "Palawan",
+    "Balabac",
+    "South China Sea",
+    "Luzon Strait",
+    "Enhanced Defense Cooperation Agreement",
+    "EDCA",
+    "commercial satellite communications",
+    "Balikatan 2025",
+    "Astranis",
+    "submarine cables",
+    "Silangan cable feasibility",
+    "AI infrastructure",
+    "regional security",
+    "geographic screening",
+    "evidence grading"
+  ],
+  "subjects": [
+    "Indo-Pacific geopolitics",
+    "International security",
+    "Strategic studies",
+    "Infrastructure and networks",
+    "Space policy",
+    "Telecommunications policy",
+    "Philippine foreign and security policy",
+    "Maritime security",
+    "AI and digital infrastructure",
+    "Investment governance",
+    "National sovereignty",
+    "Military and civilian technology interfaces",
+    "Evidence-based policy assessment"
+  ],
+  "dates": [
+    {
+      "date": "2026-11-23",
+      "date_type": "Issued",
+      "description": "Publication date printed on the PDF cover (November 23, 2026)"
+    },
+    {
+      "date": "2026-11-22",
+      "date_type": "Evidence cutoff",
+      "description": "Public information reviewed through November 22, 2026, as stated in Analytical Scope and Evidence Rules; no specific cutoff time provided"
+    },
+    {
+      "date": "2026-11-22",
+      "date_type": "Metadata generated",
+      "description": "Local metadata prepared from the supplied PDF after author-reported Crossref registration confirmation; printed issue date is November 23, 2026"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "The supplied PB-79 PDF does not specify a Creative Commons or other reuse license. No license was inferred from other publications."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full-text PDF of the policy brief",
+      "pages": 22
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "Policy Brief/2026/EPINOVA–2026–PB-79",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Expected publication directory only; no upload, deployed page, or GitHub repository file state was independently verified. The landing-page generator resolves files[].filename adjacent to metadata.json."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Policy Brief Series on AI Governance, Strategic Competition, Geopolitics, and Emerging Security",
+    "series_code": "PB",
+    "series_number": "2026-079"
+  },
+  "methodology": {
+    "framework_name": "Node–Boundary–Network–System (NBNS) evidence-conditioned strategic network assessment",
+    "research_design": "Qualitative documentary and comparative policy analysis, functional geographic screening, rival-hypothesis falsification tests, eight evidence tables, three numbered figures, and two contrasting NBNS microcases; no parcel-level site verification, engineering certification, causal identification, probability ranking, or measured system-level impact.",
+    "source_basis": "Philippine and partner-government statements and agency records, legal texts, U.S. SEC corporate disclosures, USTDA project announcements, news reporting, public geographic records, and one explicitly low-tier social-media lead, available through November 22, 2026.",
+    "geographic_scope": [
+      "Philippines",
+      "Mati and Davao Oriental / eastern Mindanao",
+      "Lal-lo and Cagayan / Luzon Strait",
+      "Balabac and Palawan",
+      "Basilan, Sulu and Tawi-Tawi",
+      "Linapacan (unverified comparison)",
+      "New Clark City (mainland comparator)",
+      "Indo-Pacific and South China Sea strategic networks"
+    ],
+    "evidence_tiers": {
+      "E1": "Primary official documents, filings, and legal or agency records",
+      "E2": "Attributable official statements, which do not independently verify claims relayed",
+      "E3": "Corroborated reporting",
+      "E4": "Unverified second-hand or social-media leads",
+      "I": "Author-derived inference, separate from source-tier evidence"
+    },
+    "connection_levels": {
+      "L0": "Geographic proximity or parallel activity without a demonstrated connecting interface",
+      "L1": "Documented actor-specific authorization or agreement linking a specified potential function",
+      "L2": "Observed operating service, information transfer, or other actual authorized function",
+      "L3": "Measured system-level effect against a dated baseline or credible comparator"
+    },
+    "primary_comparisons": [
+      "SpaceX launch studies versus other business or independent property explanations",
+      "Mati / Davao Oriental versus Lal-lo / Cagayan and Balabac / Palawan",
+      "Commercial satellite service versus military exercise authorization",
+      "L1 submarine cable feasibility agreements versus commissioned infrastructure",
+      "Balikatan 2025 L2 communications use versus Lal-lo co-location without a demonstrated inter-program link"
+    ],
+    "evidence_cutoff": "2026-11-22",
+    "qualification": "The reported island development is unconfirmed at parcel level, future launch plans are not approved orbital sites, co-location does not establish a common network, and no studied case demonstrates an L3 measured strategic-power outcome."
+  },
+  "ctcc_evidence_gates": [],
+  "propositions": [],
+  "case_evidence_stages": [],
+  "energy_buffer_measurements": [],
+  "scenario_matrix": null,
+  "key_findings": [
+    "The ambassador’s November 19 remark about one or two islands is a documented second-hand statement, not verified land title, lease, construction, or a SpaceX-owned military base.",
+    "The November 20 remarks concern launch-site exploration; President Marcos characterized talks as preliminary, with no concrete island arrangement established in the reviewed record.",
+    "Eastern Mindanao / Mati is a historical regional launch-research lead, not an identified SpaceX parcel or approved orbital launch site.",
+    "Lal-lo / Cagayan has documented but separate civilian sounding-rocket and EDCA contexts; proximity does not prove project integration.",
+    "Balabac / Palawan is a maritime and defense-access comparator, not a verified Musk-linked property.",
+    "A low-tier anonymous Linapacan claim is included for geographic comparison, not confirmation of an island project.",
+    "Philippine commercial, space, digital, energy, and security programs involve multiple providers and partner governments; SpaceX is not synonymous with the whole regional network.",
+    "The U.S. Navy documented Starlink integrated with exercise communications in Balikatan 2025, supporting an L2 operational interface but not L3 measured system effect.",
+    "The Silangan subsea connectivity proposal has a funded feasibility-stage L1 relationship, not verified construction or completed service.",
+    "The NBNS framework requires distinct evidence of legal and operational boundaries, functional connections, and measured baseline-relative systemic outcomes.",
+    "The reviewed evidence shows evolving institutional options and some actual service links but no unified command structure or measured redistribution of Indo-Pacific strategic power."
+  ],
+  "policy_recommendations": [
+    "Philippine regulators should distinguish actual title or registered lease, foreign-investment approval, environmental permissions, sector permits, and defense-use authorization before describing an island acquisition.",
+    "Civil-space and telecommunications authorities should document the licensed function, project stage, environmental conditions, and service-continuity responsibilities for each specific proposal.",
+    "For civilian satellite services used in defense contexts, audit permissible use, data custody, service coverage, termination rights, and workable alternatives without disclosing sensitive operations.",
+    "Corporate and host-country disclosure should distinguish early site inquiry, lease option, binding contract, authorized capital expenditure, and commissioned capacity.",
+    "Infrastructure analysts should classify grants and feasibility studies separately from delivered equipment, operating services, or realized investment.",
+    "Independent researchers should maintain an actor–facility–right–function–time ledger and only assert system-level power changes when accompanied by measurement against a baseline."
+  ],
+  "decision_triggers": [
+    {
+      "question": "Has a Musk-linked entity actually acquired or leased a Philippine island?",
+      "required_evidence": "Named parcel, legally identified titleholder or lessee, registry or contract evidence, permitted use, and traceable dates."
+    },
+    {
+      "question": "Has SpaceX advanced beyond exploratory launch-site interest?",
+      "required_evidence": "Dated company or regulator submissions, site selection, access rights, environmental and aviation authorizations, and a verified project stage."
+    },
+    {
+      "question": "Has a civilian space or telecom project become an operating capability?",
+      "required_evidence": "Completed installation or commissioning, appropriate permissions, observed service flow, and continuity conditions."
+    },
+    {
+      "question": "Do projects sharing an airport or region function as one network?",
+      "required_evidence": "Actor-specific common authorization or agreement plus an actual documented traffic, data, logistics, or service connection, not co-location alone."
+    },
+    {
+      "question": "Has a proposed submarine cable or satellite opportunity become a realized investment and functioning asset?",
+      "required_evidence": "Executed financing and contracts, verified deployment or construction, acceptance, and actual active service; distinguish studies and commercial offers."
+    },
+    {
+      "question": "Has a regional network change produced an L3 strategic benefit?",
+      "required_evidence": "Dated baseline, comparable measured resilience or response performance, route substitution, or clearly attributable change in usable decision rights."
+    },
+    {
+      "question": "Does supplier diversity provide strategic autonomy in a crisis?",
+      "required_evidence": "Tested independent substitution, contractual control and termination provisions, continuity drills, and measurable restoration performance."
+    }
+  ],
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/policy-brief-1",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Policy Brief Series"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.pb.2026.073",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "ASEAN in the Emerging AI Power Order (Wu, 2026a)"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.wp.t.2026.01",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "Beyond Centrality: Conditional Connectivity and Boundary Control in Interdependent Networks (Wu, 2026b)"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.wp.f.2026.012",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "The Decoupling of Geographic and Strategic Distance (Wu, 2026c)"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.pb.2026.070",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "Japan’s Rising Strategic Value (Wu, 2026d)"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.pb.2026.065",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "Operational Control versus Systemic Connectivity (Wu, 2026e)"
+    },
+    {
+      "relation": "References",
+      "identifier": "10.67037/epinova.wp.t.2026.002",
+      "scheme": "DOI",
+      "resource_type": "EPINOVA publication",
+      "description": "Two Structures of AI Power (Wu, 2026f)"
+    }
+  ],
+  "references": [
+    "ABS-CBN News. (2026, November 19). Elon Musk ‘very interested’ in PH, developing ‘one or two islands’—envoy. https://www.abs-cbn.com/news/nation/2026/11/19/elon-musk-very-interested-in-ph-developing-one-or-two-islands-envoy-1009",
+    "Alama, R. I. (2023, April 19). Mati eyed as site of space port. Philippine Information Agency. https://mirror.pia.gov.ph/news/2023/04/19/mati-eyed-as-site-of-space-port",
+    "armond24. (2026, November 20). I visited Linapacan Palawan once with a friend who owns an island resort somewhere around there and pointed me to [Comment on the online forum post “I just feel like it’s big news.”]. Reddit. https://www.reddit.com/r/pinoy/comments/1y0tey4/i_just_feel_like_its_big_news/",
+    "Association of Southeast Asian Nations. (2019, June 23). ASEAN outlook on the Indo-Pacific. https://asean.org/wp-content/uploads/2021/01/ASEAN-Outlook-on-the-Indo-Pacific_FINAL_22062019.pdf",
+    "Association of Southeast Asian Nations. (2026, November 15). ASEAN leaders’ declaration on the advancement of space science, technology and innovation cooperation. https://asean.org/wp-content/uploads/2026/11/ASEAN-Declaration-on-Space-Cooperation.pdf",
+    "Cinco, T. A., de Guzman, R. G., Ortiz, A. M. D., Delfino, R. J. P., Lasco, R. D., Hilario, F. D., Juanillo, E. L., Barba, R., & Ares, E. D. (2016). Observed trends and impacts of tropical cyclones in the Philippines. International Journal of Climatology, 36(14), 4638–4650. https://doi.org/10.1002/joc.4659",
+    "Dava, B. (2026, November 11). PH-US-Japan-Australia defense coordination mechanism already operating. ABS-CBN News. https://www.abs-cbn.com/news/nation/2026/11/11/ph-us-japan-australia-defense-coordination-mechanism-already-operating-2221",
+    "Desiderio, L. (2025, February 13). Musk’s SpaceX eyes launchpad in Mindanao. The Philippine Star. https://www.philstar.com/business/2025/02/13/2421143/musks-spacex-eyes-launchpad-mindanao",
+    "Esguerra, D. J. (2026, November 20). PH exploring launch site venture with SpaceX—Marcos. Philippine News Agency. https://www.pna.gov.ph/article/ph-exploring-launch-site-venture-with-spacex-marcos",
+    "Japan International Cooperation Agency. (2026, June 16). JICA and DOST collaborate to advance an AI-ready national data platform for disaster risk analytics. https://www.jica.go.jp/english/about/dx/information/2026/1582491_72540.html",
+    "Manila Bulletin. (2025, July 5). PhilSA eyes Philippines as strategic space gateway, pushes for spaceport via PPP. https://ppp.gov.ph/in_the_news/philsa-eyes-philippines-as-strategic-space-gateway-pushes-for-spaceport-via-ppp/",
+    "Ministry of Defense of Japan. (2026a, October 28). Japan–Philippines defense ministerial joint press statement. https://www.mod.go.jp/en/article/2026/10/be6559883d95cd90fa6b2446b99b206cf7a33dd8.html",
+    "Ministry of Defense of Japan. (2026b, November 10). Joint statement on the meeting of defense ministers from Australia, Japan, the Philippines, and the United States. https://www.mod.go.jp/en/article/2026/11/e52df2477bcd20e95b37f73f95781be40c3f86aa.html",
+    "Ministry of Foreign Affairs of Japan. (2026, November 9). Signing and exchanging of notes for official security assistance (OSA) FY2026 project to the Republic of the Philippines. https://www.mofa.go.jp/press/release/pressite_000001_02832.html",
+    "Ministry of Foreign Affairs of the People’s Republic of China. (2026, July 12). Statement on certain countries’ playing up of the “South China Sea arbitration award” 10 years after its issuance. https://www.mfa.gov.cn/mfa_eng/xw/wjbxw/202607/t20260712_11980357.html",
+    "Permanent Court of Arbitration. (2016, July 12). Press release on the South China Sea arbitration award (Republic of the Philippines v. People’s Republic of China), PCA Case No. 2013-19. https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Press-Release-No-11-English.pdf",
+    "Philippine Atmospheric, Geophysical and Astronomical Services Administration. (n.d.). Climate of the Philippines. https://pagasa.dost.gov.ph/information/climate-philippines",
+    "Philippine Institute of Volcanology and Seismology. (2025, October 10). Primer on the 10 October 2025 magnitude (Mw) 7.4 offshore Davao Oriental earthquake. https://www.phivolcs.dost.gov.ph/primer-on-the-10-october-2025-magnitude-mw-7-4-offshore-davao-oriental-earthquake/",
+    "Philippine Space Agency. (2022, December 9). PhilSA to refuel launch of homegrown TALA hybrid rocket. https://philsa.gov.ph/news/philsa-to-refuel-launch-of-homegrown-tala-hybrid-rocket/",
+    "Philippine Space Agency. (2023, May 22). First PH-developed high-power hybrid rocket, launched. https://philsa.gov.ph/news/first-ph-developed-high-power-hybrid-rocket-launched/",
+    "Philippine Space Agency. (2026a, June 2). Philippines and Japan sign joint declaration to continue decades of space cooperation. https://philsa.gov.ph/news/philippines-and-japan-sign-joint-declaration-to-continue-decades-of-space-cooperation/",
+    "Philippine Space Agency. (2026b, June 4). President Marcos Jr. convenes Philippine Space Council, approves programs on satellite development and key space initiatives. https://philsa.gov.ph/news/president-marcos-jr-convenes-philippine-space-council-approves-programs-on-satellite-development-and-key-space-initiatives/",
+    "Philippine Space Agency. (2026c, July 28). First liquid-fueled sounding rocket launch from Philippine soil, highlighted in SONA. https://philsa.gov.ph/news/first-liquid-fueled-sounding-rocket-launch-from-philippine-soil-highlighted-in-sona/",
+    "Philippine Space Agency. (2026d, November 4). PhilSA engineers complete rocket training ahead of 2027 demonstration launch. https://philsa.gov.ph/news/philsa-engineers-complete-rocket-training-ahead-of-2027-demonstration-launch/",
+    "Presidential Communications Office. (2023, April 3). Palace: 4 additional EDCA sites to boost PH humanitarian, relief operations in disasters. https://pco.gov.ph/news_releases/palace-4-additional-edca-sites-to-boost-ph-humanitarian-relief-operations-in-disasters/",
+    "Prime Minister of Australia. (2026, November 16). Kasandigan: Philippines–Australia leaders’ statement on expanded security and defense cooperation. https://www.pm.gov.au/media/kasandigan-philippines-australia-leaders-statement-expanded-security-and-defense-cooperation",
+    "Republic of the Philippines. (1987). Constitution of the Republic of the Philippines, Article XII, Section 7. https://lawphil.net/consti/cons1987.html",
+    "Republic of the Philippines. (2018, June 22). Republic Act No. 11038: Expanded National Integrated Protected Areas System Act of 2018. https://lawphil.net/statutes/repacts/ra2018/ra_11038_2018.html",
+    "Republic of the Philippines. (2019, August 8). Republic Act No. 11363: Philippine Space Act. https://lawphil.net/statutes/repacts/ra2019/ra_11363_2019.html",
+    "Republic of the Philippines. (2022, March 21). Republic Act No. 11659: An act amending the Public Service Act. https://lawphil.net/statutes/repacts/ra2022/ra_11659_2022.html",
+    "Republic of the Philippines. (2025, September 3). Republic Act No. 12252: An act liberalizing the lease of private lands by foreign investors. https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html",
+    "Space Exploration Technologies Corp. (2026, October 22). Quarterly report for the period ended September 30, 2026 (Form 10-Q). U.S. Securities and Exchange Commission. https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "Transporte, L. (2026, November 20). Ready for liftoff? Elon Musk’s SpaceX scouts PH for possible rocket launch site. POLITIKO. https://politiko.com.ph/ready-for-liftoff-elon-musks-spacex-scouts-ph-for-possible-rocket-launch-site/",
+    "U.S. Department of State. (2024, May 13). Joint statement on U.S.–Philippines space dialogue [Joint government statement reproduced by PhilSA on May 14, 2024]. https://philsa.gov.ph/news/joint-statement-on-u-s-philippines-space-dialogue/",
+    "U.S. Navy. (2025, June 25). NIWC Pacific teams enhance joint capabilities at Balikatan 2025. https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4225306/niwc-pacific-teams-enhance-joint-capabilities-at-balikatan-2025/",
+    "U.S. Trade and Development Agency. (2026a, September 10). United States, Philippines, Japan host inaugural Luzon Economic Corridor Investment Forum in Manila. https://ustda.gov/united-states-philippines-japan-host-inaugural-luzon-economic-corridor-investment-forum-in-manila/",
+    "U.S. Trade and Development Agency. (2026b, October 8). USTDA promotes U.S. SI, cybersecurity tools to secure critical infrastructure in Jordan. https://ustda.gov/ustda-promotes-u-s-si-cybersecurity-tools-to-secure-critical-infrastructure-in-jordan/",
+    "U.S. Trade and Development Agency. (2026c, November 19). USTDA supports trusted digital backbone across the Philippines. https://ustda.gov/ustda-supports-trusted-digital-backbone-across-the-philippines/",
+    "Wessel, P., & Smith, W. H. F. (1996). A global, self-consistent, hierarchical, high-resolution shoreline database. Journal of Geophysical Research: Solid Earth, 101(B4), 8741–8743. https://doi.org/10.1029/96JB00104",
+    "The White House. (2026, November 18). Fact sheet: President Donald J. Trump secures historic economic deals for American workers and strengthens America’s leadership in Asia. https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-secures-historic-economic-deals-for-american-workers-and-strengthens-americas-leadership-in-asia/",
+    "Wu, S. (2026a). ASEAN in the emerging AI power order: Distributed national nodes, overlapping technological systems, and strategic autonomy (Policy Brief No. EPINOVA–2026–PB–73). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.073",
+    "Wu, S. (2026b). Beyond centrality: Conditional connectivity and boundary control in interdependent networks (EPINOVA Working Paper No. EPINOVA–WP–T–2026–01). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.01",
+    "Wu, S. (2026c). The decoupling of geographic and strategic distance: Homeland vulnerability, effect projection, and system defense in networked warfare (EPINOVA Working Paper No. EPINOVA–WP–F–2026–12). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.f.2026.012",
+    "Wu, S. (2026d). Japan’s rising strategic value and the potential restructuring of the Asia-Pacific order (Policy Brief No. EPINOVA–2026–PB–70). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.070",
+    "Wu, S. (2026e). Operational control versus systemic connectivity: The emerging structure of U.S.–China competition under networked warfare (Policy Brief No. EPINOVA–2026–PB–65). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.065",
+    "Wu, S. (2026f). Two structures of AI power: National capacity, relational boundary control, and systemic influence in the emerging AI order (EPINOVA Working Paper No. EPINOVA–WP–T–2026–02). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.002"
+  ],
+  "recommended_citation": "Wu, S. (2026). Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power (Policy Brief No. EPINOVA–2026–PB–79). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.079",
+  "citation_apa": "Wu, S. (2026). Beyond SpaceX: The Philippines and the networked restructuring of Indo-Pacific strategic power (Policy Brief No. EPINOVA–2026–PB–79). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.079",
+  "short_citation": "Wu (2026), Beyond SpaceX, EPINOVA–2026–PB–79.",
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "Philippine Regional Research Areas and Comparative Study Markers",
+      "pages": [
+        7
+      ],
+      "description": "GIS-based Philippine regional reference map with six labeled research-area/comparator markers, none identifying a verified SpaceX property or project."
+    },
+    {
+      "number": "Figure 2",
+      "title": "Contracted, Operational, and Unverified Links in the Philippine Case",
+      "pages": [
+        14
+      ],
+      "description": "Evidence-edge diagram distinguishing observed Starlink exercise use (L2), signed subsea study arrangement (L1), unrelated nearby programs (L0), and unverified island lead."
+    },
+    {
+      "number": "Figure 3",
+      "title": "NBNS Boundary-Mediated Testing Sequence",
+      "pages": [
+        14
+      ],
+      "description": "Conceptual Node to Boundary to Network to System evidentiary sequence; system effects require separate operational outcomes and baseline comparison."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Claim-to-Evidence Register",
+      "pages": [
+        3
+      ],
+      "description": "Unverified island and launch-site claims contrasted with source tiers, operational observation, and missing documentary evidence."
+    },
+    {
+      "number": "Table 2",
+      "title": "Evidence-Conditioned Regional Screening",
+      "pages": [
+        5,
+        6
+      ],
+      "description": "Regional comparison of launch/test records, communications/maritime functions, energy and physical constraints, and public security contexts; continued on PDF page 6."
+    },
+    {
+      "number": "Table 3",
+      "title": "Potential Business Threads and Site Requirements",
+      "pages": [
+        8
+      ],
+      "description": "Alternative early-stage commercial activities and caveats for space, connectivity, government services, AI/cloud, energy/logistics, and unrelated property investment."
+    },
+    {
+      "number": "Table 4",
+      "title": "Competing Explanations: Evidence That Would Update the Assessment",
+      "pages": [
+        9
+      ],
+      "description": "Five competing hypotheses with positive, contradictory, and absence-only evidence rules."
+    },
+    {
+      "number": "Table 5",
+      "title": "Regional Corridors and Distinct Strategic Questions",
+      "pages": [
+        10
+      ],
+      "description": "North, west, south, and east Philippine corridors compared by geographic function and boundary issues."
+    },
+    {
+      "number": "Table 6",
+      "title": "Cross-Sector Project Status and Linkage Register",
+      "pages": [
+        12
+      ],
+      "description": "Separates official claims, planned demonstrations, actually used satellite service, feasibility studies, supplier proposals, and multilateral initiatives."
+    },
+    {
+      "number": "Table 7",
+      "title": "NBNS Evidence Thresholds and Failure Modes",
+      "pages": [
+        15
+      ],
+      "description": "Minimum evidence and inference limits at Node, Boundary, Network L0/L1/L2, and System L3 levels."
+    },
+    {
+      "number": "Table 8",
+      "title": "Time-Indexed Network Development and Highest Defensible Evidence Level",
+      "pages": [
+        17
+      ],
+      "description": "Chronology from 2019 to 2026 of institutional arrangements, technical demonstrations, observed operational interfaces, and remaining unknowns."
+    }
+  ],
+  "appendices": [],
+  "measurement_rules": {
+    "identity_before_attribution": "A verified public statement about hearsay does not itself establish the underlying parcel-level or legal claim.",
+    "rights_are_separate": "Territorial jurisdiction, land title, lease, investment approval, launch authorization, telecom rights, data controls, and defense permissions are distinct.",
+    "stages_not_equivalent": "Scouting, feasibility grants, announcements, contracts, financed construction, commissioning, and actual service use must not be combined as realized investment.",
+    "regional_suitability": "Historical regional interest and environmental screening do not certify a parcel, launch corridor, flight safety, or confirmed site selection.",
+    "L0_to_L1": "Proximity requires separate actor-specific contractual or authorized functional linkage before L1 classification.",
+    "L1_to_L2": "Formal authorization or signed study is insufficient for L2 without an observed service or flow.",
+    "L2_to_L3": "Observed connectivity alone is insufficient for L3 without a baseline and measured system-level change.",
+    "military_use": "Commercial satellite connectivity or nearby defense agreements do not demonstrate a privately owned military base or common military command.",
+    "autonomy": "Supplier diversity is not autonomy without working substitution, interruption safeguards, and available network alternatives.",
+    "falsification": "Absence of a public document is an evidence gap, not disproof of an early project; conflicting authenticated records must match actor, site, function, and observation period."
+  },
+  "funding": {
+    "statement": "No external funding information for this publication is specified in the supplied PDF. Project investments discussed in the analysis are not funding for this publication.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "The Figure 1 caption reports a GIS map using GSHHS shoreline data through Basemap 2.0.0. No standalone code or software deposit for this publication is specified.",
+    "repository_url": ""
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This publication is based on publicly available information, official documents, relevant research, and the author’s independent analysis. It does not represent the official views of any government, institution, or organization discussed. The findings and recommendations are intended solely for independent research and policy discussion and do not constitute legal, regulatory, or professional advice.",
+  "metadata_source": {
+    "source_file": "Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Embedded PDF metadata inspection; direct PDF text and rendered layout review; heading and content audit; bibliography transcription of 46 separately indented entries across PDF pages 20–22 with line-wrap repair; EPINOVA PB-78 68-field JSON schema adaptation.",
+    "created_by": "EPINOVA LLC",
+    "created_date": "2026-11-22",
+    "last_updated": "2026-11-22",
+    "notes": "PDF cover dated November 23, 2026 (next day relative to metadata preparation November 22); 22 PDF pages, 46 references (pages 20–22), three figures (pages 7 and 14), eight tables (pages 3, 5–6, 8–10, 12, 15, 17). Reviewed source materials through November 22. Crossref DOI registration was confirmed by author report, but Crossref deposit log, live landing page, references deposit and any archival upload were not independently verified. v1.0 denotes this metadata release; the PDF does not print a separate numbered edition. License not specified."
+  },
+  "pdf_metadata": {
+    "title": "Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power",
+    "author": "Shaoyuan Wu",
+    "subject": "Policy Brief",
+    "keywords": "Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261122194151-05'00'",
+    "modification_date": "D:20261122194151-05'00'",
+    "pages": 22,
+    "sha256": "59f31a1fbb9b84081534708df2c6f123374743d6e3a682bb3689969f670af7a7"
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.pb.2026.079",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-pb-2026-079/",
+    "crossref_doi_suffix": "epinova.pb.2026.079",
+    "record_type": "report",
+    "registration_status": "Registered (author reported Crossref confirmation email; independent deposit log not inspected)"
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Policy Brief"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.pb.2026.079",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.pb.2026.079",
+    "registered_url": "https://publications.epinova.org/epinova-pb-2026-079/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 46
+  }
+}
