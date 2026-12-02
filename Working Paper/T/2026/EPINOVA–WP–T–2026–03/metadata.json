@@ -1,0 +1,499 @@
+{
+  "epinova_id": "EPINOVA-WP-T-2026-003",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Working Paper",
+  "category": "working-papers",
+  "publication_series": "EPINOVA Working Paper Series",
+  "series_code": "WP-T",
+  "series_number": "2026-003",
+  "title": "The Moving AI Capability Baseline",
+  "subtitle": "Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium",
+  "publication_date": "2026-12-01",
+  "version": "v1.0",
+  "language": "en",
+  "status": "Published",
+  "visibility": "Public",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232"
+    }
+  ],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.wp.t.2026.003",
+  "landing_page": "https://publications.epinova.org/epinova-wp-t-2026-003/",
+  "official_page": "https://epinova.org/working-papers",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–WP–T–2026–03",
+      "scheme": "EPINOVA working paper number",
+      "description": "Number printed on the PDF"
+    },
+    {
+      "identifier": "The Moving AI Capability Baseline Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium.pdf",
+      "scheme": "File name",
+      "description": "Exact source PDF file name"
+    },
+    {
+      "identifier": "Private-AI Iceberg Principle",
+      "scheme": "Framework name",
+      "description": "Visibility classification for evidence on restricted AI deployment"
+    },
+    {
+      "identifier": "E1–E4",
+      "scheme": "Measurement classification",
+      "description": "Adoption, public capability, restricted/final capability, and retained human skill"
+    }
+  ],
+  "description": "This working paper develops the Private-AI Iceberg Principle as an evidence-visibility framework and examines the moving baseline of publicly accessible AI capability. Drawing on version-fixed Microsoft AI diffusion estimates for 147 equally weighted economies, it finds that the absolute adoption gap between the 90th and 10th percentiles grew by 5.30 percentage points from 2025 H1 to 2026 Q2 while the relative adoption Gini fell by 0.00821. It distinguishes AI access and adoption from realized public and restricted task performance, retained human skills, and final social advantage. A conditional capability framework shows how restricted deployments could widen, narrow, or reverse performance differences depending on their allocation and complementary resources. The paper proposes transparent Best Estimation for evidence-poor settings and separate stabilization criteria, without claiming a measured global private-AI advantage or forecasting an equilibrium year.",
+  "abstract": "Wider public access to artificial intelligence does not necessarily equalize effective capability. Accessible services change the attainable task baseline, while restricted configurations may combine models with proprietary data, organizational workflows, scarce compute, and human expertise. Much of this restricted activity is only selectively visible. This paper develops the Private-AI Iceberg Principle as a constraint on observation rather than a claim that private systems are more numerous or better, and separates AI availability, adoption, realized task performance, and retained human skill. Using publicly reported Microsoft AI diffusion estimates for 147 equally weighted economies, it shows that the absolute cross-economy 90th–10th percentile (P90–P10) adoption gap increased by 5.30 percentage points from 2025 H1 to 2026 Q2, while relative adoption Gini declined by 0.00821. The example establishes a measurement distinction, not a causal effect of private AI. A conditional capability framework then explains why restricted AI may widen or narrow final performance gaps, or reverse performance rankings, depending on who benefits and how the public baseline shifts. The paper proposes a limited, transparent Best Estimation approach for evidence-poor settings and distinguishes four stabilization targets. It does not estimate a worldwide private-AI performance premium or predict a year of societal capability equilibrium.",
+  "keywords": [
+    "Private-AI Iceberg Principle",
+    "AI power",
+    "public AI diffusion",
+    "private capability",
+    "measurement",
+    "inequality",
+    "Best Estimation",
+    "dynamic equilibrium"
+  ],
+  "subjects": [
+    "Artificial intelligence",
+    "AI governance",
+    "AI power",
+    "Technology diffusion",
+    "Private AI deployment",
+    "Capability inequality",
+    "Public AI",
+    "Partial identification",
+    "Research methodology",
+    "Organizational capabilities",
+    "Measurement and estimation",
+    "Human-AI collaboration",
+    "Human skill retention"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-01",
+      "date_type": "Issued",
+      "description": "Publication date printed on the PDF cover"
+    },
+    {
+      "date": "2026-11-21",
+      "date_type": "Evidence cutoff",
+      "description": "Evidence cutoff stated in the Data and Disclosure Note, PDF p. 8"
+    },
+    {
+      "date": "2026-12-01",
+      "date_type": "PDF created",
+      "description": "Embedded PDF creation date (America/New_York offset)"
+    },
+    {
+      "date": "2026-12-01",
+      "date_type": "Metadata generated",
+      "description": "Metadata generated locally after user reported receiving Crossref confirmation"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No explicit reuse or Creative Commons license is specified in the supplied PDF. A license from earlier EPINOVA working papers has not been assumed."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "The Moving AI Capability Baseline Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full-text PDF of the working paper; local source inspected. Public download URL not independently verified.",
+      "pages": 9,
+      "sha256": "f6e9531460b63b8d9252bb6f9796b128d7c0579e42830c7792fec2433e6c0320"
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Papers/2026/EPINOVA%E2%80%93WP%E2%80%93T-2026-03",
+  "methodology": {
+    "framework_name": "Moving Public AI Capability Baseline and Private-AI Iceberg Principle",
+    "research_design": "Conceptual and measurement-focused working paper with a descriptive reanalysis reported by the author of version-fixed published Microsoft AI diffusion series, conditional hypothetical allocation scenarios, and a restricted-capability visibility framework.",
+    "source_basis": "Microsoft AI Economy Institute reported generative AI usage estimates, released datasets (June 4 and September 21, 2026), accompanying methodological literature and organizational deployment surveys; descriptive findings sourced to the paper rather than independently reproduced in this metadata-generation workflow.",
+    "population": "147 economies with equal economy weights; modeled working-age (15–64) generative-AI usage estimates, not a representative individual-level world sample.",
+    "observation_windows": [
+      "2025 H1",
+      "2025 H2",
+      "2026 Q1",
+      "2026 Q2"
+    ],
+    "variables": [
+      "E1 AI adoption",
+      "E2 public capability",
+      "E3 restricted/final capability",
+      "E4 retained human skill",
+      "P90-P10 adoption gap",
+      "equal-economy Gini of adoption share",
+      "Gini of non-adoption"
+    ],
+    "quantile_method": "R type-7 linear interpolation for P10 and P90",
+    "gini_method": "Mean pairwise absolute difference divided by twice the equal-economy mean",
+    "baseline_principle": "A public AI capability baseline is indexed to specific tasks, populations, quality thresholds, permissible resources, and time; this is separate from AI adoption and changing social standards.",
+    "iceberg_evidence_layers": [
+      {
+        "layer": 1,
+        "label": "Independently verifiable releases and records",
+        "examples": [
+          "Public releases",
+          "benchmarks",
+          "official records"
+        ]
+      },
+      {
+        "layer": 2,
+        "label": "Disclosed but restricted deployment",
+        "examples": [
+          "Authorized audits",
+          "surveyed enterprise systems"
+        ]
+      },
+      {
+        "layer": 3,
+        "label": "Indirect deployment traces",
+        "examples": [
+          "Infrastructure",
+          "hiring",
+          "investment",
+          "security incidents"
+        ]
+      },
+      {
+        "layer": 4,
+        "label": "Undisclosed or inaccessible activity",
+        "examples": [
+          "Unreported deployments",
+          "unreported failures"
+        ]
+      }
+    ],
+    "capability_decomposition": {
+      "P": "Specified public-AI reference task performance",
+      "R": "Final task performance under realized mix of public and restricted configurations",
+      "delta": "R - P; deployment-related performance difference",
+      "identity": "Var(R) = Var(P) + Var(delta) + 2 Cov(P, delta)",
+      "causal_status": "Algebraic accounting identity, not a causal effect estimate."
+    },
+    "estimation_modes": [
+      "Direct task-specific measurement",
+      "Partial identification with explicit outcome bounds",
+      "Conditional Best Estimation using labeled assumptions without unwarranted probabilities"
+    ],
+    "stabilization_targets": [
+      "E1 adoption",
+      "E2 accessible task performance",
+      "E3 restricted increments and final-performance dispersion",
+      "E4 independent retained human skill"
+    ],
+    "research_limits": [
+      "Published use estimates do not directly measure E2-E4 task outcomes",
+      "Private deployments are selectively observed",
+      "Repeated reported economy trajectories exist",
+      "2025 half-year versus 2026 quarterly windows",
+      "Underlying provider estimation adjustments are not fully observable",
+      "No worldwide private-minus-public causal effect is estimated",
+      "No equilibrium year is forecast"
+    ],
+    "reported_empirical_results": {
+      "source": "Author calculations reported in PDF pp. 4–5, not independently reproduced during metadata generation",
+      "unit_of_analysis": "Economy; equal weighting, 147 economies",
+      "p90_p10_pp": {
+        "2025_H1": 25.28,
+        "2026_Q2": 30.58,
+        "change": 5.3,
+        "unit": "percentage points"
+      },
+      "adoption_gini": {
+        "2025_H1": 0.34156,
+        "2026_Q2": 0.33335,
+        "change": -0.00821,
+        "unit": "unitless"
+      },
+      "mean_adoption_percent": {
+        "2025_H1": 16.22,
+        "2026_Q2": 19.87,
+        "unit": "percent, approximate"
+      },
+      "nonadoption_gini": {
+        "2025_H1": 0.06615,
+        "2026_Q2": 0.08264,
+        "unit": "unitless, approximate"
+      },
+      "distinct_numerical_paths": 117,
+      "count_of_economy_rows": 147,
+      "interpretation_limit": "Adoption statistics only; not a causal estimate, representative global private-AI performance premium, or an individual-level world inequality index."
+    }
+  },
+  "dimensions": [
+    {
+      "code": "E1",
+      "name": "Adoption",
+      "definition": "Use under a specified provider, survey instrument, reference population and time window.",
+      "limitation": "Does not establish task performance or restricted capability."
+    },
+    {
+      "code": "E2",
+      "name": "Public capability",
+      "definition": "Quality-adjusted task performance with a fixed accessible AI service and resource regime.",
+      "limitation": "Does not establish equal use, social outcomes, or retained learning."
+    },
+    {
+      "code": "E3",
+      "name": "Restricted/final capability",
+      "definition": "Performance under restricted deployment bundles and the resulting distribution of realized task outcomes.",
+      "limitation": "Cannot establish a universal private-AI premium without representative comparisons."
+    },
+    {
+      "code": "E4",
+      "name": "Retained human skill",
+      "definition": "Performance on related tasks without current AI assistance, including delayed assessments.",
+      "limitation": "AI-assisted output is not equivalent to independent skill."
+    }
+  ],
+  "key_findings": [
+    "AI adoption, accessible task capability, restricted/final capability, and retained human skill are separate estimands and cannot be interchanged.",
+    "In a 147-economy equal-weighted Microsoft AI diffusion series, the reported P90–P10 adoption-share gap rose from 25.28 to 30.58 percentage points between 2025 H1 and 2026 Q2, a rise of 5.30 percentage points.",
+    "The same series shows the relative Gini of adoption shares declining from approximately 0.34156 to 0.33335, or −0.00821, while the equal-economy adoption mean rose from about 16.22% to 19.87%.",
+    "A Gini coefficient calculated on non-adoption instead rose from about 0.06615 to 0.08264, illustrating that convergence statements depend on the outcome and inequality measure.",
+    "Six groups of economies share exactly repeated reported trajectories, yielding 117 distinct numerical paths among 147 economy rows; the one-per-identical-trajectory diagnostic did not reverse the observed directions.",
+    "The Private-AI Iceberg Principle identifies differences in observability, not proof that private systems are larger, more numerous or better than public AI.",
+    "Hypothetical restricted-capability allocation can compress, widen or reverse task-performance gaps depending on which baseline users benefit; the paper does not estimate actual private-AI performance gains.",
+    "There is no empirical basis in the supplied analysis for claiming a globally representative private-AI performance premium or a date when societal capability equilibrium occurs."
+  ],
+  "policy_recommendations": [
+    "Report access, adoption, achieved task quality, deployment constraints, and independent human capability separately.",
+    "Use comparable task definitions, resource constraints, quality thresholds, sampling frames, and instrument versions in public-versus-restricted AI comparisons.",
+    "Pursue privacy-preserving, consented, in-situ evaluations of restricted AI deployments with confidential sampling-frame verification and nonidentifying aggregate reporting.",
+    "Include human verification costs, fallback capability without AI, delayed learning tests, and organizational complementary resources in evaluations.",
+    "Clearly label direct measurements, partially identified bounds, and conditional Best Estimation scenarios rather than treating assumptions as empirical probabilities.",
+    "Avoid predicting a societal equilibrium date from an adoption plateau; specify and test each stabilization target separately."
+  ],
+  "watchpoints": [
+    {
+      "timeframe": "Future measurement",
+      "indicator": "Publication of comparable restricted-versus-public task outcome datasets",
+      "analytical_purpose": "May bound or revise unobserved private capability differences."
+    },
+    {
+      "timeframe": "Longitudinal monitoring",
+      "indicator": "Consistent repeated E1-E4 measures under controlled task/instrument definitions",
+      "analytical_purpose": "Distinguish diffusion changes from capability stabilization."
+    },
+    {
+      "timeframe": "Measurement quality",
+      "indicator": "Provider coverage changes, duplicate economy trajectories, temporal window comparability",
+      "analytical_purpose": "Avoid overinterpreting modeled diffusion trends."
+    },
+    {
+      "timeframe": "Skill retention",
+      "indicator": "Delayed, AI-unassisted follow-up task performance",
+      "analytical_purpose": "Measure E4 independently of immediate AI-assisted output."
+    }
+  ],
+  "references": [
+    "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+    "Brynjolfsson, E., Li, D., & Raymond, L. R. (2025). Generative AI at work. The Quarterly Journal of Economics, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044",
+    "Cloud Native Computing Foundation. (2026). CNCF annual cloud native survey: The infrastructure of AI’s future (2025 survey, Q39). https://www.cncf.io/wp-content/uploads/2026/01/CNCF_Annual_Survey_Report_final.pdf",
+    "Comin, D., & Mestieri, M. (2018). If technology has arrived everywhere, why has income diverged? American Economic Journal: Macroeconomics, 10(3), 137–178. https://doi.org/10.1257/mac.20150175",
+    "EY. (2026, September 15). EY survey finds that autonomous AI implementation outpaces oversight, yielding an AI governance gap [Press release]. https://www.ey.com/en_us/newsroom/2026/09/ey-survey-finds-that-autonomous-ai-implementation-outpaces-oversight-yielding-an-ai-governance-gap",
+    "Fortanix. (2026, October). State of enterprise AI deployment [Commissioned Atomik Research survey of 300 AI leaders in regulated U.S. enterprises]. https://www.fortanix.com/resources/reports/state-of-enterprise-ai-deployment",
+    "Lavista Ferres, J. (2026, September 21). The continued state of global AI diffusion in 2026. Microsoft On the Issues. https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+    "Manski, C. F. (2005). Partial identification with missing data: Concepts and findings. International Journal of Approximate Reasoning, 39(2–3), 151–165. https://doi.org/10.1016/j.ijar.2004.10.006",
+    "Microsoft. (2026). AI diffusion report dataset [Data set; June 4 and September 21 release vintages]. GitHub. https://github.com/microsoft/ai-diffusion-report",
+    "Misra, A., Wang, J., McCullers, S., White, K., & Lavista Ferres, J. (2025). Measuring AI diffusion: A population-normalized metric for tracking global AI usage (arXiv:2511.02781) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2511.02781",
+    "Stanford Institute for Human-Centered Artificial Intelligence. (2026). AI Index report 2026. https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "Vaccaro, M., Almaatouq, A., & Malone, T. (2024). When combinations of humans and AI are useful: A systematic review and meta-analysis. Nature Human Behaviour, 8(12), 2293–2303. https://doi.org/10.1038/s41562-024-02024-1",
+    "World Bank. (2025). Digital progress and trends report 2025: Strengthening AI foundations. https://doi.org/10.1596/978-1-4648-2264-3"
+  ],
+  "recommended_citation": "Wu, S. (2026). The moving AI capability baseline: Public AI diffusion, private capability divergence, and the conditions for dynamic equilibrium (Working Paper No. EPINOVA–WP–T–2026–03). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.003",
+  "citation_apa": "Wu, S. (2026). The moving AI capability baseline: Public AI diffusion, private capability divergence, and the conditions for dynamic equilibrium (Working Paper No. EPINOVA–WP–T–2026–03). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.003",
+  "short_citation": "Wu (2026), The Moving AI Capability Baseline, EPINOVA–WP–T–2026–03.",
+  "imprint": {
+    "title": "EPINOVA Working Paper Series",
+    "series": "T-Series",
+    "institution": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+    "location": "United States",
+    "place": "United States",
+    "publisher": "EPINOVA LLC",
+    "publisher_unit": "Global AI Governance and Policy Research Center",
+    "edition": "v1.0",
+    "date": "2026-12-01",
+    "pagination": "9 pages"
+  },
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "Four Layers of AI Observability (The Private-AI Iceberg)",
+      "page": 2,
+      "description": "Conceptual visibility layers for evidence of public and restricted AI activity; schematic does not quantify prevalence or capability.",
+      "source": "Author’s conceptual framework."
+    },
+    {
+      "number": "Figure 2",
+      "title": "Absolute and Relative Dispersion of AI Adoption Across 147 Economies",
+      "page": 4,
+      "description": "Two-panel plot showing the change in P90–P10 absolute adoption-share spread and relative Gini of adoption from 2025 H1 to 2026 Q2. Panels use truncated vertical axes and unequally sized calendar windows plotted with equal spacing.",
+      "source": "Author’s calculations from Microsoft AI Economy Institute diffusion data, June 4 and September 21, 2026 source vintages."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Four Distinct AI Measurement Targets",
+      "page": 3,
+      "description": "Defines E1 adoption, E2 public capability, E3 restricted/final capability, and E4 retained human skill as separate measurement targets.",
+      "source": "Author’s measurement framework."
+    },
+    {
+      "number": "Table 2",
+      "title": "Constructed Private-Capability Allocation Scenarios",
+      "page": 5,
+      "description": "Illustrative hypothetical allocations of the same 20-point performance gain: 30/70 baseline with 40-point gap; 50/70 with 20-point gap; 30/90 with 60-point gap. Not observed private-AI outcomes.",
+      "source": "Author’s constructed illustration."
+    }
+  ],
+  "appendices": [],
+  "funding": {
+    "statement": "No publication-specific external funding is identified in the supplied PDF. Sources used for analysis are not automatically research funders.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "Source data and computation conventions are disclosed in the PDF; no author-released code package or independent computational reproduction was supplied.",
+    "repository_url": "https://github.com/microsoft/ai-diffusion-report",
+    "programming_language": "Not specified for author analysis",
+    "development_status": "Author code not provided in the PDF; Microsoft source-data repository referenced."
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This working paper presents theoretical and exploratory analysis intended to develop and examine conceptual frameworks for complex systems, networks, power, and structural transformation. It does not constitute legal advice, predictive assessment, or an official position of EPINOVA LLC or any affiliated institution. Any policy implications discussed are analytical in nature and should not be interpreted as institutional recommendations.",
+  "metadata_source": {
+    "source_file": "The Moving AI Capability Baseline Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Direct PyMuPDF text and embedded metadata extraction; rendered visual inspection of cover, Figure 2, Table 2, and references page; bibliography transcription preserving the 13 entries; EPINOVA WP-T-002 schema adaptation.",
+    "created_by": "EPINOVA LLC",
+    "created_date": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "notes": "Prepared after the author reported Crossref confirmation. Source cover states version 1.0 in embedded PDF subject and date December 1, 2026. PDF has 9 pages, Figures 1–2, Tables 1–2, and 13 references on page 9. Evidence cutoff November 21, 2026. Data source commit identifiers are recorded, but the source datasets were not independently downloaded or recomputed during metadata creation. DOI confirmation is author-reported; Crossref deposit log, references deposit, GitHub, web landing page and Google Drive A archive are not independently verified."
+  },
+  "pdf_metadata": {
+    "title": "The Moving AI Capability Baseline: Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium",
+    "author": "Shaoyuan Wu",
+    "subject": "EPINOVA–WP–T–2026–03 | Staged public working paper | Version 1.0",
+    "keywords": "Private-AI Iceberg Principle; AI power; public AI diffusion; private capability; measurement; inequality; Best Estimation; dynamic equilibrium",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261201181901-05'00'",
+    "modification_date": "D:20261201181901-05'00'",
+    "pages": 9,
+    "sha256": "f6e9531460b63b8d9252bb6f9796b128d7c0579e42830c7792fec2433e6c0320",
+    "file_size_bytes": 743297
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.wp.t.2026.003",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-wp-t-2026-003/",
+    "crossref_doi_suffix": "epinova.wp.t.2026.003",
+    "record_type": "report",
+    "registration_status": "Registered (author reported Crossref confirmation email; independent deposit log not inspected)"
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Working Paper"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.wp.t.2026.003",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.wp.t.2026.003",
+    "registered_url": "https://publications.epinova.org/epinova-wp-t-2026-003/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 13
+  },
+  "title_normalized": "the moving ai capability baseline public ai diffusion private capability divergence and the conditions for dynamic equilibrium",
+  "contributors": [],
+  "copyright": "not_specified_in_pdf",
+  "previous_doi": "",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Folder URL follows existing working paper organization; upload, commit, deployed landing page, and Google Drive A archive have not been verified. No public PDF URL is asserted."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Working Paper Series - T-Series",
+    "series_code": "WP-T",
+    "series_number": "2026-003",
+    "series_description": "The WP-T series develops general theoretical frameworks for analyzing power, networks, systems, boundaries, and structural transformation across multiple domains. It emphasizes transferable concepts that can support later applied research in AI, governance, geopolitics, infrastructure, and security."
+  },
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/working-papers",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Working Paper Series"
+    },
+    {
+      "relation": "IsDerivedFrom",
+      "identifier": "https://github.com/microsoft/ai-diffusion-report",
+      "scheme": "URL",
+      "resource_type": "Public dataset",
+      "description": "Version-fixed Microsoft AI diffusion data used in the paper for a descriptive adoption calculation; data analysis not recomputed as part of metadata creation."
+    }
+  ],
+  "full_title": "The Moving AI Capability Baseline: Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium",
+  "propositions": [],
+  "short_description": "This working paper examines why wider access to public AI does not necessarily equalize effective capability. Using Microsoft AI diffusion estimates for 147 economies, it shows that absolute adoption gaps can widen even as relative inequality declines, and proposes separate measures for adoption, public and restricted capability, retained human skill, and stabilization.",
+  "data_sources": [
+    {
+      "name": "Microsoft AI Diffusion Q1 2026 Update",
+      "publisher": "Microsoft AI Economy Institute",
+      "release_date": "2026-06-04",
+      "repository": "https://github.com/microsoft/ai-diffusion-report",
+      "commit": "8fe84a3b797e89846e892592dbb9d0022e9b7dd2",
+      "path": "data/AI_Diffusion_Q12026_Update.csv",
+      "role": "Historical vintage comparison for reported 2025 and Q1 2026 observations",
+      "status": "Citation transcribed from PDF, source dataset not re-downloaded in this task"
+    },
+    {
+      "name": "Microsoft AI Diffusion Q2 2026 Update",
+      "publisher": "Microsoft AI Economy Institute",
+      "release_date": "2026-09-21",
+      "repository": "https://github.com/microsoft/ai-diffusion-report",
+      "commit": "507c31611c2af77abf44de43036f3ea1d599c248",
+      "path": "data/AI_Diffusion_Q22026_Update.csv",
+      "role": "Version-fixed primary published data vintage for reported four-window 147-economy descriptive panel",
+      "status": "Citation transcribed from PDF, source dataset not re-downloaded in this task"
+    }
+  ]
+}

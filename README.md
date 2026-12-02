@@ -379,6 +379,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 #### WP-T — Theory and Systems
 
+- **EPINOVA-WP-T-2026-003** (2026-12-01)  
+  **The Moving AI Capability Baseline: Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium**  
+  Publication page: [https://epinova.org/working-papers](https://epinova.org/working-papers)  
+  DOI: [10.67037/epinova.wp.t.2026.003](https://doi.org/10.67037/epinova.wp.t.2026.003)  
+  Source folder: [`Working Paper/T/2026/EPINOVA–WP–T–2026–03/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9303)  
+  Source PDF: [`The Moving AI Capability Baseline Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9303/The%20Moving%20AI%20Capability%20Baseline%20Public%20AI%20Diffusion%2C%20Private%20Capability%20Divergence%2C%20and%20the%20Conditions%20for%20Dynamic%20Equilibrium.pdf)
+
 - **EPINOVA-WP-T-2026-002** (2026-09-01)  
   **Two Structures of AI Power: National Capacity, Relational Boundary Control, and Systemic Influence in the Emerging AI Order**  
   Publication page: [https://epinova.org/working-papers](https://epinova.org/working-papers)  
