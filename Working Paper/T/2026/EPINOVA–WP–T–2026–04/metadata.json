@@ -1,0 +1,474 @@
+{
+  "epinova_id": "EPINOVA-WP-T-2026-004",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Working Paper",
+  "category": "working-papers",
+  "publication_series": "EPINOVA Working Paper Series",
+  "series_code": "WP-T",
+  "series_number": "2026-004",
+  "title": "Human–AI Capability Amplification",
+  "subtitle": "Four Measurement Questions and the Limits of Current Evidence",
+  "publication_date": "2026-12-02",
+  "version": "v1.0",
+  "language": "en",
+  "status": "Published",
+  "visibility": "Public",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232",
+      "role": "author"
+    }
+  ],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.wp.t.2026.004",
+  "landing_page": "https://publications.epinova.org/epinova-wp-t-2026-004/",
+  "official_page": "https://epinova.org/working-papers",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–WP–T–2026–04",
+      "scheme": "EPINOVA working paper number",
+      "description": "Number printed on PDF cover and page headers"
+    },
+    {
+      "identifier": "Human–AI Capability Amplification Four Measurement Questions and the Limits of Current Evidence.pdf",
+      "scheme": "File name",
+      "description": "Exact source PDF file name"
+    },
+    {
+      "identifier": "Human–AI Capability Amplification Framework (HACAF)",
+      "scheme": "Framework name",
+      "description": "Four-dimensional reporting structure and claim-specific evidence admissibility"
+    },
+    {
+      "identifier": "6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f",
+      "scheme": "Source dataset Git commit",
+      "description": "Commit identifier reported in PDF for Bansal et al. (2021a) public decision data"
+    }
+  ],
+  "description": "This working paper develops the Human–AI Capability Amplification Framework (HACAF) to distinguish four questions: whether an assisted workflow improves performance on a fixed task, makes additional tasks reliably feasible, outperforms the stronger standalone human or AI baseline, and increases quality-accepted output per attributable human labor hour. Reanalyzing 66,040 historical decisions from a pinned public dataset, it reports that all 14 fixed-item synergy estimates exceed one, while all corresponding exploratory item and anonymous-ID reweighting ranges include one. The study separates immediate assisted performance from durable independent human skill, and introduces a claim-specific evidence admissibility principle. HACAF is proposed as a bounded measurement framework, not a validated universal capability multiplier.",
+  "abstract": "Claims that artificial intelligence amplifies human capability commonly combine several distinct empirical propositions. An assisted workflow may perform better on a fixed task, render additional tasks reliably feasible, exceed the stronger standalone human or AI baseline, or produce more quality-accepted output per attributable human labor hour. These propositions involve different estimands and cannot be inferred from a single performance measure. This paper develops the Human–AI Capability Amplification Framework (HACAF) as a four-dimensional reporting structure and sets out a claim-specific principle of evidence admissibility: conclusions must remain within the comparisons, outcomes, populations and uncertainty regimes actually observed. A descriptive reanalysis of a pinned public dataset containing 66,040 decisions from Bansal et al. (2021a) illustrates this distinction. All 14 fixed-item stronger-standalone synergy estimates exceed one, while all corresponding exploratory item-by-anonymous-ID reweighting ranges include one. The latter are sensitivity summaries of recorded responses, not population confidence intervals or estimates of behavior under new task sequences. Related education and workplace evidence further distinguishes immediate assisted output from durable unaided human skill and complete labor accounting. HACAF is presented as a bounded measurement proposal rather than a validated universal amplification coefficient; its inter-rater reliability and comparative utility have not yet been established.",
+  "keywords": [
+    "Human–AI Collaboration",
+    "Capability Measurement",
+    "Task Frontier",
+    "Synergy",
+    "Evidence Admissibility",
+    "Labor Productivity"
+  ],
+  "subjects": [
+    "Artificial intelligence",
+    "Human–AI collaboration",
+    "Human capability measurement",
+    "AI-assisted task performance",
+    "Feasible-task frontier",
+    "Team synergy",
+    "Human labor leverage",
+    "Experimental uncertainty",
+    "Measurement validity",
+    "Human skill retention",
+    "Evidence admissibility",
+    "Workplace productivity",
+    "AI governance"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-02",
+      "date_type": "Issued",
+      "description": "Publication date printed on the PDF cover"
+    },
+    {
+      "date": "2026-12-02",
+      "date_type": "PDF created",
+      "description": "Embedded PDF creation date, December 2, 2026, America/New_York offset"
+    },
+    {
+      "date": "2026-12-02",
+      "date_type": "Metadata generated",
+      "description": "Metadata created locally after author-reported Crossref confirmation"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No explicit Creative Commons or reuse license appears in the supplied PDF; no license is inferred from other publications."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "Human–AI Capability Amplification Four Measurement Questions and the Limits of Current Evidence.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full-text PDF of the working paper; inspected locally. Public PDF download URL not independently verified.",
+      "pages": 11,
+      "sha256": "2f2241a07941ebe92fb1c41e41ad395e3d9f5e34de7c0d59af458570231df5d3"
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Papers/2026/EPINOVA%E2%80%93WP%E2%80%93T-2026-04",
+  "methodology": {
+    "framework_name": "Human–AI Capability Amplification Framework (HACAF)",
+    "research_design": "Conceptual measurement framework plus source-specific retrospective descriptive reanalysis of a pinned public human–AI collaboration dataset and bounded comparison with published education and workplace studies.",
+    "source_basis": "Bansal et al. (2021a, 2021b) filtered public decision file frozen at a stated Git commit; selected existing education and workplace publications. Numerical results and data-file identifiers transcribed from PDF and not independently recomputed in metadata generation.",
+    "analysis_unit": "Task-by-condition decision records and distinct task items; historical participant groups identified by anonymous assignmentId in the authors’ public data.",
+    "dataset_records": 66040,
+    "number_of_task_condition_cells": 17,
+    "number_of_assisted_arms": 14,
+    "task_families": [
+      {
+        "name": "Beer",
+        "fixed_items": 50
+      },
+      {
+        "name": "Amzbook",
+        "fixed_items": 50
+      },
+      {
+        "name": "LSAT",
+        "fixed_items": 20
+      }
+    ],
+    "comparison_conditions": [
+      "Human-only",
+      "AI-only",
+      "Human–AI assisted arms"
+    ],
+    "four_measurement_questions": [
+      {
+        "code": "A_I",
+        "name": "Intensive amplification on a fixed task",
+        "definition": "Integrated human–AI versus unassisted human performance on a matched fixed task.",
+        "reported_formula": "A_I = E_HA / E_H"
+      },
+      {
+        "code": "A_F",
+        "name": "Expansion of the feasible-task frontier",
+        "definition": "Relative change in the count of reliably feasible task types in a frozen task universe.",
+        "reported_formula": "A_F = [card(Omega_HA) - card(Omega_H)] / card(Omega_H)"
+      },
+      {
+        "code": "S",
+        "name": "Synergy relative to the stronger standalone baseline",
+        "definition": "Integrated performance divided by the higher of human-only and AI-only aggregate outcomes.",
+        "reported_formula": "S = E_HA / max(E_H, E_A)"
+      },
+      {
+        "code": "L_rel",
+        "name": "Human labor leverage",
+        "definition": "Quality-accepted output per attributable human labor hour, assisted relative to unassisted.",
+        "reported_formula": "L_rel = (Q_HA / h_HA) / (Q_H / h_H)"
+      }
+    ],
+    "human_retention_endpoint": "Durable unaided capability is evaluated separately through delayed testing and task transfer, not inferred from immediate assisted performance.",
+    "original_item_design": "Fixed item order with immediate correctness feedback; source classifier not a contemporary generative AI agent.",
+    "sampling_and_sensitivity": {
+      "cluster_draws_per_arm": 10000,
+      "joint_item_and_id_draws_per_arm": 3000,
+      "percentiles": [
+        2.5,
+        97.5
+      ],
+      "cluster_reference": "Fixed original item set; anonymous-ID resampling within human-only and assisted arms",
+      "joint_reference": "Resamples original task items and anonymous IDs while preserving their historical responses and feedback positions",
+      "classification": "Exploratory reweighting ranges, not population confidence intervals or significance tests",
+      "random_generator": "CPython 3.13.5 random.Random, using choice() as described in PDF p. 8",
+      "cluster_seeds": "2026112200 + zero-based arm index in Table 1",
+      "joint_seeds": "2026112300 + zero-based arm index in Table 1"
+    },
+    "reported_empirical_results": {
+      "source": "PDF pp. 6–8, author-reported retrospective computations; not independently reexecuted here",
+      "fixed_item_synergy_estimates_above_one": 14,
+      "joint_item_by_id_ranges_containing_one": 14,
+      "fixed_item_id_cluster_ranges_above_one": 14,
+      "repeated_key_extra_records": 200,
+      "amzbook_confidence_only_filtered_relative_improvement_percent": 3.3753,
+      "amzbook_confidence_only_prefilter_relative_improvement_percent": 4.2624,
+      "amzbook_confidence_only_original_paper_reported_relative_improvement_percent_approx": 2.2,
+      "source_difference_note": "The approximately 2.2% number reported in the original paper is not reconciled with the public filtered or prefilter files; this paper does not claim an author error."
+    },
+    "inference_limits": [
+      "Fixed-item comparisons are descriptive and retrospective, not paired within-person causal estimates.",
+      "Joint item and ID resampling does not simulate behavior under new item orders or feedback histories.",
+      "Exploratory percentile ranges are neither population confidence intervals nor multiplicity-adjusted tests.",
+      "Dataset lacks complete task-frontier taxonomy and full organizational labor accounting.",
+      "No generalization to all occupations, model versions, populations or modern agentic AI is established.",
+      "HACAF reporting framework has not been independently validated for inter-rater reliability or comparative utility."
+    ]
+  },
+  "dimensions": [
+    {
+      "code": "A_I",
+      "name": "Intensive amplification",
+      "definition": "Quality-comparable human–AI versus human-only outcomes on the same fixed task",
+      "limitation": "Does not demonstrate lasting independent human learning or frontier expansion."
+    },
+    {
+      "code": "A_F",
+      "name": "Feasible-task frontier expansion",
+      "definition": "Increase or decrease in reliably feasible task types under prespecified thresholds and task taxonomy",
+      "limitation": "Partition sensitivity, gained/lost types and zero baseline must be addressed."
+    },
+    {
+      "code": "S",
+      "name": "Stronger-standalone synergy",
+      "definition": "Human–AI workflow performance relative to the stronger of human-only and AI-only baselines",
+      "limitation": "Not an item-wise oracle comparison, general synergy proof or population causal effect."
+    },
+    {
+      "code": "L_rel",
+      "name": "Human labor leverage",
+      "definition": "Quality-accepted output per human hour across comparable assisted and unassisted work arrangements",
+      "limitation": "Requires full stated human labor boundary; not a direct measure of employment or wages."
+    }
+  ],
+  "key_findings": [
+    "Four distinct amplification questions require different estimands and comparison groups; no universal composite multiplier is defined.",
+    "All 14 fixed-item stronger-standalone synergy point estimates reported for the pinned dataset exceed one.",
+    "All 14 exploratory item-by-anonymous-ID reweighting ranges include one, so fixed-item descriptive advantages do not settle robustness to alternative observed item weights.",
+    "All 14 fixed-item ID-cluster reweighting ranges remain above one, illustrating that person-cluster versus item-composition sensitivity answers different questions.",
+    "The 66,040 public decision records span three task families, 17 task-by-condition cells and 14 assisted arms. The source AI was a classifier, not a general-purpose generative agent.",
+    "Two hundred extra records have repeated task–arm–anonymous-ID–item keys and were retained with explicitly limited interpretation.",
+    "The mismatch between the original paper’s approximately 2.2% Amzbook confidence-only improvement and two available CSV calculations remains unresolved.",
+    "Immediate educational practice gains may coexist with weaker subsequent unaided performance; assisted output is not a demonstrated durable human skill gain.",
+    "Improved frontline output per hour does not measure all attributable organizational labor or imply proportionate effects on employment.",
+    "HACAF and its evidence admissibility categories are proposed reporting constructs, not independently validated measurement instruments."
+  ],
+  "policy_recommendations": [
+    "Specify separately whether an AI amplification claim concerns a fixed task, a wider feasible-task set, stronger-standalone synergy, or labor leverage.",
+    "Report human-only and AI-only comparator outcomes, tasks, scales and resource assumptions before asserting human–AI synergy.",
+    "Identify observational, causal, exploratory, and unavailable measurement claims using the actual study design and evidence boundaries.",
+    "For long-term human capability, require delayed unaided performance and transfer testing rather than relying on assisted-session scores.",
+    "For labor leverage, include quality acceptance, prompting, monitoring, correction, integration and other attributable human work under a stated accounting boundary.",
+    "Independently evaluate reviewer agreement, calibration, and incremental utility before presenting HACAF as a validated assessment protocol."
+  ],
+  "watchpoints": [
+    {
+      "timeframe": "Independent validation",
+      "indicator": "Inter-rater reliability and comparative utility of HACAF evidence admissibility ratings",
+      "analytical_purpose": "Test the practical validity of the proposed reporting protocol."
+    },
+    {
+      "timeframe": "Task generalization",
+      "indicator": "Human–AI results under prespecified new item distributions, task families and model versions",
+      "analytical_purpose": "Separate fixed-item descriptive synergy from transportable performance advantages."
+    },
+    {
+      "timeframe": "Longitudinal evaluation",
+      "indicator": "Delayed unaided and cross-task transfer assessment after AI-assisted activity",
+      "analytical_purpose": "Estimate retained human skill rather than immediate supported performance."
+    },
+    {
+      "timeframe": "Labor accounting",
+      "indicator": "Complete, quality-controlled organizational human hours in AI workflows",
+      "analytical_purpose": "Enable defensible labor-leverage comparisons."
+    }
+  ],
+  "references": [
+    "Bansal, G., Wu, T., Zhou, J., Fok, R., Nushi, B., Kamar, E., Ribeiro, M. T., & Weld, D. S. (2021a). Complementary-Performance: Public Experimental Data [Data set]. GitHub. https://github.com/uw-hai/Complementary-Performance/tree/6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f",
+    "Bansal, G., Wu, T., Zhou, J., Fok, R., Nushi, B., Kamar, E., Ribeiro, M. T., & Weld, D. S. (2021b). Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance. In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (Article 81, pp. 1–16). Association for Computing Machinery. https://doi.org/10.1145/3411764.3445717",
+    "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI Without Guardrails Can Harm Learning: Evidence From High School Mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+    "Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044",
+    "Cunningham, T., & Whitfill, P. (2026, May 8). Task Substitution and Uplift. METR. https://metr.org/blog/2026-05-08-task-substitution-and-uplift/",
+    "Dell’Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science, 37(2), 403–423. https://doi.org/10.1287/orsc.2025.21838",
+    "Guyatt, G., Agoritsas, T., Brignardello-Petersen, R., Mustafa, R. A., Rylance, J., Foroutan, F., Prasad, M., Agarwal, A., De Beer, H., Murad, M. H., Schandelmaier, S., Iorio, A., Yao, L., Jaeschke, R., Vandvik, P. O., Zeng, L., Parpia, S., D’Souza, R., Rind, D., . . . Montori, V. M. (2025). Core GRADE 1: Overview of the Core GRADE Approach. BMJ, 389, e081903. https://doi.org/10.1136/bmj-2024-081903",
+    "Soderstrom, N. C., & Bjork, R. A. (2015). Learning Versus Performance: An Integrative Review. Perspectives on Psychological Science, 10(2), 176–199. https://doi.org/10.1177/1745691615569000",
+    "Tabassi, E. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0) (NIST AI 100-1). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1",
+    "Vaccaro, M., Almaatouq, A., & Malone, T. (2024). When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis. Nature Human Behaviour, 8, 2293–2303. https://doi.org/10.1038/s41562-024-02024-1"
+  ],
+  "recommended_citation": "Wu, S. (2026). Human–AI Capability Amplification: Four Measurement Questions and the Limits of Current Evidence (Working Paper No. EPINOVA–WP–T–2026–04). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.004",
+  "citation_apa": "Wu, S. (2026). Human–AI capability amplification: Four measurement questions and the limits of current evidence (Working Paper No. EPINOVA–WP–T–2026–04). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.004",
+  "short_citation": "Wu (2026), Human–AI Capability Amplification, EPINOVA–WP–T–2026–04.",
+  "imprint": {
+    "title": "EPINOVA Working Paper Series",
+    "series": "T-Series",
+    "institution": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+    "location": "United States",
+    "place": "United States",
+    "publisher": "EPINOVA LLC",
+    "publisher_unit": "Global AI Governance and Policy Research Center",
+    "edition": "v1.0 (metadata record version, not stated PDF edition)",
+    "date": "2026-12-02",
+    "pagination": "11 pages"
+  },
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "The Four Dimensions of Human–AI Capability Amplification",
+      "page": 3,
+      "description": "Conceptual presentation of the four HACAF reporting quantities, common evidence rule, and separate longitudinal retained-capability endpoint.",
+      "source": "EPINOVA conceptual framework developed in Sections 2–3."
+    },
+    {
+      "number": "Figure 2",
+      "title": "Fixed-Item Synergy and Exploratory Reweighting Ranges for Confidence-Only Arms",
+      "page": 7,
+      "description": "Illustrates fixed-item synergy estimates and item by anonymous ID exploratory percentile ranges for confidence-only conditions in Beer, Amzbook and LSAT; the no-advantage reference is S = 1.",
+      "source": "Bansal et al. (2021a, 2021b); EPINOVA reanalysis described in the PDF."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Fixed-Item Stronger-Standalone Synergy and Exploratory Reweighting Ranges for All 14 Conditions",
+      "page": 7,
+      "description": "Assisted correct/total decisions and anonymous ID counts, stronger-standalone fixed-item ratios and two exploratory 2.5th–97.5th percentile regimes across 14 arms.",
+      "source": "Bansal et al. (2021a, 2021b); EPINOVA reanalysis described in the PDF."
+    }
+  ],
+  "appendices": [],
+  "funding": {
+    "statement": "No publication-specific external funding statement appears in the supplied PDF; cited research is not treated as a funder.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "The PDF identifies CPython 3.13.5 random.Random as the reproducibility convention for the authors’ historical reweighting; it cites a public source dataset but does not provide a separate EPINOVA source-code package.",
+    "repository_url": "https://github.com/uw-hai/Complementary-Performance",
+    "programming_language": "Python (CPython 3.13.5, as reported for sampling)",
+    "development_status": "Source dataset available via external original repository; independent reexecution and author analysis code were not verified during metadata generation."
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This working paper presents theoretical and exploratory analysis intended to develop and examine conceptual frameworks for complex systems, networks, power, and structural transformation. It does not constitute legal advice, predictive assessment, or an official position of EPINOVA LLC or any affiliated institution. Any policy implications discussed are analytical in nature and should not be interpreted as institutional recommendations.",
+  "metadata_source": {
+    "source_file": "Human–AI Capability Amplification Four Measurement Questions and the Limits of Current Evidence.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Direct PyMuPDF text, PDF metadata and page-block inspection; bibliography transcribed from the 10 numbered-by-entry references on PDF p. 11; EPINOVA WP-T-03 schema adaptation.",
+    "created_by": "EPINOVA LLC",
+    "created_date": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "notes": "Prepared after author reported Crossref registration confirmation. PDF dated December 2, 2026, has 11 pages, Figures 1–2, Table 1 and 10 references on p. 11. Embedded PDF subject identifies a Stage I Working Paper, not peer reviewed. Source Git commit and source dataset checksums are transcribed from the PDF, not independently validated by downloading source data. PDF file SHA256 was independently computed here. Crossref deposit log, separate references submission, website landing page, GitHub upload and Google Drive A archive were not independently verified. DOI and author identity checked against source PDF."
+  },
+  "pdf_metadata": {
+    "title": "Human–AI Capability Amplification: Four Measurement Questions and the Limits of Current Evidence",
+    "author": "Shaoyuan Wu",
+    "subject": "EPINOVA–WP–T–2026–04 | Stage I Working Paper | Not Peer Reviewed",
+    "keywords": "Human–AI Collaboration; Capability Measurement; Task Frontier; Synergy; Evidence Admissibility; Labor Productivity",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261202030032-05'00'",
+    "modification_date": "D:20261202030032-05'00'",
+    "pages": 11,
+    "sha256": "2f2241a07941ebe92fb1c41e41ad395e3d9f5e34de7c0d59af458570231df5d3",
+    "file_size_bytes": 763081
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.wp.t.2026.004",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-wp-t-2026-004/",
+    "crossref_doi_suffix": "epinova.wp.t.2026.004",
+    "record_type": "report",
+    "registration_status": "Registered (author reported Crossref confirmation; independent deposit log not inspected)"
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Working Paper"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.wp.t.2026.004",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.wp.t.2026.004",
+    "registered_url": "https://publications.epinova.org/epinova-wp-t-2026-004/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 10
+  },
+  "title_normalized": "human ai capability amplification four measurement questions and the limits of current evidence",
+  "contributors": [],
+  "copyright": "not_specified_in_pdf",
+  "previous_doi": "",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Expected repository path follows previous T-series organization. Upload, deployment and Google Drive A archival/readback are not verified. No public source-PDF URL is asserted."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Working Paper Series - T-Series",
+    "series_code": "WP-T",
+    "series_number": "2026-004",
+    "series_description": "The WP-T series develops general theoretical frameworks for analyzing power, networks, systems, boundaries, and structural transformation across multiple domains. It emphasizes transferable concepts that can support later applied research in AI, governance, geopolitics, infrastructure, and security."
+  },
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/working-papers",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Working Paper Series"
+    },
+    {
+      "relation": "IsDerivedFrom",
+      "identifier": "https://github.com/uw-hai/Complementary-Performance/tree/6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f",
+      "scheme": "URL",
+      "resource_type": "Public dataset",
+      "description": "Pinned public historical decision records used for the paper’s source-specific reanalysis; historical computations not independently reproduced as part of metadata generation."
+    }
+  ],
+  "full_title": "Human–AI Capability Amplification: Four Measurement Questions and the Limits of Current Evidence",
+  "propositions": [],
+  "short_description": "This working paper introduces HACAF, a four-part framework for measuring fixed-task improvement, feasible-task expansion, stronger-standalone synergy and human labor leverage. A reanalysis of 66,040 recorded decisions finds positive fixed-item synergy estimates across 14 conditions, but exploratory item and ID reweighting leaves their broader robustness unresolved. It separates assisted output from durable individual skill and emphasizes evidence-constrained claims.",
+  "data_sources": [
+    {
+      "name": "Complementary-Performance: Public Experimental Data",
+      "publisher": "Bansal et al. (2021a), original GitHub repository",
+      "repository": "https://github.com/uw-hai/Complementary-Performance",
+      "commit": "6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f",
+      "path": "experiment-data/decision-result-filter.csv",
+      "record_count": 66040,
+      "file_size_bytes_reported_in_pdf": 5019995,
+      "sha256_reported_in_pdf": "0cc48875d451e095db8307e7b2cf616d5ad2277e200c8d2579e07db174c1f9f0",
+      "git_blob_sha1_reported_in_pdf": "8e0ffa27b01970004240cddbff40269f1bfbca59",
+      "role": "Primary historical decision data for descriptive arm-level and exploratory resampling analyses",
+      "status": "Source details transcribed from PDF; underlying dataset not downloaded or checksums independently verified for this metadata task"
+    },
+    {
+      "name": "Complementary-Performance Prefilter Decision Data",
+      "publisher": "Bansal et al. (2021a)",
+      "repository": "https://github.com/uw-hai/Complementary-Performance",
+      "commit": "6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f",
+      "path": "experiment-data/decision-result-prefilter.csv",
+      "git_blob_sha1_reported_in_pdf": "b5788855beab341acf54a4d06c8ad2ec50ef56ad",
+      "role": "Supplementary diagnostic comparison for Amzbook confidence-only numerical discrepancy",
+      "status": "Source details transcribed from PDF; not independently retrieved"
+    },
+    {
+      "name": "Generative AI Without Guardrails Can Harm Learning",
+      "publisher": "Bastani et al. (2025)",
+      "doi": "10.1073/pnas.2422633122",
+      "role": "Secondary published evidence distinguishing assisted practice outcomes from subsequent unaided exam outcomes",
+      "status": "Reviewed within source working paper; not reanalyzed during metadata creation"
+    },
+    {
+      "name": "Generative AI at Work",
+      "publisher": "Brynjolfsson et al. (2025)",
+      "doi": "10.1093/qje/qjae044",
+      "role": "Secondary published workplace evidence about task throughput and labor accounting boundaries",
+      "status": "Reviewed within source working paper; not reanalyzed during metadata creation"
+    }
+  ]
+}

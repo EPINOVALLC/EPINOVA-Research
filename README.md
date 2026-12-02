@@ -379,6 +379,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 #### WP-T — Theory and Systems
 
+- **EPINOVA-WP-T-2026-004** (2026-12-02)  
+  **Human–AI Capability Amplification: Four Measurement Questions and the Limits of Current Evidence**  
+  Publication page: [https://epinova.org/working-papers](https://epinova.org/working-papers)  
+  DOI: [10.67037/epinova.wp.t.2026.004](https://doi.org/10.67037/epinova.wp.t.2026.004)  
+  Source folder: [`Working Paper/T/2026/EPINOVA–WP–T–2026–04/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9304)  
+  Source PDF: [`Human–AI Capability Amplification Four Measurement Questions and the Limits of Current Evidence.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9304/Human%E2%80%93AI%20Capability%20Amplification%20Four%20Measurement%20Questions%20and%20the%20Limits%20of%20Current%20Evidence.pdf)
+
 - **EPINOVA-WP-T-2026-003** (2026-12-01)  
   **The Moving AI Capability Baseline: Public AI Diffusion, Private Capability Divergence, and the Conditions for Dynamic Equilibrium**  
   Publication page: [https://epinova.org/working-papers](https://epinova.org/working-papers)  
@@ -392,13 +399,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.wp.t.2026.002](https://doi.org/10.67037/epinova.wp.t.2026.002)  
   Source folder: [`Working Paper/T/2026/EPINOVA–WP–T–2026–02/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9302)  
   Source PDF: [`Two Structures of AI Power National Capacity, Relational Boundary Control, and Systemic Influence in the Emerging AI Order.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9302/Two%20Structures%20of%20AI%20Power%20National%20Capacity%2C%20Relational%20Boundary%20Control%2C%20and%20Systemic%20Influence%20in%20the%20Emerging%20AI%20Order.pdf)
-
-- **EPINOVA-WP-T-2026-001** (2026-08-31)  
-  **Beyond Centrality: Conditional Connectivity and Boundary Control in Interdependent Networks**  
-  Publication page: [https://epinova.org/working-papers](https://epinova.org/working-papers)  
-  DOI: [10.67037/epinova.wp.t.2026.01](https://doi.org/10.67037/epinova.wp.t.2026.01)  
-  Source folder: [`Working Paper/T/2026/EPINOVA–WP–T–2026–01/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9301)  
-  Source PDF: [`Beyond Centrality Conditional Connectivity, Boundary Control, and Systemic Power in Interdependent Networks.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Working%20Paper/T/2026/EPINOVA%E2%80%93WP%E2%80%93T%E2%80%932026%E2%80%9301/Beyond%20Centrality%20Conditional%20Connectivity%2C%20Boundary%20Control%2C%20and%20Systemic%20Power%20in%20Interdependent%20Networks.pdf)
 
 #### WP-Other — Other Working Papers
 
