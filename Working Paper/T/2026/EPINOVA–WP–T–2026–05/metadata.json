@@ -1,0 +1,581 @@
+{
+  "epinova_id": "EPINOVA-WP-T-2026-005",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Working Paper",
+  "category": "working-papers",
+  "publication_series": "EPINOVA Working Paper Series",
+  "series_code": "WP-T",
+  "series_number": "2026-005",
+  "title": "Social Valuation of AI Capability",
+  "subtitle": "From Technical Capability to Value Realization, Resource Feedback, and Structural Power",
+  "publication_date": "2026-12-03",
+  "version": "v1.0",
+  "language": "en",
+  "status": "Published",
+  "visibility": "Public",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232",
+      "role": "author"
+    }
+  ],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.wp.t.2026.005",
+  "landing_page": "https://publications.epinova.org/epinova-wp-t-2026-005/",
+  "official_page": "https://epinova.org/working-papers",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA-WP-T-2026-05",
+      "scheme": "EPINOVA working paper number",
+      "description": "Number printed on the source PDF cover and page headers"
+    },
+    {
+      "identifier": "Social Valuation of AI Capability From Technical Capability to Value Realization, Resource Feedback, and Structural Power.pdf",
+      "scheme": "File name",
+      "description": "Exact local source PDF file name"
+    },
+    {
+      "identifier": "Social Valuation of AI Capability (SVAC)",
+      "scheme": "Research framework name",
+      "description": "Nine-object conceptual model introduced in the working paper"
+    }
+  ],
+  "description": "This working paper develops the Social Valuation of AI Capability (SVAC) framework to examine how technical capability becomes socially assessed, deployed, rewarded and linked to structural power. Nine analytical objects distinguish value realization, appropriation, resource commitments, allocation and reinvestment. Constructed scenarios show that narrowing technical leads need not determine financial returns. The proposed feedback mechanisms and empirical hypotheses remain unvalidated.",
+  "abstract": "Technical AI capability, its social valuation, realized benefits, and strategic power are not interchangeable. This paper develops the Social Valuation of AI Capability (SVAC), a nine-object analytical framework that connects capability formation and deployment to valuation, resource commitments, realized outcomes, appropriation and burden incidence, resource allocation, reinvestment, and structural power. Its central mechanism is recursive: social valuation can mobilize resources before or after demonstrated usefulness, while existing power can shape evaluation, access, and resource allocation. Threat assessments may also mobilize defensive or substitute capabilities in other actors. The paper distinguishes low-cost replication of digital artifacts from costly reproduction of effective capabilities, and separates human-mediated knowledge circulation from internalized skill transfer. Constructed scenarios demonstrate that an identical narrowing of technical lead can coexist with opposite changes in the originator’s net monetary returns. A micro–meso–macro framework locates platform and institutional intermediaries between individual events and aggregate structure. Formal accounting relations, a conditional monetary benchmark, and explicitly formulated, testable empirical hypotheses provide an agenda for testing these transitions. Published experimental and regulatory evidence illustrates selected measurement boundaries, but does not validate the proposed feedback system. SVAC offers an integrative bridge from capability measurement to the formation and redistribution of power without imposing a universal valuation score or presuming that openness, recognition, or resource accumulation necessarily improves welfare.",
+  "keywords": [
+    "AI capability",
+    "social valuation",
+    "value realization",
+    "appropriation",
+    "resource feedback",
+    "structural power",
+    "human-mediated transfer",
+    "micro–meso–macro transmission"
+  ],
+  "subjects": [
+    "Artificial intelligence",
+    "AI governance",
+    "Social valuation of technology",
+    "Technology commercialization",
+    "Value realization",
+    "Appropriation and benefit incidence",
+    "Investment and resource allocation",
+    "Capability reinvestment",
+    "Knowledge diffusion",
+    "Human-mediated technology transfer",
+    "Innovation economics",
+    "Platform intermediation",
+    "Structural power",
+    "Political economy of AI",
+    "Research design and causal identification"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-03",
+      "date_type": "Issued",
+      "description": "Publication date printed on source PDF cover"
+    },
+    {
+      "date": "2026-12-03",
+      "date_type": "PDF created",
+      "description": "Embedded creation date, December 3, 2026 with America/New_York offset"
+    },
+    {
+      "date": "2026-12-03",
+      "date_type": "Metadata generated",
+      "description": "Local metadata generation following author-reported Crossref confirmation"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No explicit Creative Commons or reuse license appears in the supplied PDF; no license is inferred from other publications."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "Social Valuation of AI Capability From Technical Capability to Value Realization, Resource Feedback, and Structural Power.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full text PDF inspected locally. Its public download URL was not independently verified.",
+      "pages": 18,
+      "sha256": "bae4b653d2f1e8973f8a8f86a3f58d6ae91d432363a194a35ba2caa81ae7d75e"
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Working%20Papers/2026/EPINOVA%E2%80%93WP%E2%80%93T-2026-05",
+  "methodology": {
+    "framework_name": "Social Valuation of AI Capability (SVAC)",
+    "research_design": "Integrative conceptual and theoretical framework combining nine distinct measurement objects, accounting identities, constructed scenarios, a three-level transmission model and a proposed future empirical-validation agenda.",
+    "source_basis": "Economic sociology, innovation economics, structural power and interdependence scholarship; selected published AI productivity evidence and UK competition-regulator materials. No original causal test of SVAC reported.",
+    "central_question": "How does AI technical capability become valued, deployed and socially beneficial or harmful, and how can valuation and resource feedback alter future capability and durable structural power?",
+    "nine_analytical_objects": [
+      {
+        "code": "C",
+        "name": "Technical capability",
+        "operational_distinction": "Task performance for a specified AI configuration; does not establish deployability or social value."
+      },
+      {
+        "code": "O",
+        "name": "Operational realization",
+        "operational_distinction": "Quality-accepted task outcomes under actual access, cost and safety constraints."
+      },
+      {
+        "code": "V",
+        "name": "Social valuation",
+        "operational_distinction": "Actor-specific judgments of usefulness, scarcity, legitimacy, risk and priority."
+      },
+      {
+        "code": "M",
+        "name": "Resource commitment",
+        "operational_distinction": "Documented budgets, pledges, contracts or time allocations; not actual delivery."
+      },
+      {
+        "code": "B",
+        "name": "Value realization",
+        "operational_distinction": "Observed benefits, costs and external effects relative to alternatives."
+      },
+      {
+        "code": "A",
+        "name": "Value appropriation and burden incidence",
+        "operational_distinction": "Distribution of gains, losses, harms and enforceable claims."
+      },
+      {
+        "code": "R",
+        "name": "Realized resource allocation",
+        "operational_distinction": "Actual receipt and allocation of money, compute, labor, data or other inputs."
+      },
+      {
+        "code": "I",
+        "name": "Capability reinvestment",
+        "operational_distinction": "Verified use of allocated resources in capability reproduction or extension."
+      },
+      {
+        "code": "P",
+        "name": "Structural power",
+        "operational_distinction": "Durable relational capacity to shape access, options, rules and dependencies."
+      }
+    ],
+    "recursive_mechanisms": [
+      "Capability realization: C -> O -> B -> A",
+      "Anticipatory and evidence-based social valuation: C/O/B -> V",
+      "Resource feedback: V -> M -> R -> I -> C",
+      "Additional appropriation-to-resource channel: A -> R",
+      "Structural power: R -> P, with P shaping valuation, access, appropriation and allocation"
+    ],
+    "conditional_monetary_benchmark": "A risk-neutral expected incremental net monetary return conditional on specified actor, task, feasibility, authorization, horizon, comparator and information set; not a universal social-welfare measure.",
+    "ex_post_diffusion_accounting_identity": "DeltaPi_a_diff = theta*G - L - K_a_ex + F_a (PDF Eq. 3); an originator-specific monetary ledger, not a welfare or structural-power index.",
+    "constructed_scenario_count": 5,
+    "constructed_scenario_classification": "Hypothetical numerical illustrations only; not observed firm data or causal outcomes.",
+    "human_mediated_circulation_channels": [
+      "Artifact/output transfer",
+      "Use-side workflow transfer",
+      "Development/evaluation transfer",
+      "Internalized skill transfer"
+    ],
+    "micro_meso_macro_transmission": "Individual capability and valuation events can be mediated by platforms, sectors, supply chains, rules and other institutions before aggregate welfare or relational power outcomes can be evaluated.",
+    "proposed_empirical_stages": [
+      {
+        "stage": "I",
+        "focus": "Authorized deployment and circulation",
+        "primary_hypotheses": [
+          "H1a",
+          "H1b",
+          "H5"
+        ]
+      },
+      {
+        "stage": "II",
+        "focus": "Valuation, commitments and reproduction",
+        "primary_hypotheses": [
+          "H2a",
+          "H2b",
+          "H2c",
+          "H2d",
+          "H2e",
+          "H2f",
+          "H3a",
+          "H3b",
+          "H4b"
+        ]
+      },
+      {
+        "stage": "III",
+        "focus": "Release and institutional events",
+        "primary_hypotheses": [
+          "H4a",
+          "H4c",
+          "H6a",
+          "H6b",
+          "H6c"
+        ]
+      }
+    ],
+    "hypotheses_labels_enumerated_in_pdf": [
+      "H1a",
+      "H1b",
+      "H2a",
+      "H2b",
+      "H2c",
+      "H2d",
+      "H2e",
+      "H2f",
+      "H3a",
+      "H3b",
+      "H4a",
+      "H4b",
+      "H4c",
+      "H5",
+      "H6a",
+      "H6b",
+      "H6c"
+    ],
+    "hypothesis_count_enumerated_in_pdf": 17,
+    "hypothesis_count_stated_in_pdf_section_9_1": 14,
+    "source_internal_count_note": "PDF p. 12 states fourteen separately testable predictions, but Table 5 on p. 16 and Section 9 enumerate 17 labels. This is flagged rather than silently reconciled or edited.",
+    "limitations": [
+      "Proposed feedback paths are not identified causal effects and have not undergone independent empirical validation.",
+      "Constructed scenario accounting does not estimate actual company returns, welfare or power redistribution.",
+      "Published productivity studies and competition material serve as separate illustrative observations, not an SVAC system test.",
+      "The framework does not claim a universal valuation score, power index or general-equilibrium solution.",
+      "Actual benefit incidence, permissions, delivered resources, reinvestment and authority must be evidenced separately.",
+      "No original experimental or quasi-experimental results are reported for the formulated hypotheses."
+    ]
+  },
+  "dimensions": [
+    {
+      "code": "C",
+      "name": "Technical capability",
+      "definition": "Task performance for a specified AI configuration; does not establish deployability or social value.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "O",
+      "name": "Operational realization",
+      "definition": "Quality-accepted task outcomes under actual access, cost and safety constraints.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "V",
+      "name": "Social valuation",
+      "definition": "Actor-specific judgments of usefulness, scarcity, legitimacy, risk and priority.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "M",
+      "name": "Resource commitment",
+      "definition": "Documented budgets, pledges, contracts or time allocations; not actual delivery.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "B",
+      "name": "Value realization",
+      "definition": "Observed benefits, costs and external effects relative to alternatives.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "A",
+      "name": "Value appropriation and burden incidence",
+      "definition": "Distribution of gains, losses, harms and enforceable claims.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "R",
+      "name": "Realized resource allocation",
+      "definition": "Actual receipt and allocation of money, compute, labor, data or other inputs.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "I",
+      "name": "Capability reinvestment",
+      "definition": "Verified use of allocated resources in capability reproduction or extension.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    },
+    {
+      "code": "P",
+      "name": "Structural power",
+      "definition": "Durable relational capacity to shape access, options, rules and dependencies.",
+      "limitation": "Distinct measured object; no universal cardinal scale or causal implication from this object alone."
+    }
+  ],
+  "key_findings": [
+    "AI technical capability, social valuation, realized benefit and structural power are analytically distinct and should not be collapsed into a single measure.",
+    "SVAC sets out nine evidence objects (C, O, V, M, B, A, R, I, P), which are neither mandatory stages nor additive quantities.",
+    "Valuation can precede verified usefulness and may mobilize investment, risk mitigation or competing capabilities; the direction and success of feedback are empirical questions.",
+    "Cheap copying of digital artifacts does not establish low-cost reproduction of deployable AI capability.",
+    "Human-mediated circulation can transfer artifacts or practices without independent, durable individual skill acquisition.",
+    "Under the constructed accounting ledger, the same narrowing technical lead can coincide with positive or negative originator monetary outcomes; these are illustrative possibilities.",
+    "Platforms and institutions form a meso-level layer connecting individual capability and valuation events to macro-level economic outcomes and relational control.",
+    "Resource ownership, concentration or benchmark scores alone do not prove durable authority over other actors.",
+    "The model includes proposed testable hypotheses and measurement conditions but has not been independently validated.",
+    "The source PDF contains an internal prediction-count inconsistency: section 9.1 says 14, whereas section 9 and Table 5 enumerate 17 labeled predictions."
+  ],
+  "policy_recommendations": [
+    "Report technical capability, authorized operational realization, social valuation, committed resources, actual receipts, appropriation, reinvestment and structural power separately.",
+    "Document actor, context, task, comparator, observation window, authorization and full cost/benefit boundary for any measured value or resource transition.",
+    "Distinguish investment pledges and contractual commitments from delivered, used resources and later measured capability changes.",
+    "Evaluate benefits, harms, and their incidence rather than treating revenue, publicity, adoption, or model scores as welfare.",
+    "When studying capability transfer, specify provenance and permissions; test internalized skill with delayed unaided and transfer assessments.",
+    "Use predeclared hypotheses, identification methods, comparison groups and uncertainty procedures before asserting causal feedback or structural-power changes."
+  ],
+  "watchpoints": [
+    {
+      "timeframe": "Editorial quality control",
+      "indicator": "Reconcile prediction count: 14 stated versus 17 enumerated in source PDF",
+      "analytical_purpose": "Resolve source internal discrepancy in any later revised PDF, without retroactively changing the source."
+    },
+    {
+      "timeframe": "Independent validation",
+      "indicator": "Preregistered tests of valuation-to-commitment and commitment-to-delivered-resource transitions",
+      "analytical_purpose": "Establish whether proposed feedback mechanisms work in defined populations."
+    },
+    {
+      "timeframe": "Capability reproduction",
+      "indicator": "Resource allocation and follow-up task performance under controlled alternative uses",
+      "analytical_purpose": "Separate actual resource delivery from successful capability change."
+    },
+    {
+      "timeframe": "Appropriation and structural power",
+      "indicator": "Observed access rights, substitution costs, rule-setting authority and beneficiary/harm incidence",
+      "analytical_purpose": "Identify who captures value and who gains durable control, rather than inferring power from sales or infrastructure size."
+    },
+    {
+      "timeframe": "Knowledge circulation",
+      "indicator": "Authorized workflow transfer outcomes versus delayed unaided human transfer tests",
+      "analytical_purpose": "Distinguish carried information from learned independent human skills."
+    }
+  ],
+  "references": [
+    "Acemoglu, D. (2025). The simple macroeconomics of AI. Economic Policy, 40(121), 13–58. https://doi.org/10.1093/epolic/eiae042",
+    "Acemoglu, D., & Restrepo, P. (2019). Automation and new tasks: How technology displaces and reinstates labor. Journal of Economic Perspectives, 33(2), 3–30. https://doi.org/10.1257/jep.33.2.3",
+    "Almeida, P., & Kogut, B. (1999). Localization of knowledge and the mobility of engineers in regional networks. Management Science, 45(7), 905–917. https://doi.org/10.1287/mnsc.45.7.905",
+    "Barnett, M., & Duvall, R. (2005). Power in international politics. International Organization, 59(1), 39–75. https://doi.org/10.1017/S0020818305050010",
+    "Bergemann, D., & Bonatti, A. (2019). Markets for information: An introduction. Annual Review of Economics, 11, 85–107. https://doi.org/10.1146/annurev-economics-080315-015439",
+    "Brynjolfsson, E., Collis, A., & Eggers, F. (2019). Using massive online choice experiments to measure changes in well-being. Proceedings of the National Academy of Sciences, 116(15), 7250–7255. https://doi.org/10.1073/pnas.1815663116",
+    "Brynjolfsson, E., Rock, D., & Syverson, C. (2021). The productivity J-curve: How intangibles complement general purpose technologies. American Economic Journal: Macroeconomics, 13(1), 333–372. https://doi.org/10.1257/mac.20180386",
+    "Cohen, W. M., & Levinthal, D. A. (1990). Absorptive capacity: A new perspective on learning and innovation. Administrative Science Quarterly, 35(1), 128–152. https://doi.org/10.2307/2393553",
+    "Competition and Markets Authority. (2024, April 11). AI foundation models: Update paper. https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+    "Farrell, H., & Newman, A. L. (2019). Weaponized interdependence: How global economic networks shape state coercion. International Security, 44(1), 42–79. https://doi.org/10.1162/isec_a_00351",
+    "Karpik, L. (2010). Valuing the unique: The economics of singularities (N. Scott, Trans.). Princeton University Press.",
+    "Lamont, M. (2012). Toward a comparative sociology of valuation and evaluation. Annual Review of Sociology, 38, 201–221. https://doi.org/10.1146/annurev-soc-070308-120022",
+    "Lerner, J., & Tirole, J. (2002). Some simple economics of open source. The Journal of Industrial Economics, 50(2), 197–234. https://doi.org/10.1111/1467-6451.00174",
+    "Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381(6654), 187–192. https://doi.org/10.1126/science.adh2586",
+    "Open Source Initiative. (2024). The Open Source AI Definition – 1.0. https://opensource.org/ai/open-source-ai-definition",
+    "Polanyi, M. (1966). The tacit dimension. Doubleday.",
+    "Strange, S. (1988). States and markets. Pinter.",
+    "Teece, D. J. (1986). Profiting from technological innovation: Implications for integration, collaboration, licensing and public policy. Research Policy, 15(6), 285–305. https://doi.org/10.1016/0048-7333(86)90027-2",
+    "Wu, S. (2026a). Human–AI capability amplification: Four measurement questions and the limits of current evidence (Working Paper No. EPINOVA-WP-T-2026-04). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.004",
+    "Wu, S. (2026b). The moving AI capability baseline: Public AI diffusion, private capability divergence, and the conditions for dynamic equilibrium (Working Paper No. EPINOVA-WP-T-2026-03). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.003"
+  ],
+  "recommended_citation": "Wu, S. (2026). Social valuation of AI capability: From technical capability to value realization, resource feedback, and structural power (Working Paper No. EPINOVA–WP–T–2026–05). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.005",
+  "citation_apa": "Wu, S. (2026). Social valuation of AI capability: From technical capability to value realization, resource feedback, and structural power (Working Paper No. EPINOVA–WP–T–2026–05). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.wp.t.2026.005",
+  "short_citation": "Wu (2026), Social Valuation of AI Capability, EPINOVA–WP–T–2026–05.",
+  "imprint": {
+    "title": "EPINOVA Working Paper Series",
+    "series": "T-Series",
+    "institution": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+    "location": "United States",
+    "place": "United States",
+    "publisher": "EPINOVA LLC",
+    "publisher_unit": "Global AI Governance and Policy Research Center",
+    "edition": "v1.0 (metadata record version, not stated PDF edition)",
+    "date": "2026-12-03",
+    "pagination": "18 pages"
+  },
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "Conditional Capability–Valuation–Power Architecture",
+      "page": 4,
+      "description": "Diagram of distinct capability, social valuation, resource, appropriation and structural power objects and their candidate, nonvalidated feedback connections.",
+      "source": "Author’s conceptual framework."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Nine Analytical Objects in SVAC",
+      "page": 3,
+      "description": "Definitions of C, O, V, M, B, A, R, I and P and what evidence at each object does not independently establish.",
+      "source": "Author’s conceptual framework."
+    },
+    {
+      "number": "Table 2",
+      "title": "Constructed Diffusion and Net-Return Scenarios",
+      "page": 7,
+      "description": "Five hypothetical examples contrasting public baseline movement, technical lead, monetary appropriation and net returns; none are actual firm observations.",
+      "source": "Author’s constructed illustration."
+    },
+    {
+      "number": "Table 3",
+      "title": "Human-Mediated Circulation: Distinct Channels",
+      "page": 9,
+      "description": "Four channels of artifact, workflow, development and internalized skill transfer with required evidence and boundary conditions.",
+      "source": "Author’s conceptual framework."
+    },
+    {
+      "number": "Table 4",
+      "title": "Nine-Object Measurement and Evidence Matrix",
+      "page": 15,
+      "description": "Minimum evidence needed for each of the nine objects and evidence that remains insufficient on its own.",
+      "source": "Author’s conceptual framework."
+    },
+    {
+      "number": "Table 5",
+      "title": "Mapping of Research Hypotheses to SVAC Mechanisms and Empirical Stages",
+      "page": 16,
+      "description": "Lists 17 labeled hypothesis rows across three proposed stages and identification tiers; source section 9.1 instead says fourteen predictions.",
+      "source": "Author’s conceptual framework and proposed empirical design."
+    }
+  ],
+  "appendices": [],
+  "funding": {
+    "statement": "No publication-specific funding acknowledgement or grant number is stated in the supplied PDF.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "No accompanying independently reproducible SVAC analysis software or original data package is identified in the supplied PDF; numerical scenarios are constructed.",
+    "repository_url": "",
+    "programming_language": "not_specified",
+    "development_status": "No publication-specific software or computation package independently verified."
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This working paper presents theoretical and exploratory analysis intended to develop and examine conceptual frameworks for complex systems, networks, power, and structural transformation. It does not constitute legal advice, predictive assessment, or an official position of EPINOVA LLC or any affiliated institution. Any policy implications discussed are analytical in nature and should not be interpreted as institutional recommendations.",
+  "metadata_source": {
+    "source_file": "Social Valuation of AI Capability From Technical Capability to Value Realization, Resource Feedback, and Structural Power.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Direct PyMuPDF extraction from PDF cover, abstract, numbered caption text and bibliography (p. 18); visual comparison with rendered PDF pages; adaptation of verified 68-field WP-T-04 JSON schema.",
+    "created_by": "EPINOVA LLC (ChatGPT-assisted metadata generation)",
+    "created_date": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "notes": "Generated locally after author reported receiving Crossref registration confirmation. Source PDF is 18 pages with one numbered figure, five numbered tables and twenty references. Source p. 12 states fourteen predictions but p. 16 lists seventeen named hypothesis rows; this discrepancy is documented without amending the publication. PDF embedded Subject still includes \"Author approval pending\" even though author reported DOI registration; PDF metadata was not edited. Source PDF SHA256 was computed locally. Crossref deposit log, separate reference deposit, public landing page, GitHub and Google Drive A archival/readback were not independently verified."
+  },
+  "pdf_metadata": {
+    "title": "Social Valuation of AI Capability: From Technical Capability to Value Realization, Resource Feedback, and Structural Power",
+    "author": "Shaoyuan Wu",
+    "subject": "EPINOVA-WP-T-2026-05 | Version 1.0 | Author approval pending",
+    "keywords": "AI capability; social valuation; value realization; appropriation; resource feedback; structural power; human-mediated transfer; micro–meso–macro transmission",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261203190752-05'00'",
+    "modification_date": "D:20261203190752-05'00'",
+    "pages": 18,
+    "sha256": "bae4b653d2f1e8973f8a8f86a3f58d6ae91d432363a194a35ba2caa81ae7d75e",
+    "file_size_bytes": 831952
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.wp.t.2026.005",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-wp-t-2026-005/",
+    "crossref_doi_suffix": "epinova.wp.t.2026.005",
+    "record_type": "report",
+    "registration_status": "Registered (user reports Crossref confirmation; deposit log not independently inspected)"
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Working Paper"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.wp.t.2026.005",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.wp.t.2026.005",
+    "registered_url": "https://publications.epinova.org/epinova-wp-t-2026-005/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 20
+  },
+  "title_normalized": "social valuation of ai capability from technical capability to value realization resource feedback and structural power",
+  "contributors": [],
+  "copyright": "not_specified_in_pdf",
+  "previous_doi": "",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Expected repository folder path follows existing T-series convention; no GitHub upload, website deployment or Google Drive A archive and readback were performed or verified during local metadata creation."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Working Paper Series - T-Series",
+    "series_code": "WP-T",
+    "series_number": "2026-005",
+    "series_description": "The WP-T series develops general theoretical frameworks for analyzing power, networks, systems, boundaries, and structural transformation across multiple domains. It emphasizes transferable concepts that can support later applied research in AI, governance, geopolitics, infrastructure, and security."
+  },
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/working-papers",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Working Paper Series"
+    },
+    {
+      "relation": "References",
+      "identifier": "https://doi.org/10.67037/epinova.wp.t.2026.003",
+      "scheme": "DOI",
+      "resource_type": "Working Paper",
+      "description": "The Moving AI Capability Baseline, WP-T-03, cited as Wu (2026b)"
+    },
+    {
+      "relation": "References",
+      "identifier": "https://doi.org/10.67037/epinova.wp.t.2026.004",
+      "scheme": "DOI",
+      "resource_type": "Working Paper",
+      "description": "Human–AI Capability Amplification, WP-T-04, cited as Wu (2026a)"
+    }
+  ],
+  "full_title": "Social Valuation of AI Capability: From Technical Capability to Value Realization, Resource Feedback, and Structural Power",
+  "propositions": [],
+  "short_description": "This working paper introduces SVAC, a nine-object framework linking AI capability, social valuation, realized value, resource feedback and structural power. It distinguishes digital copying from effective capability reproduction, examines human-mediated transfer and institutional intermediaries, and proposes testable hypotheses without claiming empirical validation.",
+  "data_sources": [
+    {
+      "name": "Selected AI productivity evidence: experimental professional writing study",
+      "publisher": "Noy and Zhang (2023)",
+      "doi": "10.1126/science.adh2586",
+      "role": "Published secondary bounded example of operational task performance, not independent test of SVAC feedback",
+      "status": "Cited and interpreted in source paper; no original reanalysis during metadata generation"
+    },
+    {
+      "name": "AI Foundation Models: Update Paper",
+      "publisher": "UK Competition and Markets Authority",
+      "release_date": "2024-04-11",
+      "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+      "role": "Published secondary regulator evidence concerning partnerships, infrastructure and competition-related institutional interfaces",
+      "status": "Cited in source paper; not used to estimate a structural power effect"
+    },
+    {
+      "name": "Constructed diffusion and net return scenarios",
+      "publisher": "Author’s illustrative Table 2",
+      "source_pdf_page": 7,
+      "scenario_count": 5,
+      "role": "Theoretical accounting consistency and non-necessity illustrations, not empirical data",
+      "status": "Hypothetical, as explicitly labeled in source PDF"
+    }
+  ]
+}
