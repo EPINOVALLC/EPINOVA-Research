@@ -60,6 +60,7 @@ CATEGORY_ORDER = [
     "journal-articles",
     "conference-papers",
     "policy-briefs",
+    "research-communications",
     "working-papers",
     "white-papers",
     "research-reports",
@@ -74,6 +75,7 @@ CATEGORY_LABELS = {
     "journal-articles": "Journal Articles",
     "conference-papers": "Conference Papers",
     "policy-briefs": "Policy Briefs",
+    "research-communications": "Research Communications",
     "working-papers": "Working Papers",
     "white-papers": "White Papers",
     "research-reports": "Research Reports",
@@ -87,6 +89,9 @@ CATEGORY_LABELS = {
 HIDDEN_CATEGORIES = {"reports"}
 
 CATEGORY_ALIASES = {
+    "rc": "research-communications",
+    "research-communication": "research-communications",
+    "research-communications": "research-communications",
     "book": "books",
     "books": "books",
     "monograph": "books",
@@ -207,6 +212,8 @@ def infer_category_from_metadata(meta: dict) -> str:
         "proceedings-papers",
     } or "-CP-" in epinova_id:
         return "conference-papers"
+    if publication_type in {"rc", "research-communication", "research-communications"} or record_type in {"rc", "research-communication", "research-communications"} or "-RC-" in epinova_id.upper():
+        return "research-communications"
     if publication_type in {"policy-brief", "policy-briefs"} or "-PB-" in epinova_id:
         return "policy-briefs"
     if publication_type in {"working-paper", "working-papers"} or "-WP-" in epinova_id:
@@ -275,7 +282,9 @@ def normalize_record_schema(meta: dict) -> dict:
 
     publication_type_raw = str(meta.get("publication_type", "")).strip().lower()
 
-    if publication_type_raw in {"white book", "whitebook"}:
+    if meta.get("category") == "research-communications":
+        meta["publication_type"] = "Research Communication"
+    elif publication_type_raw in {"white book", "whitebook"}:
         meta["publication_type"] = "White Paper"
     elif publication_type_raw in {
         "book",
@@ -1234,6 +1243,7 @@ def site_header() -> str:
           <a href="/journal-articles/">Journal Articles</a>
           <a href="/conference-papers/">Conference Papers</a>
           <a href="/policy-briefs/">Policy Briefs</a>
+          <a href="/research-communications/">Research Communications</a>
           <a href="/working-papers/">Working Papers</a>
           <a href="/white-papers/">White Papers</a>
           <a href="/index-methodology-papers/">Index Methodology Papers</a>
@@ -1261,7 +1271,7 @@ def site_footer() -> str:
 <footer class="footer">
   <div class="footer-inner">
     <div><h2>About</h2><p>{h(CENTER_NAME)} publishes structured open-access research outputs through EPINOVA LLC.</p></div>
-    <div><h2>Publications</h2><p><a href="/">Publication index</a><br><a href="/books/">Books</a><br><a href="/articles/">Articles</a><br><a href="/journal-articles/">Journal Articles</a><br><a href="/conference-papers/">Conference Papers</a><br><a href="/policy-briefs/">Policy Briefs</a><br><a href="/working-papers/">Working Papers</a><br><a href="/white-papers/">White Papers</a><br><a href="/index-methodology-papers/">Index Methodology Papers</a></p></div>
+    <div><h2>Publications</h2><p><a href="/">Publication index</a><br><a href="/books/">Books</a><br><a href="/articles/">Articles</a><br><a href="/journal-articles/">Journal Articles</a><br><a href="/conference-papers/">Conference Papers</a><br><a href="/policy-briefs/">Policy Briefs</a><br><a href="/research-communications/">Research Communications</a><br><a href="/working-papers/">Working Papers</a><br><a href="/white-papers/">White Papers</a><br><a href="/index-methodology-papers/">Index Methodology Papers</a></p></div>
     <div><h2>Links</h2><p><a href="{h(EPINOVA_MAIN_SITE)}">EPINOVA main site</a><br><a href="https://github.com/EPINOVALLC/EPINOVA-Research">GitHub repository</a></p></div>
     <div class="footer-bottom">Generated on {date.today().isoformat()} from EPINOVA metadata records and archived Articles.</div>
   </div>
@@ -1552,11 +1562,12 @@ def render_index_page(records: list[dict]) -> str:
         ("journal-articles", "C. Journal Articles"),
         ("conference-papers", "D. Conference Papers"),
         ("policy-briefs", "E. Policy Briefs"),
-        ("working-papers", "F. Working Papers"),
-        ("white-papers", "G. White Papers"),
-        ("policy-reports", "H. Policy Reports"),
-        ("research-reports", "I. Research Reports"),
-        ("index-methodology-papers", "J. Index Methodology Papers"),
+        ("research-communications", "F. Research Communications"),
+        ("working-papers", "G. Working Papers"),
+        ("white-papers", "H. White Papers"),
+        ("policy-reports", "I. Policy Reports"),
+        ("research-reports", "J. Research Reports"),
+        ("index-methodology-papers", "K. Index Methodology Papers"),
     ]
     records_by_category = defaultdict(list)
     for meta in records:
@@ -1595,6 +1606,10 @@ def render_index_page(records: list[dict]) -> str:
 def render_category_page(category: str, records: list[dict]) -> str:
     label = CATEGORY_LABELS.get(category, category.replace("-", " ").title())
 
+    description_html = ""
+    if category == "research-communications":
+        description_html = "<p>" + h('Concise publications presenting original theoretical contributions, scientific findings, technological innovations, and significant research advances, with explicit evidence status and limitations. Full technical implementation need not be disclosed; public release is subject to intellectual property and disclosure review.') + "</p>"
+
     if category == "working-papers":
         subgrouped = defaultdict(lambda: defaultdict(list))
         for meta in records:
@@ -1616,7 +1631,7 @@ def render_category_page(category: str, records: list[dict]) -> str:
         body = f"<main class='container'><p><a href='/'>← EPINOVA Publications</a></p><h1>{h(label)}</h1><p class='muted'>{len(records)} publication{'s' if len(records) != 1 else ''}</p>{''.join(sections)}</main>"
         return html_doc(f"{label} | {SITE_TITLE}", body)
 
-    if category in {"books", "book-chapters", "articles", "journal-articles", "conference-papers", "policy-briefs", "white-papers", "research-reports", "policy-reports", "index-methodology-papers"}:
+    if category in {"books", "book-chapters", "articles", "journal-articles", "conference-papers", "policy-briefs", "research-communications", "white-papers", "research-reports", "policy-reports", "index-methodology-papers"}:
         records_by_year = defaultdict(list)
         for meta in records:
             records_by_year[publication_year(meta)].append(meta)
@@ -1631,7 +1646,7 @@ def render_category_page(category: str, records: list[dict]) -> str:
                 original_html = f" <span class='muted'>· <a href='{h(original)}'>Original</a></span>" if category == "articles" and original else ""
                 items.append(f"<li>{id_html}<a href='{h(record_href(meta))}'>{h(title)}</a>{original_html}<br><span class='muted'>{h(meta.get('publication_type', ''))} · {h(meta.get('publication_date', ''))}</span></li>")
             year_sections.append(f"<div class='year-block'><h2>{h(year)}</h2><ul class='category-list'>{''.join(items)}</ul></div>")
-        body = f"<main class='container'><p><a href='/'>← EPINOVA Publications</a></p><h1>{h(label)}</h1><p class='muted'>{len(records)} publication{'s' if len(records) != 1 else ''}</p>{''.join(year_sections)}</main>"
+        body = f"<main class='container'><p><a href='/'>← EPINOVA Publications</a></p><h1>{h(label)}</h1><p class='muted'>{len(records)} publication{'s' if len(records) != 1 else ''}</p>{description_html}{''.join(year_sections)}</main>"
         return html_doc(f"{label} | {SITE_TITLE}", body)
 
     items = []
@@ -1701,6 +1716,7 @@ def main() -> None:
         category = meta.get("category", "uncategorized") or "uncategorized"
         category_groups[category].append(meta)
 
+    category_groups.setdefault("research-communications", [])
     for category, group_records in category_groups.items():
         if category in HIDDEN_CATEGORIES:
             continue

@@ -61,6 +61,7 @@ EPINOVA-Research/
 ├── Journal Article/
 ├── White Paper/
 ├── Policy Brief/
+├── Research Communication/
 ├── Policy Report/
 ├── Research Report/
 ├── Working Paper/
@@ -100,6 +101,8 @@ The `Conference Paper/` directory is used for full conference papers, proceeding
 
 The `White Paper/` directory is used for broader institutional white papers, conceptual frameworks, policy architectures, and strategic framework documents.
 
+The `Research Communication/` directory is used for concise theoretical, scientific, and technical communications and significant research updates approved for public release.
+
 The `docs/` directory contains the generated static publication site deployed through Cloudflare Pages.
 ## Publication Type Codes
 
@@ -111,6 +114,7 @@ The `docs/` directory contains the generated static publication site deployed th
 | Conference Paper | CP | Full conference papers, proceedings papers, and independently citable conference contributions presented or published through academic and professional conferences. |
 | White Paper | WHT | Institutional white papers presenting conceptual frameworks, policy architectures, strategic research, and official EPINOVA framework documents. |
 | Policy Brief | PB | Concise policy analysis, strategic assessment, crisis interpretation, and actionable recommendations. |
+| Research Communication | RC | Concise publications presenting original theoretical contributions, scientific findings, technological innovations, and significant research advances, with explicit evidence status and limitations. Full technical implementation need not be disclosed; public release is subject to intellectual property and disclosure review. |
 | Policy Report | PR | Policy-facing reports with more detailed background, evidence, and institutional implications. |
 | Research Report | RR | Full research reports, case studies, empirical analysis, and extended analytical outputs. |
 | Working Paper | WP | Academic drafts, theoretical exploration, pre-publication research, and developing arguments. |
@@ -123,6 +127,7 @@ Notes:
 - A book and its individual volumes should receive separate identifiers when each volume has distinct publication metadata, ISBN, and landing page.
 - EPUB and PDF manifestations of the same edition should normally share the same DOI unless the format materially changes how the work is cited.
 - Series relationships should be expressed through publication metadata rather than encoded into hierarchical DOI suffixes.
+- `RC` is used for Research Communication, including theoretical, scientific, and technical communications and research updates under one numbering series. The recommended identifier format is `EPINOVA-RC-2026-01`. RC is distinct from a full Working Paper or Research Report and does not imply peer review.
 - `WP` is reserved for Working Paper.
 - `WHT` is used for White Paper. The code is derived from “White” to avoid conflict with `WP`.
 - `IMP` is used for Index Methodology Paper, especially documents focused on how an index is constructed, measured, weighted, validated, and applied.
@@ -226,6 +231,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Policy Briefs
 
+- **EPINOVA-PB-2026-080** (2026-12-08)  
+  **Is Traditional Cryptography Dead in the Age of AI? Beyond Computational Hardness: Rethinking Information Security in an Era of AI and Quantum Computing**  
+  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
+  DOI: [10.67037/epinova.pb.2026.080](https://doi.org/10.67037/epinova.pb.2026.080)  
+  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-80/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-80)  
+  Source PDF: [`EPINOVA-2026-PB-80_Revised.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-80/EPINOVA-2026-PB-80_Revised.pdf)
+
 - **EPINOVA-PB-2026-079** (2026-11-23)  
   **Beyond SpaceX: The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power**  
   Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
@@ -253,13 +265,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.pb.2026.076](https://doi.org/10.67037/epinova.pb.2026.076)  
   Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-76/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-76)  
   Source PDF: [`If Strikes Resume Military Readiness, Regeneration, and Strategic Optionality in the U.S.–Israel–Iran Conflict.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-76/If%20Strikes%20Resume%20Military%20Readiness%2C%20Regeneration%2C%20and%20Strategic%20Optionality%20in%20the%20U.S.%E2%80%93Israel%E2%80%93Iran%20Conflict.pdf)
-
-- **EPINOVA-PB-2026-075** (2026-10-23)  
-  **The Reconfiguration of War Power: Cross-Theater Coupling, Strategic Capacity, and Asymmetric War Termination**  
-  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
-  DOI: [10.67037/epinova.pb.2026.075](https://doi.org/10.67037/epinova.pb.2026.075)  
-  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-75/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-75)  
-  Source PDF: [`The Reconfiguration of War Power Cross-Theater Coupling, Strategic Capacity, and Asymmetric War Termination.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-75/The%20Reconfiguration%20of%20War%20Power%20Cross-Theater%20Coupling%2C%20Strategic%20Capacity%2C%20and%20Asymmetric%20War%20Termination.pdf)
 
 ---
 

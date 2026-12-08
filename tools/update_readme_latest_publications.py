@@ -55,6 +55,7 @@ CATEGORY_ORDER = [
     "Conference Paper",
     "White Paper",
     "Policy Brief",
+    "Research Communication",
     "Policy Report",
     "Research Report",
     "Working Paper",
@@ -68,6 +69,7 @@ CATEGORY_LABELS = {
     "Conference Paper": "Conference Papers",
     "White Paper": "White Papers",
     "Policy Brief": "Policy Briefs",
+    "Research Communication": "Research Communications",
     "Policy Report": "Policy Reports",
     "Research Report": "Research Reports",
     "Working Paper": "Working Papers",
@@ -81,6 +83,7 @@ CATEGORY_CODES = {
     "Conference Paper": "CP",
     "White Paper": "WHT",
     "Policy Brief": "PB",
+    "Research Communication": "RC",
     "Policy Report": "PR",
     "Research Report": "RR",
     "Working Paper": "WP",
@@ -110,6 +113,9 @@ CATEGORY_DESCRIPTIONS = {
     ),
     "Policy Brief": (
         "Concise policy analysis, strategic assessment, crisis interpretation, and actionable recommendations."
+    ),
+    "Research Communication": (
+        'Concise publications presenting original theoretical contributions, scientific findings, technological innovations, and significant research advances, with explicit evidence status and limitations. Full technical implementation need not be disclosed; public release is subject to intellectual property and disclosure review.'
     ),
     "Policy Report": (
         "Policy-facing reports with more detailed background, evidence, and institutional implications."
@@ -623,7 +629,7 @@ def detect_top_level_dirs(paths: list[str]) -> set[str]:
 
 def build_repository_structure_section(paths: list[str]) -> str:
     """
-    Build README Repository Structure from actual repository folders.
+    Build README Repository Structure from actual folders and the reserved RC category.
     """
     existing_top_dirs = detect_top_level_dirs(paths)
 
@@ -633,7 +639,8 @@ def build_repository_structure_section(paths: list[str]) -> str:
         ordered_dirs.append("Articles")
 
     for dirname in CATEGORY_ORDER:
-        if dirname in existing_top_dirs or (ROOT / dirname).exists():
+        # RC is an established publication category even before its first release.
+        if dirname == "Research Communication" or dirname in existing_top_dirs or (ROOT / dirname).exists():
             ordered_dirs.append(dirname)
 
     for dirname in SUPPORT_DIRS:
@@ -688,6 +695,8 @@ def build_repository_structure_section(paths: list[str]) -> str:
         "",
         "The `White Paper/` directory is used for broader institutional white papers, conceptual frameworks, policy architectures, and strategic framework documents.",
         "",
+        "The `Research Communication/` directory is used for concise theoretical, scientific, and technical communications and significant research updates approved for public release.",
+        "",
         "The `docs/` directory contains the generated static publication site deployed through Cloudflare Pages.",
         "",
     ]
@@ -725,6 +734,7 @@ def build_publication_type_codes_section() -> str:
             "- A book and its individual volumes should receive separate identifiers when each volume has distinct publication metadata, ISBN, and landing page.",
             "- EPUB and PDF manifestations of the same edition should normally share the same DOI unless the format materially changes how the work is cited.",
             "- Series relationships should be expressed through publication metadata rather than encoded into hierarchical DOI suffixes.",
+            "- `RC` is used for Research Communication, including theoretical, scientific, and technical communications and research updates under one numbering series. The recommended identifier format is `EPINOVA-RC-2026-01`. RC is distinct from a full Working Paper or Research Report and does not imply peer review.",
             "- `WP` is reserved for Working Paper.",
             "- `WHT` is used for White Paper. The code is derived from “White” to avoid conflict with `WP`.",
             "- `IMP` is used for Index Methodology Paper, especially documents focused on how an index is constructed, measured, weighted, validated, and applied.",
@@ -967,9 +977,9 @@ def update_overview_text(readme_text: str) -> str:
     Update common old wording without rewriting the full Overview.
     """
     replacements = {
-        "- conceptual frameworks and white papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, and index methodology papers;",
-        "- conceptual frameworks, white papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, and index methodology papers;",
-        "- conceptual frameworks, white papers, and index methodology papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, and index methodology papers;",
+        "- conceptual frameworks and white papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, research communications, and index methodology papers;",
+        "- conceptual frameworks, white papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, research communications, and index methodology papers;",
+        "- conceptual frameworks, white papers, and index methodology papers;": "- books, conceptual frameworks, white papers, journal articles, conference papers, research communications, and index methodology papers;",
         "Index White Paper": "Index Methodology Paper",
         "Index White Papers": "Index Methodology Papers",
         "Index White Book": "Index Methodology Paper",
