@@ -1,11 +1,7 @@
-Policy Brief/2026/EPINOVA–2026–PB-80/EPINOVA-2026-PB-80_Revised.pdf
-Policy Brief/2026/EPINOVA–2026–PB-80/metadata.json
-docs/epinova-pb-2026-080/index.html
-docs/files/epinova-pb-2026-080/EPINOVA-2026-PB-80_Revised.pdf
-docs/research-communications/index.html
-tools/generate_landing_pages3.py
-tools/old/generate_landing_pages (3).py
-tools/old/update_readme_latest_publications.py
+Policy Brief/2026/EPINOVA–2026–PB-81/EPINOVA-2026-PB-81.pdf
+Policy Brief/2026/EPINOVA–2026–PB-81/metadata.json
+docs/epinova-pb-2026-081/index.html
+docs/files/epinova-pb-2026-081/EPINOVA-2026-PB-81.pdf
 .gitignore
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.html
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.md
@@ -849,6 +845,8 @@ Policy Brief/2026/EPINOVA–2026–PB-78/AI in China's Higher Education From Nat
 Policy Brief/2026/EPINOVA–2026–PB-78/metadata.json
 Policy Brief/2026/EPINOVA–2026–PB-79/Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf
 Policy Brief/2026/EPINOVA–2026–PB-79/metadata.json
+Policy Brief/2026/EPINOVA–2026–PB-80/EPINOVA-2026-PB-80_Revised.pdf
+Policy Brief/2026/EPINOVA–2026–PB-80/metadata.json
 Policy Report/2025/EPINOVA–2025–PR–01/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 Policy Report/2025/EPINOVA–2025–PR–01/metadata.json
 README.md
@@ -1680,6 +1678,7 @@ docs/epinova-pb-2026-076/index.html
 docs/epinova-pb-2026-077/index.html
 docs/epinova-pb-2026-078/index.html
 docs/epinova-pb-2026-079/index.html
+docs/epinova-pb-2026-080/index.html
 docs/epinova-pr-2025-001/index.html
 docs/epinova-pr-2025-01/index.html
 docs/epinova-rr-2025-001/index.html
@@ -1841,6 +1840,7 @@ docs/files/epinova-pb-2026-076/If Strikes Resume Military Readiness, Regeneratio
 docs/files/epinova-pb-2026-077/Political Transitions and Armed Bargaining in the U.S.–Israel–Iran Conflict.pdf
 docs/files/epinova-pb-2026-078/AI in China's Higher Education From National Strategy to Educational Value.pdf
 docs/files/epinova-pb-2026-079/Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf
+docs/files/epinova-pb-2026-080/EPINOVA-2026-PB-80_Revised.pdf
 docs/files/epinova-pr-2025-001/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 docs/files/epinova-pr-2025-01/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 docs/files/epinova-rr-2025-001/From Detection to Depletion Cost-Exchange Limits in the Russia–Ukraine Drone War.pdf
@@ -1905,6 +1905,7 @@ docs/index.html
 docs/journal-articles/index.html
 docs/policy-briefs/index.html
 docs/policy-reports/index.html
+docs/research-communications/index.html
 docs/research-reports/index.html
 docs/search/index.html
 docs/white-papers/index.html
@@ -1913,11 +1914,14 @@ repository_files.txt
 tools/checklist.txt
 tools/fix_all_mojibake.py
 tools/generate_landing_pages.py
+tools/generate_landing_pages3.py
 tools/import_epinova_articles.py
 tools/normalize_non_pb_metadata_ids.py
 tools/old/generate_landing_pages (2).py
+tools/old/generate_landing_pages (3).py
 tools/old/generate_landing_pages.py
 tools/old/import_epinova_articles.py
 tools/old/update_metadata_links.py
+tools/old/update_readme_latest_publications.py
 tools/update_metadata.py
 tools/update_readme_latest_publications.py

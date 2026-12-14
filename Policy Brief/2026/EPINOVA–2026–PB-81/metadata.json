@@ -1,0 +1,499 @@
+{
+  "epinova_id": "EPINOVA-PB-2026-081",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Policy Brief",
+  "category": "policy-briefs",
+  "publication_series": "EPINOVA Policy Brief Series",
+  "series_code": "PB",
+  "series_number": "2026-081",
+  "title": "Wealth in the Age of Intelligence",
+  "subtitle": "The AI Exclusion Line and the Reordering of Global Economic Power",
+  "full_title": "Wealth in the Age of Intelligence: The AI Exclusion Line and the Reordering of Global Economic Power",
+  "title_normalized": "wealth in the age of intelligence the ai exclusion line and the reordering of global economic power",
+  "publication_date": "2026-12-14",
+  "version": "v1.0",
+  "language": "en",
+  "status": "Published",
+  "visibility": "Public",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232",
+      "role": "author"
+    }
+  ],
+  "contributors": [],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.pb.2026.081",
+  "landing_page": "https://publications.epinova.org/epinova-pb-2026-081/",
+  "official_page": "https://epinova.org/policy-brief-1",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–2026–PB–81",
+      "scheme": "EPINOVA publication number",
+      "description": "Number printed on the PDF cover"
+    },
+    {
+      "identifier": "EPINOVA-2026-PB-81.pdf",
+      "scheme": "Source PDF filename"
+    }
+  ],
+  "description": "This policy brief examines the AI Exclusion Line and how wealth, AI access and economic power may change. Using a 195-country scope, 187 valid 2024 GDP-per-capita observations and 181 paired 2025 observations, it compares affordability, AI diffusion, productive capacity and value retention. It finds that relative adoption gains can coexist with widening absolute gaps and proposes tests of economic catch-up, incumbent reinforcement and labor-market change.",
+  "short_description": "The AI Exclusion Line is a potential financial constraint, not a measured social exclusion rate. This brief evaluates AI affordability, conversion into productive capacity and value retention across countries.",
+  "abstract": "This policy brief examines how artificial intelligence may reshape wealth, economic opportunity, and global economic power. Introducing the AI Exclusion Line as an initial financial constraint rather than a deterministic threshold for social exclusion, it distinguishes AI affordability, effective capability, productive conversion, domestic value retention, and economic distribution. Drawing on a 195-country scope, GDP-per-capita observations for 187 countries in 2024 and 181 matched countries in 2025, and evidence on AI adoption, research, economic activity, and labor markets, the analysis identifies substantial structural differences. It finds that relative improvements in AI adoption can coexist with widening absolute gaps, while economic convergence and causal employment effects remain unproven. Comparing the United States and China and examining household-level affordability, the brief develops conditional pathways of catch-up, incumbent reinforcement, marginalization, and relative decline. It recommends policies that prioritize effective access, productive capability, domestic value creation, labor-market adaptation, and equitable development rather than subscription uptake alone.",
+  "keywords": [
+    "Artificial intelligence",
+    "AI Exclusion Line",
+    "AI affordability",
+    "economic inequality",
+    "wealth and AI capability",
+    "AI diffusion",
+    "GDP per capita",
+    "productive capability",
+    "value retention",
+    "global economic power",
+    "labor-market adaptation",
+    "AI adoption",
+    "international development"
+  ],
+  "subjects": [
+    "AI governance and economics",
+    "Global economic development",
+    "Economics of AI access",
+    "AI subscription affordability",
+    "Wealth–AI capacity asymmetry",
+    "Economic convergence and divergence",
+    "Productivity and value distribution",
+    "Labor-market transformation",
+    "US–China economic comparison"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-14",
+      "date_type": "Issued",
+      "description": "Publication date on the PDF cover (December 14, 2026)"
+    },
+    {
+      "date": "2026-12-13",
+      "date_type": "Price/reference retrieval",
+      "description": "AI subscription price evidence retrieved December 13, 2026, according to the source PDF"
+    },
+    {
+      "date": "2026-12-14",
+      "date_type": "Metadata generated",
+      "description": "Local JSON metadata created after author-reported Crossref registration confirmation"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No explicit Creative Commons or other redistribution license appears in the supplied PDF; no license is inferred."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "EPINOVA-2026-PB-81.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full-text policy brief with country-level statistical appendices A and B",
+      "pages": 24
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "Policy Brief/2026/EPINOVA–2026–PB–81",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Expected repository only. No actual GitHub upload or website deployment was verified in this operation."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Policy Brief Series on AI Governance, Strategic Competition, Geopolitics, and Emerging Security",
+    "series_code": "PB",
+    "series_number": "2026-081"
+  },
+  "methodology": {
+    "framework_name": "AI Exclusion Line and Wealth–AI Capacity Conversion Framework",
+    "research_design": "Cross-national descriptive benchmarking with fixed country cohort, subscription-fee burden sensitivity, selected national household-distribution comparisons, published AI use/model/investment statistics and observational labor-market analyses; competing explanations and prospective tests. No national AI-attributable causal estimate.",
+    "country_universe": {
+      "count": 195,
+      "definition": "193 United Nations member states and two observer states",
+      "gdp_per_capita_2024_valid": 187,
+      "gdp_per_capita_2025_paired": 181,
+      "gdp_per_capita_2025_missing": 14,
+      "source": "World Bank WDI NY.GDP.PCAP.CD; source API update November 11, 2026; no missing-value imputation"
+    },
+    "affordability_scenarios": {
+      "monthly_fee_usd": [
+        20,
+        100,
+        200,
+        500
+      ],
+      "annual_fee_usd": [
+        240,
+        1200,
+        2400,
+        6000
+      ],
+      "unit": "US dollars for one hypothetical paid subscription; fixed cash obligation",
+      "interpretation": "GDP-per-capita burden is a macro benchmark, not individual disposable-income burden or a measured AI exclusion rate"
+    },
+    "principal_measurement_distinctions": [
+      "GDP per capita is output flow, not household wealth or disposable personal resources",
+      "Financial ability to pay is distinct from effective AI access and reliable task capability",
+      "AI adoption, model production and technical resources are distinct metrics",
+      "Productive adoption, realized output, retained domestic value and household income must not be collapsed",
+      "Descriptive labor correlations do not identify AI employment causation",
+      "Country means are not individual budgets or household-level exclusion probabilities"
+    ],
+    "comparative_cases": [
+      "195-country screening universe",
+      "187 valid GDP-per-capita observations in 2024",
+      "181 matched countries with 2025 GDP-per-capita observations",
+      "China household-income quintiles (2025)",
+      "United States consumer-expenditure quintile means (2025)",
+      "United States and China AI economy and development pathways",
+      "OECD unemployment and AI diffusion comparison"
+    ],
+    "limitations": "Macro and nominal-dollar benchmarks do not measure household wealth, personal residual budgets or paid AI use. Country AI-use coverage is incomplete. National GDP and personal earnings attributable to AI are not causally identified. Household examples use different units and income concepts. Some 2026 labor correlations are descriptive and selection sensitive. Proposed conversion mechanism and development pathways remain unvalidated.",
+    "research_status": "Descriptive cross-national analysis and evidence-bounded policy synthesis. Causal conversion mechanism and four developmental pathways are proposed, not independently validated.",
+    "source_basis": "World Bank WDI; Microsoft AI Economy Institute and associated AI diffusion reports; Stanford HAI AI Index 2026; official national labor and household surveys; BEA, BLS, OECD and NBS data; published research and international organization reports."
+  },
+  "ctcc_evidence_gates": [],
+  "propositions": [],
+  "case_evidence_stages": [],
+  "energy_buffer_measurements": [],
+  "scenario_matrix": null,
+  "key_findings": [
+    "AI affordability is an initial budget constraint, not proof of practical exclusion from useful AI or competitive opportunity.",
+    "The 195-country scope includes 187 valid 2024 and 181 paired 2025 GDP-per-capita observations; missing country data are not imputed.",
+    "Cross-country fixed-dollar subscription burden varies sharply by income, but GDP per capita cannot identify individual budgets or affordability rates.",
+    "China and U.S. household survey examples reveal within-country distribution differences but use incomparable survey units and income definitions.",
+    "National output per person, research and models, AI adoption, productive integration and power are distinct quantities; national scale and specialization matter.",
+    "For a matched 66-country adoption cohort, relative narrowing can coexist with a widening absolute gap; this does not prove income convergence.",
+    "Selected labor market correlations are descriptive and sensitive to comparison, coverage and confounding; aggregate unemployment cannot be interpreted as an AI displacement count.",
+    "Realized productivity gains, domestic value retention and resident median earnings require separate measurement.",
+    "Selective catch-up, incumbent reinforcement, marginalization and relative decline are alternative, testable paths rather than deterministic country classifications."
+  ],
+  "policy_recommendations": [
+    "Measure actual AI recurring costs, residual personal budgets and task-level access by income group; evaluate targeted portable support against free/open and training alternatives.",
+    "Support productive AI capability through independently evaluated firm and public-sector implementation, local-language tools, infrastructure and workforce competence.",
+    "Measure domestic value added, resident income, ownership, import payments and profit distribution without double counting.",
+    "Monitor hiring, entry-level positions, hours, earnings, transitions and worker mobility; test and discontinue ineffective retraining or access programs.",
+    "Convert existing economic strengths into productive advantage using task-level output, real income and supplier-resilience benchmarks.",
+    "Support equitable international development by addressing connectivity, skills, language and institutional constraints, with sustained outcome evaluation."
+  ],
+  "decision_triggers": [
+    {
+      "question": "When is AI financial exclusion a defensible individual-level finding?",
+      "required_evidence": "Observed personal disposable income, essential commitments, local effective price and alternative free/institutional access for a specified period.",
+      "status": "Not estimated in this cross-country GDP-per-capita benchmark."
+    },
+    {
+      "question": "When does AI access produce realized economic conversion?",
+      "required_evidence": "Credible task-level or economy-level counterfactuals showing sustained real productivity gains and income relative to a prespecified comparison.",
+      "status": "Conditional hypothesis, not causally validated."
+    },
+    {
+      "question": "When is policy support justified or discontinued?",
+      "required_evidence": "Predeclared budget, comparison group, verified task outcomes, resident economic benefit, transition and harm measures; 6–12 month pilots with review gates.",
+      "status": "Proposed implementation criteria, not regulatory mandates."
+    },
+    {
+      "question": "When can AI-related job loss be causally claimed?",
+      "required_evidence": "Occupation-, cohort- and firm-level exposure, pretrends, hiring and hours outcomes with credible counterfactual; aggregate unemployment alone is insufficient.",
+      "status": "Not causally identified by the descriptive correlations."
+    }
+  ],
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/policy-brief-1",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Policy Brief Series"
+    }
+  ],
+  "references": [
+    "Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August). Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence [Working paper, updated version]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+    "Bureau of Economic Analysis. (2026a, October 29). Personal income and outlays, September 2026 [Statistical release]. https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026/",
+    "Bureau of Economic Analysis. (2026b, November 25). GDP (second estimate) and corporate profits, 3rd quarter 2026 [Statistical release]. https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+    "Bureau of Labor Statistics. (2026, October 29). Consumer expenditures—2025 [Statistical release, Table 3]. https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+    "Central Statistics Office. (2026). Annual national accounts 2025: GNI* and de-globalised results. https://www.cso.ie/en/releasesandpublications/ep/p-ana/annualnationalaccounts2025/gniandde-globalisedresults/",
+    "Department for Business, Innovation, Science and Trade. (2026, October 29). Artificial intelligence sector study 2025. https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025/artificial-intelligence-sector-study-2025-web-version",
+    "Fan, R. Y., & Nguyen, H. M. (2026). Aggregate gains from AI and their distribution: Global evidence from usage data (IMF Working Paper No. 2026/147). International Monetary Fund. https://doi.org/10.5089/9798229051279.001",
+    "Gambacorta, L., Jappelli, T., & Oliviero, T. (2025). Exploring household adoption and usage of generative AI: New evidence from Italy (BIS Working Paper No. 1298). Bank for International Settlements. https://www.bis.org/publ/work1298.htm",
+    "Huang, J., Liu, Y., Wang, H., & Yu, S. (2026). Who takes the hit? The uneven impacts of generative AI on labor demand across countries [Working paper]. World Bank. https://thedocs.worldbank.org/en/doc/07f7fe676b8331172af31de2c3fc11e1-0050062026/",
+    "Humlum, A., & Vestergaard, E. (2025). Still waters, rapid currents: Early labor market transformation under generative AI (NBER Working Paper No. 33777; revised March 2026). National Bureau of Economic Research. https://doi.org/10.3386/w33777",
+    "Katz, R., & Jung, J. (2026). The macroeconomic effects of generative AI. Structural Change and Economic Dynamics, 79, 400–411. https://doi.org/10.1016/j.strueco.2026.05.013",
+    "Lavista Ferres, J. (2026a, May 7). The state of global AI diffusion in 2026. Microsoft On the Issues. https://blogs.microsoft.com/on-the-issues/2026/05/07/the-state-of-global-ai-diffusion-in-2026/",
+    "Lavista Ferres, J. (2026b, September 21). The continued state of global AI diffusion in 2026. Microsoft On the Issues. https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+    "Microsoft AI Economy Institute. (2026). Global AI adoption in 2025 [Data table]. https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economyinstitute/reports/global-ai-adoption-2025/",
+    "National Bureau of Statistics of China. (2026a, January 20). Households’ income and consumption expenditure in 2025. https://www.stats.gov.cn/english/PressRelease/202601/t20260120_1962356.html",
+    "National Bureau of Statistics of China. (2026b, February 28). Statistical communiqué of the People’s Republic of China on the 2025 national economic and social development. https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+    "National Bureau of Statistics of China. (2026c, October 19). National economy was generally stable with new achievement made in high-quality development in the first three quarters. https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965619.html",
+    "National Bureau of Statistics of China. (2026d, October 20). Households’ income and consumption expenditure in the first three quarters of 2026. https://www.stats.gov.cn/english/PressRelease/202610/t20261020_1965660.html",
+    "OECD. (2026a, June 11). Unemployment rates, April 2026 [Statistical release, Table 1]. https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/6/unemployment-rates-oecd-06-2026.pdf",
+    "OECD. (2026b, December 10). Unemployment rates, October 2026 [Statistical release, Table 1]. https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf",
+    "OpenAI. (n.d.-a). About ChatGPT Pro tiers. Retrieved December 13, 2026, from https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+    "OpenAI. (n.d.-b). What is ChatGPT Plus? Retrieved December 13, 2026, from https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+    "Otis, N. G., Clarke, R., Delecourt, S., Holtz, D., & Koning, R. (2026). The uneven impact of generative artificial intelligence on entrepreneurial performance: Evidence from a field experiment in Kenya. Management Science. Advance online publication. https://doi.org/10.1287/mnsc.2024.06909",
+    "Report AI. (2026, November 16). AI use by country 2026: Adoption across the world [Secondary data compilation]. https://report-ai.org/indexes/geography-of-ai/ai-use-by-country-2026/",
+    "Soto, P. E., Thieu, M., & Allen, J. S. (2026, July 17). The AI buildout and the economy: Publicly available data to assess AI’s impact. FEDS Notes. https://doi.org/10.17016/2380-7172.4119",
+    "Stanford Institute for Human-Centered Artificial Intelligence. (2026). AI index report 2026. https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "UNESCO. (2021, November 23). Recommendation on the ethics of artificial intelligence. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+    "United Nations. (n.d.-a). How do organizations and non-member states get observer status in the General Assembly? Ask DAG! Retrieved December 13, 2026, from https://ask.un.org/faq/14519",
+    "United Nations. (n.d.-b). Who are the current members of the UN? Ask DAG! Retrieved December 13, 2026, from https://ask.un.org/faq/14345",
+    "US Census Bureau. (2026, September 15). Income, poverty and health insurance coverage in the United States: 2025 [Press release]. https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html",
+    "World Bank. (n.d.-a). GDP per capita (current US$) [Data set]. World Development Indicators. Retrieved December 12–13, 2026, from https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+    "World Bank. (n.d.-b). World Bank country and lending groups. Retrieved December 13, 2026, from https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups",
+    "World Bank. (2025). Digital progress and trends report 2025: Strengthening AI foundations. https://www.worldbank.org/en/publication/dptr2025-ai-foundations",
+    "World Bank. (2026, August 4). AI offers lifeline to developing economies in an era of weak growth [Press release]. https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth",
+    "Xinhua. (2026a, February 5). China’s internet user base hits 1.125 billion as AI adoption surges. State Council of China. https://english.www.gov.cn/archive/statistics/202602/05/content_WS698442cac6d00ca5f9a08edc.html",
+    "Xinhua. (2026b, August 4). China’s AI industry tops 1.2 trln yuan in 2025, up 40 pct. State Council of China. https://english.www.gov.cn/archive/statistics/202608/04/content_WS6a71a1d2c6d00ca5f9a0c894.html"
+  ],
+  "recommended_citation": "Wu, S. (2026). Wealth in the age of intelligence: The AI exclusion line and the reordering of global economic power (Policy Brief No. EPINOVA–2026–PB–81). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.081",
+  "citation_apa": "Wu, S. (2026). Wealth in the age of intelligence: The AI exclusion line and the reordering of global economic power (Policy Brief No. EPINOVA–2026–PB–81). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.081",
+  "short_citation": "Wu (2026), Wealth in the Age of Intelligence, EPINOVA–2026–PB–81.",
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "Personal AI Exclusion Line: Annual Subscription Budget Thresholds",
+      "pages": [
+        3
+      ],
+      "description": "Four annual subscription-fee lines for a hypothetical provider; not observed population exclusion distribution."
+    },
+    {
+      "number": "Figure 2",
+      "title": "China: Income-Group Means and Four Annual Fee Lines",
+      "pages": [
+        4
+      ],
+      "description": "Comparison of 2025 income quintile mean disposable income and hypothetical annual subscription costs; log scale."
+    },
+    {
+      "number": "Figure 3",
+      "title": "Estimated AI Use and Unemployment Change, 2024–2025",
+      "pages": [
+        7
+      ],
+      "description": "Descriptive OECD country-level use vs unemployment changes with selected G7 and axis-extrema labels; no causal AI labor inference."
+    },
+    {
+      "number": "Figure 4",
+      "title": "Relative Improvement and a Widening Absolute Adoption Gap",
+      "pages": [
+        9
+      ],
+      "description": "Matched 66-country high- and upper-middle-income diffusion measures; relative improvement and widening absolute gap may coexist."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Three Distinct Thresholds",
+      "pages": [
+        3
+      ],
+      "description": "Financial, capability and competitive thresholds and their distinct evidence requirements."
+    },
+    {
+      "number": "Table 2",
+      "title": "Country Benchmark: Common 181-Country Cohort",
+      "pages": [
+        3
+      ],
+      "description": "Subscription costs and threshold counts on an equally matched cross-national cohort."
+    },
+    {
+      "number": "Table 3",
+      "title": "China: Annual Fee as a Share of Quintile Mean Disposable Income, 2025",
+      "pages": [
+        4
+      ],
+      "description": "Five income groups and four annual subscription-fee burdens as percentage of quintile means."
+    },
+    {
+      "number": "Table 4",
+      "title": "Selected Economies: GDP per Capita, AI Use and Model Production",
+      "pages": [
+        5
+      ],
+      "description": "Selected economies compared along distinct income, adoption and model-production measures."
+    },
+    {
+      "number": "Table 5",
+      "title": "Operational Variables and Competing Explanations",
+      "pages": [
+        5
+      ],
+      "description": "Five stages for measuring resources, AI capacity, conversion, retention and distribution with alternative explanations."
+    },
+    {
+      "number": "Table 6",
+      "title": "Selected Economic Evidence and Measurement Boundaries",
+      "pages": [
+        6
+      ],
+      "description": "US, China, UK and model-based evidence with noninterchangeable economic outcome definitions."
+    },
+    {
+      "number": "Table 7",
+      "title": "2026 Use Change and Unemployment Change by 2024 GDPpc Floor",
+      "pages": [
+        8
+      ],
+      "description": "Subset Pearson correlations and nominal uncertainty intervals with explicit limitations."
+    },
+    {
+      "number": "Table 8",
+      "title": "US–China Economic and AI Indicators, 2025–2026",
+      "pages": [
+        8
+      ],
+      "description": "GDP per capita, notable AI models, investment, adoption and labor/real economy indicators."
+    },
+    {
+      "number": "Table 9",
+      "title": "Paired 2026 Adoption by Income Group and Screening Vintage",
+      "pages": [
+        9
+      ],
+      "description": "Upper-middle and high-income matched groups by GDP-per-capita screening vintage."
+    },
+    {
+      "number": "Table 10",
+      "title": "Four Conditional Development Paths and Observable Tests",
+      "pages": [
+        10
+      ],
+      "description": "Selective catch-up, incumbent reinforcement, marginalization and relative decline with falsification conditions."
+    },
+    {
+      "number": "Table 11",
+      "title": "Policy Priorities by Economic Structure",
+      "pages": [
+        12
+      ],
+      "description": "Differentiated policies for large AI producers, small high-income, middle-income and infrastructure-constrained economies."
+    }
+  ],
+  "appendices": [
+    {
+      "label": "Appendix A",
+      "title": "Cross-National Subscription Burden, 2024",
+      "pages": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "description": "Full 2024 cross-national nominal GDP-per-capita subscription burden comparison, with country ranks, fee scenarios and missing cases."
+    },
+    {
+      "label": "Appendix B",
+      "title": "Cross-National Subscription Burden, 2025",
+      "pages": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "description": "181 observed 2025 country comparisons and 14 unavailable cases; no imputation; uses unrounded WDI inputs for ranks and ratios."
+    }
+  ],
+  "measurement_rules": {
+    "individual_affordability": "Recurring subscription cost versus actual personal residual budget, not GDP per capita.",
+    "capability": "Task-level quality, access limits, cost and comparison are required to certify useful AI capability.",
+    "country_coverage": "Do not imply complete 195-country GDP coverage; 187 valid 2024 and 181 paired 2025 observations are used.",
+    "income_units": "Do not equate 2025 Chinese per-capita disposable income and U.S. consumer-unit pretax means.",
+    "economic_additionality": "Distinguish AI-related investment proxy, AI industry scale, GVA, resident-income effects and verified economy-wide counterfactual gains.",
+    "labor_causation": "Descriptive use–unemployment association is not causal identification of layoffs or wages.",
+    "diffusion": "Absolute gap and relative diffusion may move in different directions; adoption is not productive use or economic convergence.",
+    "development_pathways": "Four conditional pathways require predeclared comparable real outcome measures and multi-year observation.",
+    "missingness": "No WDI value imputation; unknown observations remain unknown."
+  },
+  "funding": {
+    "statement": "No publication-specific grant or funding acknowledgment is specified in the supplied PDF.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "The PDF states that EPINOVA retains a consolidated data, code and provenance package, including API/CSV exports and country reconciliation code, but gives no public repository link. The actual package was not provided or independently inspected in this metadata task.",
+    "repository_url": ""
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This publication is based on publicly available information, official documents, relevant research, and the author’s independent analysis. It does not represent the official views of any government, institution, or organization discussed. The findings and recommendations are intended solely for independent research and policy discussion and do not constitute legal, regulatory, or professional advice.",
+  "metadata_source": {
+    "source_file": "EPINOVA-2026-PB-81.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Direct PyMuPDF extraction of native text and PDF properties; independent enumeration of all 36 bibliography entries from PDF pages 13–14 with hyphenated URL repair; exact figure/table heading counts and physical page mapping; SHA-256 calculated from local source bytes; Earlier 68-field policy brief metadata schema adapted.",
+    "created_by": "EPINOVA LLC",
+    "created_date": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "notes": "Source PDF is dated December 14, 2026 and has 24 physical pages, 4 figures, 11 tables, 36 references, and Appendices A (2024) and B (2025). DOI registration is recorded on the basis of the author’s confirmation; Crossref deposit log and references deposit not independently inspected. The proposed public landing page and GitHub upload were not verified. Local PDF and JSON are not evidence of a successful Google Drive A archive; archive remains PENDING. The brief reports use of official WDI and other third-party data; original underlying research data/code bundle was not available for reanalysis here. No causal validation is claimed."
+  },
+  "pdf_metadata": {
+    "title": "Wealth in the Age of Intelligence: The AI Exclusion Line and the Reordering of Global Economic Power",
+    "author": "Shaoyuan Wu",
+    "subject": "Policy Brief | EPINOVA–2026–PB–81",
+    "keywords": "Artificial Intelligence; AI Exclusion Line; Wealth–AI Capacity Asymmetry; AI Adoption; Economic Transformation; Global Economic Power; Economic Inequality; AI Governance",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261213095524-05'00'",
+    "modification_date": "D:20261213095524-05'00'",
+    "pages": 24,
+    "sha256": "dc7933e570310e30ef964077d87ecaf8bf51c19698814ac608ac52182a2033c5",
+    "file_size_bytes": 2269928
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.pb.2026.081",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-pb-2026-081/",
+    "crossref_doi_suffix": "epinova.pb.2026.081",
+    "record_type": "report",
+    "registration_status": "Registered (author reported receipt of Crossref confirmation; provider confirmation log not independently inspected)"
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Policy Brief"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.pb.2026.081",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.pb.2026.081",
+    "registered_url": "https://publications.epinova.org/epinova-pb-2026-081/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 36
+  }
+}

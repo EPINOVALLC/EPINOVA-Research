@@ -231,6 +231,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Policy Briefs
 
+- **EPINOVA-PB-2026-081** (2026-12-14)  
+  **Wealth in the Age of Intelligence: The AI Exclusion Line and the Reordering of Global Economic Power**  
+  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
+  DOI: [10.67037/epinova.pb.2026.081](https://doi.org/10.67037/epinova.pb.2026.081)  
+  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-81/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-81)  
+  Source PDF: [`EPINOVA-2026-PB-81.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-81/EPINOVA-2026-PB-81.pdf)
+
 - **EPINOVA-PB-2026-080** (2026-12-08)  
   **Is Traditional Cryptography Dead in the Age of AI? Beyond Computational Hardness: Rethinking Information Security in an Era of AI and Quantum Computing**  
   Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
@@ -258,13 +265,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.pb.2026.077](https://doi.org/10.67037/epinova.pb.2026.077)  
   Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-77/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-77)  
   Source PDF: [`Political Transitions and Armed Bargaining in the U.S.–Israel–Iran Conflict.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-77/Political%20Transitions%20and%20Armed%20Bargaining%20in%20the%20U.S.%E2%80%93Israel%E2%80%93Iran%20Conflict.pdf)
-
-- **EPINOVA-PB-2026-076** (2026-11-02)  
-  **If Strikes Resume: Military Readiness, Regeneration, and Strategic Optionality in the U.S.–Israel–Iran Conflict**  
-  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
-  DOI: [10.67037/epinova.pb.2026.076](https://doi.org/10.67037/epinova.pb.2026.076)  
-  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-76/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-76)  
-  Source PDF: [`If Strikes Resume Military Readiness, Regeneration, and Strategic Optionality in the U.S.–Israel–Iran Conflict.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-76/If%20Strikes%20Resume%20Military%20Readiness%2C%20Regeneration%2C%20and%20Strategic%20Optionality%20in%20the%20U.S.%E2%80%93Israel%E2%80%93Iran%20Conflict.pdf)
 
 ---
 
