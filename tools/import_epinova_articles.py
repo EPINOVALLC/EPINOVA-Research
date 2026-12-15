@@ -4,6 +4,7 @@ import time
 import mimetypes
 import argparse
 import os
+import shutil
 import requests
 import html2text
 import xml.etree.ElementTree as ET
@@ -421,7 +422,7 @@ def sitemap_to_catalog_items() -> list[dict]:
 
             seen_urls.add(url)
             guessed_title = title_guess_from_article_url(url)
-            guessed_date = publication_date_from_lastmod(record.get("lastmod", ""))
+            guessed_date = ""  # sitemap lastmod is modification time, not publication time
 
             discovered.append({
                 "date": guessed_date,
@@ -488,26 +489,65 @@ def article_identity_key(url: str) -> str:
     return normalize_url(url).lower()
 
 
-def extract_published_date(soup: BeautifulSoup) -> str:
-    """Use explicit page publication metadata; never silently fabricate today's date."""
-    selectors = [
-        'meta[property="article:published_time"]',
-        'meta[itemprop="datePublished"]',
-        'meta[name="datePublished"]',
-        'time[datetime]',
-    ]
+# Verified publication dates from the original EPINOVA post headers.
+VERIFIED_PUBLICATION_DATES = {
+    "article:the-limits-of-america’s-political-reset": "2026-11-04",
+    "article:measuring-ai-beyond-models-the-gaidcef-four-volume-framework": "2026-07-13",
+}
+MONTH_DATE = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}"
+
+
+def valid_iso_date(raw: str) -> str:
+    match = re.match(r"^(\d{4}-\d{2}-\d{2})(?:$|T|\s)", (raw or "").strip())
+    if match:
+        try:
+            return datetime.strptime(match.group(1), "%Y-%m-%d").date().isoformat()
+        except ValueError:
+            pass
+    return ""
+
+
+def visible_publication_date(visible_text: str, title: str) -> str:
+    """Only parse date labels or GoDaddy date/category lines near the post title."""
+    lines = [clean_text(line) for line in (visible_text or "").splitlines() if clean_text(line)]
+    title_key = normalize_slug(title)
+    if not title_key or title_key == "untitled":
+        return ""
+    starts = [i for i, line in enumerate(lines) if normalize_slug(line) == title_key]
+    for start in starts:
+        dates = set()
+        # Limit the search to the article's opening metadata, not dates in the prose.
+        for line in lines[start+1:start+19]:
+            match = re.fullmatch(r"(?:Date:\s*|Published(?: on)?:\s*)?(" + MONTH_DATE + r")\s*(?:\|\s*[^|]+)?", line, re.I)
+            if match:
+                try:
+                    dates.add(datetime.strptime(match.group(1), "%B %d, %Y").date().isoformat())
+                except ValueError:
+                    pass
+            match = re.fullmatch(r"(?:Date|Published(?: on)?):\s*(\d{4}-\d{2}-\d{2})", line, re.I)
+            if match and valid_iso_date(match.group(1)):
+                dates.add(valid_iso_date(match.group(1)))
+        if len(dates) == 1:
+            return dates.pop()
+        if len(dates) > 1:
+            return ""  # conflicting header evidence: do not guess
+    return ""
+
+
+def extract_published_date(soup: BeautifulSoup, visible_text: str = "", title: str = "") -> str:
+    """Explicit publication metadata first, then post-header text; not sitemap lastmod."""
+    selectors = ['meta[property="article:published_time"]', 'meta[itemprop="datePublished"]',
+                 'meta[name="datePublished"]', '[itemprop="datePublished"][datetime]']
     for selector in selectors:
-        node = soup.select_one(selector)
-        if node:
-            raw = node.get("content") or node.get("datetime") or ""
-            m = re.match(r"^(\d{4}-\d{2}-\d{2})", raw)
-            if m:
-                return m.group(1)
+        for node in soup.select(selector):
+            date = valid_iso_date(node.get("content") or node.get("datetime") or "")
+            if date:
+                return date
     for node in soup.select('script[type="application/ld+json"]'):
         match = re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})', node.string or node.get_text())
-        if match:
-            return match.group(1)
-    return ""
+        if match and valid_iso_date(match.group(1)):
+            return valid_iso_date(match.group(1))
+    return visible_publication_date(visible_text, title) or visible_publication_date(soup.get_text("\n", strip=True), title)
 
 
 def clean_text(text: str) -> str:
@@ -1119,6 +1159,7 @@ def try_archive_catalog_item(item: dict, order_number: int) -> dict | None:
             if title in {"EIPINOVA", "EPINOVA", "Publications", "Articles"}:
                 title = expected_title
             description = get_description(soup)
+            page_publication_date = extract_published_date(soup, visible_text, title)
 
             article_text_reference = extract_article_text_from_visible_text(visible_text, expected_title)
             if len(article_text_reference) < 250 and skip_strict_title_validation:
@@ -1147,7 +1188,9 @@ def try_archive_catalog_item(item: dict, order_number: int) -> dict | None:
                 article_node = build_article_html_from_text(soup, article_text_reference)
                 article_text = article_text_reference
 
-            publication_date = extract_published_date(soup) or expected_date or "undated"
+            publication_date = (page_publication_date
+                                or VERIFIED_PUBLICATION_DATES.get(article_identity_key(final_url), "")
+                                or valid_iso_date(expected_date) or "undated")
             folder_name = f"{publication_date}_{normalize_slug(expected_title)[:80]}"
             out_dir = OUTPUT_DIR / folder_name
             out_dir.mkdir(parents=True, exist_ok=True)
@@ -1281,19 +1324,98 @@ def write_indexes(results: list[dict]) -> tuple[list[dict], list[dict], Path, Pa
     return archived, failed, index_path, failed_path
 
 
+def repair_undated_records(results: list[dict], allow_network: bool = True) -> int:
+    """Repair existing archives without re-downloading their bodies or images.
+    Preserve an original copy outside Articles; never overwrite a destination folder.
+    """
+    repaired = 0
+    for row in results:
+        if row.get("status") != "archived" or valid_iso_date(row.get("date", "")):
+            continue
+        old = Path(row.get("folder") or ".")
+        if not old.is_absolute():
+            old = OUTPUT_DIR / old.name
+        if not old.is_dir():
+            old = OUTPUT_DIR / old.name
+        if not old.is_dir() or old.resolve().parent != OUTPUT_DIR.resolve():
+            print(f"Date repair skipped (folder unavailable): {row.get('title')}")
+            continue
+        try:
+            metadata = json.loads((old / "metadata.json").read_text(encoding="utf-8"))
+            url = row.get("url") or metadata.get("original_page", "")
+            title = metadata.get("title") or row.get("title", "")
+            html_path = old / "article.html"
+            txt_path = old / "article.txt"
+            html = html_path.read_text(encoding="utf-8")
+            visible = txt_path.read_text(encoding="utf-8")
+            date = (valid_iso_date(metadata.get("publication_date", ""))
+                    or VERIFIED_PUBLICATION_DATES.get(article_identity_key(url), "")
+                    or extract_published_date(BeautifulSoup(html, "html.parser"), visible, title))
+            if not date and allow_network and is_article_url_from_sitemap(url):
+                raw, text, final_url = render_page(url)
+                if article_identity_key(final_url) == article_identity_key(url):
+                    date = extract_published_date(BeautifulSoup(raw, "html.parser"), text, title)
+            if not date:
+                print(f"Date still unverified: {title}")
+                continue
+            suffix = old.name.removeprefix("undated_") if old.name.startswith("undated_") else normalize_slug(row.get("expected_title") or title)[:80]
+            new = OUTPUT_DIR / f"{date}_{suffix}"
+            if new.exists() and new.resolve() != old.resolve():
+                print(f"Date repair skipped (destination exists): {new}")
+                continue
+            # Backup outside the publication tree so site builders do not list duplicates.
+            backup_root = OUTPUT_DIR.parent / (OUTPUT_DIR.name + "_DateRepair_Backups")
+            backup_root.mkdir(parents=True, exist_ok=True)
+            backup = backup_root / (old.name + "_" + datetime.now().strftime("%Y%m%d%H%M%S%f"))
+            shutil.copytree(old, backup)
+            metadata["publication_date"] = date
+            metadata["repository_folder"] = f"Articles/{new.name}"
+            metadata["publication_date_repair"] = {"previous": row.get("date", "undated"), "source": "verified original post or explicit post header"}
+            if isinstance(metadata.get("epinova_id"), str):
+                metadata["epinova_id"] = metadata["epinova_id"].replace("EPINOVA-ART-undated-", f"EPINOVA-ART-{date[:4]}-", 1)
+            for key in ("recommended_citation", "citation_apa", "copyright"):
+                if isinstance(metadata.get(key), str):
+                    metadata[key] = re.sub(r"(?i)\bundated\b", date[:4], metadata[key], count=1)
+            if old.resolve() != new.resolve():
+                old.rename(new)
+            try:
+                for name in ("article.html", "article.md", "article.txt"):
+                    f = new / name
+                    if f.exists():
+                        value = f.read_text(encoding="utf-8")
+                        value = re.sub(r"(?i)(Publication date:</strong>\s*|Publication date:\s*)undated\b", lambda m: m.group(1) + date, value, count=1)
+                        f.write_text(value, encoding="utf-8")
+                (new / "metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
+            except Exception:
+                print(f"Repair write failed; original backup: {backup}")
+                raise
+            row["date"] = date
+            row["folder"] = str(new.resolve())
+            repaired += 1
+            write_indexes(results)
+            print(f"Date repaired: {date} | {title}")
+        except Exception as exc:
+            print(f"Date repair failed: {row.get('title')} | {exc}")
+    return repaired
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Archive EPINOVA articles (incrementally).")
     parser.add_argument("--latest-only", action="store_true", help="Import only the newest dated manual catalog article(s), leaving older records untouched.")
     parser.add_argument("--no-discovery", action="store_true", help="Use the hand-curated article catalog only.")
     parser.add_argument("--force", action="store_true", help="Re-import previously archived articles.")
+    parser.add_argument("--repair-dates-only", action="store_true", help="Repair undated archives without reimporting articles.")
+    parser.add_argument("--offline-dates", action="store_true", help="Repair dates from existing files and verified overrides only.")
     args = parser.parse_args()
+    if args.repair_dates_only and (args.latest_only or args.force):
+        parser.error("--repair-dates-only cannot be combined with --latest-only or --force")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     manual_items = catalog_to_seed_urls()
     if args.latest_only:
         latest_date = max((x["date"] for x in manual_items if x.get("date")), default="")
         manual_items = [x for x in manual_items if latest_date and x["date"] == latest_date]
-    do_discovery = not (args.no_discovery or args.latest_only)
+    do_discovery = not (args.no_discovery or args.latest_only or args.repair_dates_only)
     sitemap_items = sitemap_to_catalog_items() if do_discovery and AUTO_DISCOVER_FROM_SITEMAP else []
     listing_items = article_listing_to_catalog_items() if do_discovery and AUTO_DISCOVER_FROM_ARTICLE_LISTING else []
 
@@ -1321,6 +1443,12 @@ def main() -> None:
         except Exception as exc:
             raise RuntimeError(f"Existing index cannot be read; refusing to overwrite: {index_file} | {exc}") from exc
     results = previous[:]
+    if not args.latest_only:
+        repaired = repair_undated_records(results, allow_network=not args.offline_dates)
+        print(f"Publication dates repaired: {repaired}")
+    if args.repair_dates_only:
+        write_indexes(results)
+        return
 
     def record_key(row):
         url = row.get("url", "")
@@ -1348,6 +1476,9 @@ def main() -> None:
 
         print(f"[{i}/{len(catalog_items)}] Importing: {item['title']}")
         result = try_archive_catalog_item(item, i)
+        if result and result.get("status") == "failed" and old and old.get("status") == "archived":
+            print("  Re-import failed; preserving previous archived index record.")
+            continue
         if result:
             result["order_number"] = i
             result["total_items"] = len(catalog_items)
