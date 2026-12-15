@@ -1,0 +1,94 @@
+{
+  "epinova_id": "EPINOVA-ART-2026-jepa-the-death-of-llms",
+  "title": "JEPA: The Death of LLMs?",
+  "full_title": "JEPA: The Death of LLMs?",
+  "subtitle": "",
+  "creators": [
+    {
+      "name": "Shaoyuan Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232"
+    }
+  ],
+  "category": "articles",
+  "resource_type": "Text",
+  "publication_type": "Article",
+  "publication_date": "2026-12-15",
+  "version": "v1.0",
+  "status": "Archived from EPINOVA GoDaddy blog",
+  "language": "en",
+  "publisher": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+  "place": "Carrollton, Georgia, United States",
+  "doi": "To be assigned after Crossref registration",
+  "previous_doi": "",
+  "abstract": "Why a More Efficient Model of the World May Not Be a More Complete Understanding of It",
+  "description": "Why a More Efficient Model of the World May Not Be a More Complete Understanding of It",
+  "keywords": [],
+  "subjects": [
+    "AI governance",
+    "Strategic systems analysis",
+    "Technology policy"
+  ],
+  "license": {
+    "title": "All rights reserved",
+    "url": ""
+  },
+  "copyright": "© 2026 EPINOVA LLC. All rights reserved.",
+  "recommended_citation": "Wu, Shaoyuan. (2026). JEPA: The Death of LLMs?. EPINOVA LLC. https://epinova.org/f/jepa-the-death-of-llms",
+  "citation_apa": "Wu, Shaoyuan. (2026). JEPA: The Death of LLMs?. EPINOVA LLC. https://epinova.org/f/jepa-the-death-of-llms",
+  "original_page": "https://epinova.org/f/jepa-the-death-of-llms",
+  "canonical_url": "",
+  "source_status": "archived_from_godaddy_blog_with_images",
+  "repository_folder": "Articles/2026-12-15_jepa-the-death-of-llms",
+  "official_page": "https://epinova.org/f/jepa-the-death-of-llms",
+  "alternate_identifiers": [
+    {
+      "scheme": "URL",
+      "identifier": "https://epinova.org/f/jepa-the-death-of-llms",
+      "description": "Original EPINOVA article page."
+    }
+  ],
+  "related_works": [],
+  "references": [],
+  "files": [
+    {
+      "filename": "article.html",
+      "content_type": "text/html",
+      "description": "Archived HTML copy of the original EPINOVA article, including locally preserved images."
+    },
+    {
+      "filename": "article.md",
+      "content_type": "text/markdown",
+      "description": "Markdown preservation copy of the article."
+    },
+    {
+      "filename": "article.txt",
+      "content_type": "text/plain",
+      "description": "Plain-text preservation copy of the article."
+    },
+    {
+      "filename": "assets/image-001.jpg",
+      "original_url": "https://img1.wsimg.com/isteam/stock/QzOdGn3/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280",
+      "content_type": "image/jpeg",
+      "description": "Locally archived image from the original EPINOVA article."
+    },
+    {
+      "filename": "assets/image-002.jpg",
+      "original_url": "https://img1.wsimg.com/isteam/ip/72794385-c268-4646-803e-f2c2f2ffba70/%E5%9B%BE%E7%89%871-4fea5ae.png/:/rs=w:1280",
+      "content_type": "image/jpeg",
+      "description": "Locally archived image from the original EPINOVA article."
+    },
+    {
+      "filename": "assets/image-003.png",
+      "original_url": "https://img1.wsimg.com/isteam/ip/72794385-c268-4646-803e-f2c2f2ffba70/%E5%9B%BE%E7%89%872.png/:/rs=w:1280",
+      "content_type": "image/png",
+      "description": "Locally archived image from the original EPINOVA article."
+    },
+    {
+      "filename": "assets/image-004.jpg",
+      "original_url": "https://img1.wsimg.com/isteam/ip/72794385-c268-4646-803e-f2c2f2ffba70/%E5%9B%BE%E7%89%873.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280",
+      "content_type": "image/jpeg",
+      "description": "Locally archived image from the original EPINOVA article."
+    }
+  ]
+}

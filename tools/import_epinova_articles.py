@@ -55,6 +55,8 @@ CREATOR = {
 }
 
 ARTICLE_CATALOG = [
+    # 2026-12-15: public URL supplied by the author; page metadata takes precedence.
+    ("2026-12-15", "JEPA: The Death of LLMs?"),
     # 2026-11-01: exact public URL supplied by the author, checked at import time.
     ("2026-11-01", "Beyond the Adviser Role: Knowledge, Power, and Autonomous Agency in International Relations"),
     # Latest manually confirmed article. Sitemap auto-discovery should also find it.
@@ -144,6 +146,8 @@ ARTICLE_CATALOG = [
 ]
 
 MANUAL_URL_OVERRIDES = {
+    "JEPA: The Death of LLMs?":
+        "https://epinova.org/f/jepa-the-death-of-llms",
     "Beyond the Adviser Role: Knowledge, Power, and Autonomous Agency in International Relations":
         "https://epinova.org/f/beyond-the-adviser-role",
     # Latest manually confirmed article.
@@ -1279,7 +1283,7 @@ def write_indexes(results: list[dict]) -> tuple[list[dict], list[dict], Path, Pa
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Archive EPINOVA articles (incrementally).")
-    parser.add_argument("--latest-only", action="store_true", help="Import just Beyond the Adviser Role, leaving old records untouched.")
+    parser.add_argument("--latest-only", action="store_true", help="Import only the newest dated manual catalog article(s), leaving older records untouched.")
     parser.add_argument("--no-discovery", action="store_true", help="Use the hand-curated article catalog only.")
     parser.add_argument("--force", action="store_true", help="Re-import previously archived articles.")
     args = parser.parse_args()
@@ -1287,7 +1291,8 @@ def main() -> None:
 
     manual_items = catalog_to_seed_urls()
     if args.latest_only:
-        manual_items = [x for x in manual_items if "beyond the adviser role" in x["title"].lower()]
+        latest_date = max((x["date"] for x in manual_items if x.get("date")), default="")
+        manual_items = [x for x in manual_items if latest_date and x["date"] == latest_date]
     do_discovery = not (args.no_discovery or args.latest_only)
     sitemap_items = sitemap_to_catalog_items() if do_discovery and AUTO_DISCOVER_FROM_SITEMAP else []
     listing_items = article_listing_to_catalog_items() if do_discovery and AUTO_DISCOVER_FROM_ARTICLE_LISTING else []

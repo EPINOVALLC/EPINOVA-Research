@@ -1,7 +1,92 @@
-Policy Brief/2026/EPINOVA–2026–PB-81/EPINOVA-2026-PB-81.pdf
-Policy Brief/2026/EPINOVA–2026–PB-81/metadata.json
-docs/epinova-pb-2026-081/index.html
-docs/files/epinova-pb-2026-081/EPINOVA-2026-PB-81.pdf
+Articles/2026-12-15_jepa-the-death-of-llms/article.html
+Articles/2026-12-15_jepa-the-death-of-llms/article.md
+Articles/2026-12-15_jepa-the-death-of-llms/article.txt
+Articles/2026-12-15_jepa-the-death-of-llms/assets/image-001.jpg
+Articles/2026-12-15_jepa-the-death-of-llms/assets/image-002.jpg
+Articles/2026-12-15_jepa-the-death-of-llms/assets/image-003.png
+Articles/2026-12-15_jepa-the-death-of-llms/assets/image-004.jpg
+Articles/2026-12-15_jepa-the-death-of-llms/metadata.json
+Articles/undated_jepa-the-death-of-llms/article.html
+Articles/undated_jepa-the-death-of-llms/article.md
+Articles/undated_jepa-the-death-of-llms/article.txt
+Articles/undated_jepa-the-death-of-llms/assets/image-001.png
+Articles/undated_jepa-the-death-of-llms/assets/image-002.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-003.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-004.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-005.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-006.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-007.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-008.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-009.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-010.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-011.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-012.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-013.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-014.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-015.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-016.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-017.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-018.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-019.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-020.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-021.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-022.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-023.jpg
+Articles/undated_jepa-the-death-of-llms/assets/image-024.png
+Articles/undated_jepa-the-death-of-llms/assets/image-025.jpg
+Articles/undated_jepa-the-death-of-llms/metadata.json
+Articles/undated_who-secures-the-ai-companies-that-secure-nations/article.html
+Articles/undated_who-secures-the-ai-companies-that-secure-nations/article.md
+Articles/undated_who-secures-the-ai-companies-that-secure-nations/article.txt
+Articles/undated_who-secures-the-ai-companies-that-secure-nations/assets/image-001.jpg
+Articles/undated_who-secures-the-ai-companies-that-secure-nations/metadata.json
+Research Communications/2026/EPINOVA–RC–2026–001/EPINOVA-2026-RC-01.pdf
+Research Communications/2026/EPINOVA–RC–2026–001/metadata.json
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/article.html
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/article.md
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/article.txt
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/assets/image-001.jpg
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/assets/image-002.jpg
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/assets/image-003.png
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/assets/image-004.jpg
+docs/articles/archive/2026-12-15_jepa-the-death-of-llms/metadata.json
+docs/articles/archive/undated_jepa-the-death-of-llms/article.html
+docs/articles/archive/undated_jepa-the-death-of-llms/article.md
+docs/articles/archive/undated_jepa-the-death-of-llms/article.txt
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-001.png
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-002.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-003.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-004.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-005.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-006.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-007.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-008.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-009.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-010.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-011.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-012.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-013.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-014.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-015.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-016.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-017.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-018.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-019.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-020.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-021.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-022.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-023.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-024.png
+docs/articles/archive/undated_jepa-the-death-of-llms/assets/image-025.jpg
+docs/articles/archive/undated_jepa-the-death-of-llms/metadata.json
+docs/articles/archive/undated_who-secures-the-ai-companies-that-secure-nations/article.html
+docs/articles/archive/undated_who-secures-the-ai-companies-that-secure-nations/article.md
+docs/articles/archive/undated_who-secures-the-ai-companies-that-secure-nations/article.txt
+docs/articles/archive/undated_who-secures-the-ai-companies-that-secure-nations/assets/image-001.jpg
+docs/articles/archive/undated_who-secures-the-ai-companies-that-secure-nations/metadata.json
+docs/epinova-2026-rc-01/index.html
+docs/files/epinova-2026-rc-01/EPINOVA-2026-RC-01.pdf
+tools/old/import_epinova_articles (2).py
 .gitignore
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.html
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.md
@@ -847,6 +932,8 @@ Policy Brief/2026/EPINOVA–2026–PB-79/Beyond SpaceX The Philippines and the N
 Policy Brief/2026/EPINOVA–2026–PB-79/metadata.json
 Policy Brief/2026/EPINOVA–2026–PB-80/EPINOVA-2026-PB-80_Revised.pdf
 Policy Brief/2026/EPINOVA–2026–PB-80/metadata.json
+Policy Brief/2026/EPINOVA–2026–PB-81/EPINOVA-2026-PB-81.pdf
+Policy Brief/2026/EPINOVA–2026–PB-81/metadata.json
 Policy Report/2025/EPINOVA–2025–PR–01/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 Policy Report/2025/EPINOVA–2025–PR–01/metadata.json
 README.md
@@ -1679,6 +1766,7 @@ docs/epinova-pb-2026-077/index.html
 docs/epinova-pb-2026-078/index.html
 docs/epinova-pb-2026-079/index.html
 docs/epinova-pb-2026-080/index.html
+docs/epinova-pb-2026-081/index.html
 docs/epinova-pr-2025-001/index.html
 docs/epinova-pr-2025-01/index.html
 docs/epinova-rr-2025-001/index.html
@@ -1841,6 +1929,7 @@ docs/files/epinova-pb-2026-077/Political Transitions and Armed Bargaining in the
 docs/files/epinova-pb-2026-078/AI in China's Higher Education From National Strategy to Educational Value.pdf
 docs/files/epinova-pb-2026-079/Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf
 docs/files/epinova-pb-2026-080/EPINOVA-2026-PB-80_Revised.pdf
+docs/files/epinova-pb-2026-081/EPINOVA-2026-PB-81.pdf
 docs/files/epinova-pr-2025-001/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 docs/files/epinova-pr-2025-01/Nonlinear Uncertainty in Drone Warfare Why Indeterminacy Outperforms Precision in Contested ISR Environments.pdf
 docs/files/epinova-rr-2025-001/From Detection to Depletion Cost-Exchange Limits in the Russia–Ukraine Drone War.pdf

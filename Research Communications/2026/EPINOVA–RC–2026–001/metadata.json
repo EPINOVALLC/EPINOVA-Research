@@ -1,0 +1,443 @@
+{
+  "epinova_id": "EPINOVA-2026-RC-01",
+  "record_type": "Publication",
+  "resource_type": "Text",
+  "publication_type": "Research Communication",
+  "category": "research-communications",
+  "publication_series": "EPINOVA Research Communications Series",
+  "series_code": "RC",
+  "series_number": "2026-001",
+  "title": "The Architectural AI Information Cocoon: JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models",
+  "subtitle": "JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models",
+  "publication_date": "2026-12-15",
+  "version": "v1.0 (metadata record version; PDF edition not specified)",
+  "language": "en",
+  "status": "Published (author-reported Crossref confirmation)",
+  "visibility": "Public publication; URL availability not independently verified",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232",
+      "role": "author"
+    }
+  ],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "10.67037/epinova.rc.2026.001",
+  "landing_page": "https://publications.epinova.org/epinova-2026-rc-01/",
+  "official_page": "",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–2026–RC–01",
+      "scheme": "EPINOVA publication number",
+      "description": "Identifier printed on source PDF"
+    },
+    {
+      "identifier": "EPINOVA-2026-RC-01.pdf",
+      "scheme": "Source PDF filename"
+    }
+  ],
+  "description": "This research communication examines JEPA’s predictive abstractions and their relationship to large language models. It proposes the architectural AI information cocoon, explaining how task-efficient representations may omit later-relevant distinctions, create shared blind spots, and reinforce cognitive lock-in. Information-theoretic counterexamples and published studies motivate recoverability audits, independent evidence pathways, and evaluation; JEPA is not claimed to replace LLMs.",
+  "abstract": "The Joint-Embedding Predictive Architecture (JEPA) offers an alternative to predicting every observable detail by learning predictive relationships in representation space. This approach can improve representation learning, physical prediction, planning, and computational efficiency. Yet the claim that JEPA will displace large language models (LLMs) raises a deeper question: who determines which information is relevant, and what becomes unavailable when intelligence operates on a selectively abstracted world? Drawing on the analogy of perceptual audio compression, information bottleneck theory, and the author's earlier analysis of cognitive cocoons, this communication proposes the architectural AI information cocoon: a persistent, consequential restriction on accessible distinctions that is difficult for a system or its users to detect or overcome. A minimal information-theoretic counterexample separates present-task sufficiency from future-task sufficiency; recent world-model studies illustrate both the benefits and risks of feature selection. Three propositions connect conditional abstraction, shared epistemic blindness, and feedback-driven cognitive lock-in. JEPA is neither inherently deficient nor an established replacement for LLMs. Its significance lies in exposing a broader trade-off between efficient cognition and epistemic openness. The paper proposes comparative evaluation, recoverability audits, and representational diversity as safeguards.",
+  "keywords": [
+    "JEPA",
+    "large language models",
+    "information bottleneck",
+    "perceptual compression",
+    "architectural AI information cocoon",
+    "epistemic omission",
+    "cognitive diversity",
+    "world models"
+  ],
+  "subjects": [
+    "Artificial intelligence",
+    "Joint-Embedding Predictive Architecture",
+    "Predictive world models",
+    "Large language models",
+    "Information bottleneck",
+    "Epistemic reachability",
+    "Representational sufficiency",
+    "Conditional information loss",
+    "Cognitive cocoon",
+    "AI epistemic monoculture",
+    "Information recoverability",
+    "Continual learning",
+    "Governance of AI infrastructure"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-15",
+      "date_type": "Issued",
+      "description": "Date stated on source PDF cover"
+    },
+    {
+      "date": "2026-12-15",
+      "date_type": "PDF created",
+      "description": "Date from PDF embedded creation metadata (UTC-05:00)"
+    },
+    {
+      "date": "2026-12-15",
+      "date_type": "Metadata generated",
+      "description": "Local JSON metadata creation following user-reported Crossref registration confirmation"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No Creative Commons or other reuse license was found in the supplied PDF; none inferred."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "EPINOVA-2026-RC-01.pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "pages": 13,
+      "size_bytes": 1417766,
+      "sha256": "3db8213581b0b0af591c581996dc07489bc8e328c770945d3ca28713d21c44cb",
+      "description": "Full-text research communication; PDF not modified; public download URL not independently verified."
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "",
+  "methodology": {
+    "framework_name": "Architectural AI Information Cocoon",
+    "research_design": "Conceptual and analytical research communication: architectural objective comparisons, information-theoretic counterexamples, evidence synthesis of cited external studies, three conditional propositions, and proposed comparative experiments. Not a new empirical benchmark.",
+    "comparison_scope": "JEPA-family predictive embedding objectives, autoregressive language models, reconstructive objectives, hybrid systems, and adaptive sensing/retrieval; not an unconditional model-family ranking.",
+    "formal_counterexamples": [
+      {
+        "example": "Current- versus future-task sufficiency",
+        "setup": "Independent fair binary variables A and B; X=(A,B), Z=A, initial target Y0=A, later target Y1=B.",
+        "deduction": "Access to Z alone permits accuracy 1 for Y0 and at most 1/2 for Y1; I(B;Z)=0 and H(B|Z)=1 bit.",
+        "evidence_type": "Analytical counterexample; no physical measurement."
+      },
+      {
+        "example": "Operational inaccessibility versus destroyed information",
+        "setup": "Independent fair signs U,V; Z=(U,V); later label T=UV.",
+        "deduction": "I(T;Z)=1 bit, a nonlinear decoder is perfect but an affine linear classifier reaches at most 75% under balanced inputs.",
+        "evidence_type": "Analytical capacity counterexample; not observed JEPA performance."
+      }
+    ],
+    "published_external_results": "Source discusses I-JEPA, V-JEPA 2/2.1, LeWorldModel, SADL, INTACT, VL-JEPA, StepJEPA and Van Assel (2026) PushT stress test. These are attributed reports, not locally replicated experiments.",
+    "external_example": "PushT nuisance-patch example attributed to Van Assel (2026): task-irrelevant patch 0.31% image area; gray 79.0%, episode-stable color 1.1%, frame-varying color 67.7% across 10 paired training seeds; not independently replicated.",
+    "proposed_evaluation": "Matched data/compute/memory/external information budgets; initial-vs-later task relevance switch, stable-vs-stochastic nuisance, encoder/predictor probes, full-observation reference, independent seeds and held-out task families; measure recoverability, joint omissions, uncertainty and total costs.",
+    "validation_status": "Conceptual arguments and analytic examples presented; comparative research agenda proposed but not executed in this publication; external experiments not independently reproduced."
+  },
+  "dimensions": [
+    {
+      "code": "L1",
+      "name": "Social",
+      "mechanism": "Selective exposure",
+      "potential_escape": "Independent sources and social networks",
+      "validation_status": "Proposed overlapping layer, not validated universal taxonomy."
+    },
+    {
+      "code": "L2",
+      "name": "Algorithmic",
+      "mechanism": "Ranking and filtering",
+      "potential_escape": "Alternative search and ranking rules",
+      "validation_status": "Proposed overlapping layer, not validated universal taxonomy."
+    },
+    {
+      "code": "L3",
+      "name": "Generative AI",
+      "mechanism": "Training and output selection",
+      "potential_escape": "Independent models, retrieval and verification",
+      "validation_status": "Proposed overlapping layer, not validated universal taxonomy."
+    },
+    {
+      "code": "L4",
+      "name": "Architectural AI",
+      "mechanism": "Sensing and representation omit or alias distinctions",
+      "potential_escape": "Independent sensing, original evidence and richer encoders",
+      "validation_status": "Architectural cocoon is a proposed condition-dependent mechanism."
+    },
+    {
+      "code": "L5",
+      "name": "Adaptive cognitive lock-in",
+      "mechanism": "Earlier restrictions affect later learning and observation",
+      "potential_escape": "Exploration, replay, revisable relevance criteria",
+      "validation_status": "Self-reinforcing mechanism is hypothetical and requires longitudinal testing."
+    }
+  ],
+  "key_findings": [
+    "Predicting learned representations can offer benefits for efficient perception, anticipation and planning, but does not establish that JEPA replaces LLMs.",
+    "JEPA is a family of objectives; a predictive embedding model can coexist or be combined with token-generation objectives, and absence from predictor output is not proof of encoder information loss.",
+    "Predictability and relevance are different: details that are irrelevant today may matter for future tasks, safety or scientific discovery.",
+    "The MP3 analogy illustrates purpose-conditioned fidelity rather than literal equivalent compression or a universal inferiority of JEPA.",
+    "A formal two-bit example shows current-task sufficiency does not imply future-task sufficiency under an omitted independent feature.",
+    "An affine readout can fail even when the decisive label is fully contained in the representation; weak probing alone cannot establish destroyed information.",
+    "The architectural AI information cocoon is proposed as persistent consequential omission with limited or unrecognized recoverability, distinct from ordinary compression or social filter bubbles.",
+    "Multiple downstream models using a shared insufficient upstream representation may exhibit agreement without independent epistemic corroboration.",
+    "Adaptive experience selection may amplify early omissions, but this feedback mechanism has not been empirically established in the paper.",
+    "External world-model findings are discussed as attributed research and were not independently replicated for this communication."
+  ],
+  "policy_recommendations": [
+    "For high-stakes systems, audit sensing, data collection, encoder, predictor, inference, and downstream evidence pathways separately.",
+    "When lawful and proportionate, retain or permit selective access to original or higher-fidelity evidence to diagnose omitted distinctions.",
+    "Evaluate diversity of independent observation and representation sources rather than counting brands or downstream agents alone.",
+    "Benchmark predictive, reconstructive and hybrid objectives under matched resource conditions including shifted-task and rare-event tests.",
+    "Test feature recovery with linear/nonlinear probes, varying data budgets and deployed decision modules before asserting irreversible information loss.",
+    "Measure benefits against privacy, security, retention cost, reliability and reacquisition cost."
+  ],
+  "watchpoints": [
+    "Evidence that a fixed predictive representation preserves or reacquires future-relevant features at least as well as alternatives under matched budgets would weaken the proposed architecture-specific risk in that setting.",
+    "Separately identify failures attributable to sensors, training data, encoder, predictor, downstream readout, or inaccessible raw data.",
+    "Distinguish shared upstream blind spots from genuinely independent confirmation; directly measure joint omission and conditional error correlation.",
+    "Proposed feedback-driven cognitive lock-in requires future longitudinal experiments, not inference from one-step accuracy.",
+    "Externally reported model performance numbers require reproduction before being treated as confirmed EPINOVA experimental results."
+  ],
+  "references": [
+    "Assran, M., Bardes, A., Fan, D., Garrido, Q., Howes, R., Komeili, M., Muckley, M., Rizvi, A., Roberts, C., Sinha, K., Zholus, A., Arnaud, S., Gejji, A., Martin, A., Hogan, F. R., Dugas, D., Bojanowski, P., Khalidov, V., Labatut, P., … Ballas, N. (2025). V-JEPA 2: Self-supervised video models enable understanding, prediction and planning [Preprint]. arXiv. https://arxiv.org/abs/2506.09985",
+    "Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., & Ballas, N. (2023). Self-supervised learning from images with a joint-embedding predictive architecture. In 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (pp. 15619–15629). IEEE. https://doi.org/10.1109/CVPR52729.2023.01499",
+    "Baghersad, M., & Huang, C. D. (2026). Epistemic monoculture in risk assessment: Common-cause blind spots in human–AI teaming. Risk Analysis, 46(12), e70418. https://doi.org/10.1111/risa.70418",
+    "Bommasani, R., Creel, K. A., Kumar, A., Jurafsky, D., & Liang, P. (2022). Picking on the same person: Does algorithmic monoculture lead to outcome homogenization? Advances in Neural Information Processing Systems, 35, 3663–3678. https://proceedings.neurips.cc/paper_files/paper/2022/hash/17a234c91f746d9625a75cf8a8731ee2-Abstract-Conference.html",
+    "Brandenburg, K. (1999, September). MP3 and AAC explained. In Proceedings of the AES 17th International Conference: High-Quality Audio Coding (Paper 17-009). Audio Engineering Society. https://aes.org/publications/elibrary/elibrary-page/?id=8079",
+    "Chen, D., Shukor, M., Moutakanni, T., Chung, W., Yu, J., Kasarla, T., Bolourchi, A., LeCun, Y., & Fung, P. (2025). VL-JEPA: Joint embedding predictive architecture for vision-language (Version 1) [Preprint]. arXiv. https://arxiv.org/abs/2512.10942v1",
+    "Elshabrawy, A., Utiyama, M., & Aji, A. F. (2026). StepJEPA: Step-level joint-embedding prediction as a paradigm for adaptive latent reasoning in language models (Version 3) [Preprint]. arXiv. https://arxiv.org/abs/2611.40377v3",
+    "Huang, H., LeCun, Y., & Balestriero, R. (2025). LLM-JEPA: Large language models meet joint embedding predictive architectures [Preprint]. arXiv. https://arxiv.org/abs/2509.14252",
+    "Kleinberg, J., & Raghavan, M. (2021). Algorithmic monoculture and social welfare. Proceedings of the National Academy of Sciences, 118(22), e2018340118. https://doi.org/10.1073/pnas.2018340118",
+    "LeCun, Y. (2022). A path towards autonomous machine intelligence [Position paper]. OpenReview. https://openreview.net/forum?id=BZ5a1r-kVsf",
+    "Maes, L., Le Lidec, Q., Scieur, D., LeCun, Y., & Balestriero, R. (2026). LeWorldModel: Stable end-to-end joint-embedding predictive architecture from pixels [Preprint]. arXiv. https://arxiv.org/abs/2603.19312",
+    "Messeri, L., & Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. Nature, 627, 49–58. https://doi.org/10.1038/s41586-024-07146-0",
+    "Mur-Labadia, L., Muckley, M., Bar, A., Assran, M., Sinha, K., Rabbat, M., LeCun, Y., Ballas, N., & Bardes, A. (2026). V-JEPA 2.1: Unlocking dense features in video self-supervised learning [Preprint]. arXiv. https://arxiv.org/abs/2603.14482",
+    "Sun, J., Feng, Y., Liu, M., Xu, H., Ye, L., Han, Z., Bai, H., Zhang, Y., Zhao, H., & Zhang, G. (2026). SADL: On the demand-supply geometry of representation collapse [Preprint]. arXiv. https://arxiv.org/abs/2611.21596",
+    "Sun, J., Geng, Q., Du, J., Xu, H., Wang, Y., Liu, M., Wang, Q., Yang, G., Huang, Z., Luo, H., Chen, J., Zhang, H., Hong, Z., Wang, J., Zhu, Y., Feng, Y., Wang, Z., Dong, F., Zhao, H., & Zhang, G. (2026). INTACT: Isomorphic intent-to-action learning for search-free world models (Version 2) [Preprint]. arXiv. https://arxiv.org/abs/2607.26056v2",
+    "Tishby, N., Pereira, F. C., & Bialek, W. (1999). The information bottleneck method. Proceedings of the 37th Annual Allerton Conference on Communication, Control, and Computing, 368–377. https://arxiv.org/abs/physics/0004057",
+    "Van Assel, H. (2026, October 2). Feature selection in world models: A spectral view [Research note]. https://huguesva.github.io/blog/2026/world-models/",
+    "Wu, S. (2025, April 8). AI: From information cocoon to cognitive cocoon? EPINOVA. https://publications.epinova.org/articles/archive/2025-04-08_ai-from-information-cocoon-to-cognitive-cocoon/article"
+  ],
+  "recommended_citation": "Wu, S. (2026). The architectural AI information cocoon: JEPA, the limits of predictive abstraction, and the future of large language models (Research Communication No. EPINOVA-2026-RC-01). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.rc.2026.001",
+  "citation_apa": "Wu, S. (2026). The architectural AI information cocoon: JEPA, the limits of predictive abstraction, and the future of large language models (Research Communication No. EPINOVA-2026-RC-01). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.rc.2026.001",
+  "short_citation": "Wu (2026), The Architectural AI Information Cocoon, EPINOVA-2026-RC-01.",
+  "imprint": {
+    "title": "EPINOVA Research Communications Series",
+    "series": "Research Communications",
+    "institution": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+    "location": "United States",
+    "publisher": "EPINOVA LLC",
+    "publisher_unit": "Global AI Governance and Policy Research Center",
+    "edition": "Not specified in the supplied PDF",
+    "date": "2026-12-15",
+    "pagination": "13 pages"
+  },
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "A Schematic Joint-Embedding Predictive Architecture",
+      "page": 2,
+      "description": "Conceptual schematic of context and target representations with predictor and optional conditioning.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 2",
+      "title": "Three Possible Directions for Language and Predictive Architectures",
+      "page": 4,
+      "description": "Conceptual alternatives: specialization, coexistence and hybrid language/predictive architectures; not empirical forecasts.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 3",
+      "title": "Conditional Relevance and the MP3 Analogy",
+      "page": 5,
+      "description": "Purpose-dependent relevance and the limits of the MP3 analogy; illustrations do not measure information loss.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 4",
+      "title": "Predictability and Planning Success in the PushT Stress Test",
+      "page": 6,
+      "description": "Externally reported PushT stress-test means for gray, episode-stable and frame-varying nuisance patches; not independently reproduced.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 5",
+      "title": "From the Objective World to Decision Evidence",
+      "page": 7,
+      "description": "Conceptual distinctions between objective world, observable world, collected evidence, represented world and decision evidence.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 6",
+      "title": "Current-Task Sufficiency Versus Future-Task Sufficiency",
+      "page": 8,
+      "description": "Analytic two-bit counterexample separating current-task sufficiency and later-task insufficiency; theoretical values, not measurements.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 7",
+      "title": "The Formation of Shared Architectural Blind Spots",
+      "page": 10,
+      "description": "Shared upstream representational omissions can induce correlated downstream epistemic blind spots; conceptual mechanism.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    },
+    {
+      "number": "Figure 8",
+      "title": "The Feedback Mechanism of Adaptive Cognitive Lock-In",
+      "page": 11,
+      "description": "Hypothesized representation–experience feedback and possible escape paths; not a validated universal effect.",
+      "source": "Conceptual author figure or cited external results; see source PDF caption"
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Five Layers of Information and Cognitive Restriction",
+      "page": 9,
+      "description": "Five candidate overlapping layers of information/cognitive restriction, their sources, detectability, and potential escape paths.",
+      "source": "Author conceptual analysis and proposed study design; see source PDF caption"
+    },
+    {
+      "number": "Table 2",
+      "title": "Proposed Evaluation Matrix",
+      "page": 12,
+      "description": "Proposed matched comparative tests for objectives, predictability, readout limits, evidence access, and shared architecture; not completed experiments.",
+      "source": "Author conceptual analysis and proposed study design; see source PDF caption"
+    }
+  ],
+  "appendices": [],
+  "funding": {
+    "statement": "No publication-specific funding award or grant is stated in the PDF.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "No publication-specific executable benchmark package, model training run or source-code release is supplied by this communication. Proposed experiments are not presented as completed.",
+    "repository_url": "",
+    "validation_status": "Not provided or independently verified."
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This Research Communication presents independent conceptual and analytical research. It distinguishes established findings, externally reported evidence, analytical counterexamples, and proposed hypotheses. Unless stated otherwise, external experimental results have not been independently replicated. Conclusions remain subject to further empirical investigation and scientific revision.",
+  "metadata_source": {
+    "source_file": "EPINOVA-2026-RC-01.pdf",
+    "source_type": "PDF",
+    "extraction_method": "Direct text and PDF property extraction using PyMuPDF; source page screenshots inspected; 18 APA bibliography entries transcribed and checked against PDF embedded hyperlink destinations; figure/table headings enumerated per page; SHA-256 computed from original PDF bytes; metadata adapted to EPINOVA 68-key schema.",
+    "created_by": "EPINOVA LLC (ChatGPT-assisted metadata generation)",
+    "created_date": "2026-12-15",
+    "last_updated": "2026-12-15",
+    "notes": "The author reports receipt of Crossref confirmation; the actual provider confirmation log was not inspected. Proposed landing page has not been independently verified. No separate reference deposit, public website or GitHub deployment verified. Google Drive A archiving not completed. No new JEPA experiments reported; external study findings not independently replicated. Source PDF not modified."
+  },
+  "pdf_metadata": {
+    "title": "The Architectural AI Information Cocoon: JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models",
+    "author": "Shaoyuan Wu",
+    "subject": "Research Communication | EPINOVA-2026-RC-01",
+    "keywords": "JEPA; large language models; world models; information bottleneck; architectural AI information cocoon; epistemic reachability; cognitive diversity; predictive abstraction",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261215102807-05'00'",
+    "modification_date": "D:20261215102807-05'00'",
+    "pages": 13,
+    "sha256": "3db8213581b0b0af591c581996dc07489bc8e328c770945d3ca28713d21c44cb",
+    "file_size_bytes": 1417766,
+    "pdf_format": "PDF 1.7"
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.rc.2026.001",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-2026-rc-01/",
+    "crossref_doi_suffix": "epinova.rc.2026.001",
+    "record_type": "report",
+    "registration_status": "Author reports successful Crossref registration; provider log and DOI resolution not independently verified."
+  },
+  "datacite": {
+    "status": "not_registered_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Research Communication"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_user_reported_email",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.rc.2026.001",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.rc.2026.001",
+    "registered_url": "https://publications.epinova.org/epinova-2026-rc-01/",
+    "registered_url_verified": false,
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 18
+  },
+  "title_normalized": "the architectural ai information cocoon jepa the limits of predictive abstraction and the future of large language models",
+  "contributors": [],
+  "copyright": "not_specified_in_pdf",
+  "previous_doi": "",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Existing EPINOVA research repository context; RC-01 folder path, file upload and public availability not independently verified."
+  },
+  "series_information": {
+    "series_name": "Research Communications Series on original theoretical contributions, scientific findings, technological innovations, and significant research advances.",
+    "series_code": "RC",
+    "series_number": "2026-001",
+    "series_description": "Series description reproduced from source PDF sidebar."
+  },
+  "related_works": [
+    {
+      "relation": "References",
+      "identifier": "https://publications.epinova.org/articles/archive/2025-04-08_ai-from-information-cocoon-to-cognitive-cocoon/article",
+      "scheme": "URL",
+      "resource_type": "Article",
+      "description": "Wu (2025) earlier cognitive cocoon article explicitly cited in RC-01."
+    }
+  ],
+  "full_title": "The Architectural AI Information Cocoon: JEPA, the Limits of Predictive Abstraction, and the Future of Large Language Models",
+  "propositions": [
+    {
+      "number": 1,
+      "text": "Current-task representational sufficiency does not imply future-task sufficiency when future tasks may depend on omitted distinctions.",
+      "page": 9,
+      "evidence_status": "Formal/analytic counterexample supporting a conditional distinction; not empirical JEPA validation."
+    },
+    {
+      "number": 2,
+      "text": "Where tools depend exclusively on a common non-sufficient representation, downstream agreement cannot establish independent corroboration about a distinction that representation does not preserve.",
+      "page": 11,
+      "evidence_status": "Conditional analytical proposition; independent system-level benchmark not reported."
+    },
+    {
+      "number": 3,
+      "text": "Under resource constraints and representation-dependent experience selection, early omissions may become self-reinforcing constraints on future capability acquisition.",
+      "page": 11,
+      "evidence_status": "Proposed feedback hypothesis; requires longitudinal empirical testing."
+    }
+  ],
+  "short_description": "Introduces the architectural AI information cocoon and compares JEPA with LLMs; distinguishes task-specific predictive fidelity from future epistemic access and proposes tests for omitted, inaccessible or recoverable evidence.",
+  "data_sources": [
+    {
+      "name": "Source PDF publication and cited literature",
+      "kind": "Research communication and published/cited work",
+      "status": "PDF read and bibliography transcribed; cited works not independently validated in this metadata task."
+    },
+    {
+      "name": "Van Assel (2026) PushT feature-selection stress test",
+      "kind": "External reported model experiments",
+      "status": "Reported in RC-01, not independently reproduced by EPINOVA in this communication."
+    },
+    {
+      "name": "Two formal representational counterexamples",
+      "kind": "Theoretical mathematical constructions",
+      "status": "Analytical examples stated in the paper, not observational datasets."
+    }
+  ]
+}
