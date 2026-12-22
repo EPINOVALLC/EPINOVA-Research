@@ -231,6 +231,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Policy Briefs
 
+- **EPINOVA-PB-2026-082** (2026-12-22)  
+  **Who Controls Access to Frontier AI? Platform Power, Public Responsibility, and the Risk of an AI-Privileged Society**  
+  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
+  DOI: [10.67037/epinova.pb.2026.082](https://doi.org/10.67037/epinova.pb.2026.082)  
+  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-82/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-82)  
+  Source PDF: [`EPINOVA-2026-PB-82.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-82/EPINOVA-2026-PB-82.pdf)
+
 - **EPINOVA-PB-2026-081** (2026-12-14)  
   **Wealth in the Age of Intelligence: The AI Exclusion Line and the Reordering of Global Economic Power**  
   Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
@@ -258,13 +265,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.pb.2026.078](https://doi.org/10.67037/epinova.pb.2026.078)  
   Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-78/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-78)  
   Source PDF: [`AI in China's Higher Education From National Strategy to Educational Value.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-78/AI%20in%20China%27s%20Higher%20Education%20From%20National%20Strategy%20to%20Educational%20Value.pdf)
-
-- **EPINOVA-PB-2026-077** (2026-11-09)  
-  **Political Transitions and Armed Bargaining in the U.S.–Israel–Iran Conflict: Political Transitions, Credible Constraints, and the Limits of Military Leverage**  
-  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
-  DOI: [10.67037/epinova.pb.2026.077](https://doi.org/10.67037/epinova.pb.2026.077)  
-  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-77/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-77)  
-  Source PDF: [`Political Transitions and Armed Bargaining in the U.S.–Israel–Iran Conflict.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-77/Political%20Transitions%20and%20Armed%20Bargaining%20in%20the%20U.S.%E2%80%93Israel%E2%80%93Iran%20Conflict.pdf)
 
 ---
 
