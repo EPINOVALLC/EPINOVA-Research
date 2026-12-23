@@ -17,15 +17,15 @@
   "isbn": "979-8-89958-005-5",
   "doi": "10.67037/epinova.bk.2026.006",
   "doi_verification_status": "Printed in the first-edition copyright page; external registration and resolution not independently verified",
-  "publication_date": null,
+  "publication_date": "2026-12-18",
   "publication_year": 2026,
-  "publication_year_status": "2026 as stated in the first-edition copyright page; official publication date pending confirmation",
+  "publication_year_status": "Published on 18 December 2026",
   "language": "en",
   "version": "1.0",
-  "version_status": "First-edition manuscript finalized for production; 635-page digital proof and 636-page print candidate prepared; public release pending",
+  "version_status": "Published first edition",
   "version_release_date": null,
-  "status": "In preparation",
-  "visibility": "Pending publication",
+  "status": "Published",
+  "visibility": "Public",
   "publisher": "EPINOVA Press LLC",
   "imprint": "EPINOVA INSIGHT",
   "place": "Carrollton, Georgia, United States",
@@ -118,8 +118,8 @@
       "asset_type": "Executive Brief",
       "filename": "Executive_Brief/AI_Power_Executive_Brief.pdf",
       "content_type": "application/pdf",
-      "description": "Eight-page companion overview; final public file upload pending",
-      "status": "Pending release"
+      "description": "Eight-page companion executive overview of The Global AI Power Order.",
+      "status": "Published"
     }
   ],
   "copyright": "© 2026 Shaoyuan Wu. All rights reserved.",
@@ -129,7 +129,7 @@
   },
   "citation_apa": "Wu, S. (2026). The global AI power order: National capacity, boundary control, and systemic influence under uneven technological interdependence. EPINOVA Press LLC. https://doi.org/10.67037/epinova.bk.2026.006",
   "recommended_citation": "Wu, Shaoyuan. The Global AI Power Order: National Capacity, Boundary Control, and Systemic Influence under Uneven Technological Interdependence. First Edition. EPINOVA Press LLC, 2026. https://doi.org/10.67037/epinova.bk.2026.006",
-  "citation_status": "Provisional: confirm publication year, edition, and DOI registration before public release",
+  "citation_status": "Published first-edition citation; DOI registration and resolution not independently verified",
   "alternate_identifiers": [
     {
       "scheme": "ISBN-13",
@@ -143,11 +143,11 @@
       "role": "Companion executive overview",
       "identifier": null,
       "identifier_status": "Book DOI must not be used as brief DOI",
-      "publication_status": "Final PDF provided; public release not independently verified"
+      "publication_status": "Approved for public release; deployment verification pending"
     }
   ],
-  "availability": "Paperback publication pending. The Research Supplement is included in the book and is not available as a separate download. The Executive Brief may be made available separately after approval and upload.",
+  "availability": "Paperback published. The Research Supplement is integrated into the book and is not available separately. The Executive Brief is designated for public download; deployment verification pending.",
   "amazon_asin": null,
   "amazon_url": null,
-  "publication_notes": "Stand-alone monograph with the Research Supplement (S1–S10) integrated into the same volume. The supplement forms part of the book and shares its bibliographic identity; no separate supplement PDF, download, ISBN, or DOI is provided. No full-text book PDF is listed for public distribution. The Executive Brief is the only separately listed companion asset; it does not use the book ISBN or DOI as its own identifier. Public release remains pending. The paperback page count and trim size refer to the current production candidate and remain subject to final print confirmation."
+  "publication_notes": "Stand-alone monograph with the Research Supplement (S1–S10) integrated into the same volume. The supplement forms part of the book and shares its bibliographic identity; no separate supplement PDF, download, ISBN, or DOI is provided. No full-text book PDF is listed for public distribution. The Executive Brief is the only separately listed companion asset; it does not use the book ISBN or DOI as its own identifier. The first edition has been published. The recorded paperback page count and trim size are retained from the production metadata; final print specifications have not been independently verified."
 }

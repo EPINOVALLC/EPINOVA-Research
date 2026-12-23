@@ -820,20 +820,22 @@ def related_works_html(meta: dict) -> str:
 
 
 def file_preview_html(meta: dict) -> str:
-    # Main-publication assets only. Companion PDFs get their own section.
-    items = available_files(meta, companion=False)
+    # Display all released, copied assets; citation PDF selection remains separate.
+    items = available_files(meta)
+    items.sort(key=is_companion_file)
     preview = ""
     for item in items:
         filename = str(item.get("filename", ""))
         if is_pdf_filename(filename):
             preview_url = local_file_url(meta, filename)
+            preview_label = h(item.get("asset_type") or "Publication PDF")
             preview = f"""
 <div class="file-preview desktop-pdf-preview">
-  <div class="file-preview-title">Publication PDF preview</div>
+  <div class="file-preview-title">{preview_label} preview</div>
   <iframe src="{h(preview_url)}" title="{h(filename)}"></iframe>
 </div>
 <div class="mobile-pdf-actions">
-  <div class="mobile-pdf-title">Publication PDF</div>
+  <div class="mobile-pdf-title">{preview_label}</div>
   <p class="muted">Open the PDF directly for the best reading experience.</p>
   <a class="button mobile-pdf-button" href="{h(preview_url)}" target="_blank" rel="noopener">Open PDF</a>
 </div>
@@ -845,6 +847,9 @@ def file_preview_html(meta: dict) -> str:
         return """<section class="record-section"><h2>Publication files</h2>
 <p class="muted">No full-text download is currently offered on this page.</p></section>"""
 
+    notice = ""
+    if infer_category_from_metadata(meta) == "books" and all(is_companion_file(item) for item in items):
+        notice = "<p class='muted'>Companion materials only; the full book is not offered for download.</p>"
     rows = []
     for item in items:
         fn = item.get("filename", "")
@@ -854,7 +859,7 @@ def file_preview_html(meta: dict) -> str:
                     f"<td>{h(item.get('content_type', ''))}</td>"
                     f"<td class='right'><a class='button small' href='{h(url)}'>Download</a></td></tr>")
     return f"""<section class="record-section"><h2>Publication files</h2>
-{preview}<div class="panel"><table class="file-table">
+{notice}{preview}<div class="panel"><table class="file-table">
 <thead><tr><th>Name</th><th>Type</th><th></th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div></section>"""
 
@@ -1319,7 +1324,6 @@ def render_record_page(meta: dict) -> str:
       <section class="record-section rich-text"><h2>Description</h2><p>{h(description)}</p></section>
       <section class="record-section rich-text"><h2>Abstract</h2><p>{h(abstract)}</p></section>
       {file_preview_html(meta)}
-      {companion_materials_html(meta)}
       <section class="record-section"><h2>Keywords</h2>{list_html(meta.get('keywords', []))}</section>
       <section class="record-section"><h2>Subjects</h2>{list_html(meta.get('subjects', []))}</section>
       <section class="record-section"><h2>Recommended citation</h2><p>{h(recommended_citation)}</p></section>
@@ -1337,12 +1341,15 @@ def render_record_page(meta: dict) -> str:
 
 
 def publication_year(meta: dict) -> str:
-    publication_date = meta.get("publication_date", "") or ""
+    publication_date = str(meta.get("publication_date", "") or "").strip()
     if len(publication_date) >= 4 and publication_date[:4].isdigit():
         return publication_date[:4]
     status = str(meta.get("status", "") or "").lower()
     if any(x in status for x in ("preparation", "forthcoming", "pending", "draft")):
         return "Forthcoming"
+    year = str(meta.get("publication_year", "") or "").strip()
+    if re.fullmatch(r"[0-9]{4}", year):
+        return year
     return "Undated"
 
 
