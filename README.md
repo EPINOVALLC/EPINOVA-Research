@@ -281,6 +281,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Research Reports
 
+- **EPINOVA-RR-2026-004** (2026-12-24)  
+  **The U.S.–Israel–Iran Conflict on Day 300: Conflict-System Reconfiguration, Strategic Attrition, and the Limits of War Power**  
+  Publication page: [https://epinova.org/research-reports](https://epinova.org/research-reports)  
+  DOI: [10.67037/epinova.rr.2026.004](https://doi.org/10.67037/epinova.rr.2026.004)  
+  Source folder: [`Research Report/2026/EPINOVA–2026–RR-04/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Research%20Report/2026/EPINOVA%E2%80%932026%E2%80%93RR-04)  
+  Source PDF: [`EPINOVA_RR04.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Research%20Report/2026/EPINOVA%E2%80%932026%E2%80%93RR-04/EPINOVA_RR04.pdf)
+
 - **EPINOVA-RR-2026-003** (2026-10-27)  
   **From Connections to Consequences: Cross-Theater Conflict Coupling and Strategic Capacity in Interconnected Wars**  
   Publication page: [https://epinova.org/research-reports](https://epinova.org/research-reports)  
