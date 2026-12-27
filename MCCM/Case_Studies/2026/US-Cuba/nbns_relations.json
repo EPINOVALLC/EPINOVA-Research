@@ -1,0 +1,167 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "nbns_version": "2.1",
+  "relations": [
+    {
+      "relation_id": "REL-001",
+      "source_node": "United States",
+      "target_node": "Cuba",
+      "actor_controller": "U.S. federal executive",
+      "function": "Economic coercion and political bargaining",
+      "direction": "US_TO_CUBA",
+      "domain": [
+        "economic",
+        "institutional",
+        "diplomatic",
+        "security"
+      ],
+      "edge_state": "EXISTS",
+      "boundary_state": "TIGHTENED",
+      "relational_configuration": "Adversarial; selective engagement reportedly remains open",
+      "effective_coupling": "NOT_QUANTIFIED",
+      "realized_flow": "Sanctions/tariff policy and public diplomatic statements observed; negotiation content unknown",
+      "adaptation_mode": [
+        "pressure",
+        "selective_dialogue"
+      ],
+      "evidence_ids": [
+        "SRC-002",
+        "SRC-004",
+        "SRC-007"
+      ],
+      "confidence": null,
+      "notes": "Do not infer full maritime blockade or imminent force from tariff and sanction instruments alone."
+    },
+    {
+      "relation_id": "REL-002",
+      "source_node": "Venezuela",
+      "target_node": "Cuba",
+      "actor_controller": "Venezuelan state oil/export system",
+      "function": "Oil and fuel supply",
+      "direction": "VE_TO_CU",
+      "domain": [
+        "energy",
+        "economic",
+        "logistics"
+      ],
+      "edge_state": "HISTORICALLY_ESTABLISHED",
+      "boundary_state": "CONDITIONED_BY_US_POLICY_AND_POST-JANUARY_POLITICAL_CHANGE",
+      "relational_configuration": "Disrupted/uncertain",
+      "effective_coupling": "NOT_QUANTIFIED",
+      "realized_flow": "Reuters shipping-data reporting found zero Venezuela-to-Cuba shipments in January 2026; later periods not established by this record",
+      "adaptation_mode": [
+        "potential_substitution_not_yet_measured"
+      ],
+      "evidence_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "confidence": null,
+      "notes": "Monthly flow observation is not proof of permanent relationship rupture."
+    },
+    {
+      "relation_id": "REL-003",
+      "source_node": "China",
+      "target_node": "Cuba",
+      "actor_controller": "Chinese government",
+      "function": "Diplomatic support and sovereignty signaling",
+      "direction": "CN_TO_CU",
+      "domain": [
+        "diplomatic",
+        "institutional"
+      ],
+      "edge_state": "EXISTS",
+      "boundary_state": "OPEN_FOR_PUBLIC_DIPLOMACY",
+      "relational_configuration": "Publicly supportive",
+      "effective_coupling": "DIPLOMATIC_SIGNAL_OBSERVED; material support not quantified here",
+      "realized_flow": "Official public opposition to use/threat of force; no defense guarantee stated",
+      "adaptation_mode": [
+        "diplomatic_support"
+      ],
+      "evidence_ids": [
+        "SRC-009"
+      ],
+      "confidence": null,
+      "notes": "Do not infer military intervention or quantified economic assistance from this statement."
+    },
+    {
+      "relation_id": "REL-004",
+      "source_node": "Russia",
+      "target_node": "Cuba",
+      "actor_controller": "Russian government",
+      "function": "Diplomatic support and possible assistance",
+      "direction": "RU_TO_CU",
+      "domain": [
+        "diplomatic",
+        "security",
+        "humanitarian"
+      ],
+      "edge_state": "EXISTS",
+      "boundary_state": "OPEN_FOR_PUBLIC_DIPLOMACY",
+      "relational_configuration": "Publicly supportive; operational commitments unresolved",
+      "effective_coupling": "DIPLOMATIC_SIGNAL_OBSERVED; material flows not quantified",
+      "realized_flow": "Public solidarity and calls for aid reported; no collective-defense trigger established",
+      "adaptation_mode": [
+        "diplomatic_support"
+      ],
+      "evidence_ids": [
+        "SRC-010"
+      ],
+      "confidence": null,
+      "notes": "A bilateral military-cooperation framework is not automatically a mutual-defense treaty."
+    },
+    {
+      "relation_id": "REL-005",
+      "source_node": "United States",
+      "target_node": "Cuba",
+      "actor_controller": "U.S. Secretary of State and Cuban counterparts (details undisclosed)",
+      "function": "Diplomatic negotiation",
+      "direction": "BIDIRECTIONAL",
+      "domain": [
+        "diplomatic",
+        "political"
+      ],
+      "edge_state": "REPORTED_CONTACT",
+      "boundary_state": "OPEN_BUT_UNSPECIFIED",
+      "relational_configuration": "Unknown",
+      "effective_coupling": "UNKNOWN",
+      "realized_flow": "U.S. president stated Rubio had been speaking with Cuba; no agreed agenda/outcome disclosed",
+      "adaptation_mode": [
+        "selective_dialogue"
+      ],
+      "evidence_ids": [
+        "SRC-007"
+      ],
+      "confidence": null,
+      "notes": "Do not score NFI without terms, channels, positions and implementation evidence."
+    },
+    {
+      "relation_id": "REL-006",
+      "source_node": "Third-country oil suppliers",
+      "target_node": "Cuba",
+      "actor_controller": "Multiple sovereign supplier states and commercial actors",
+      "function": "Fuel supply and trade",
+      "direction": "THIRD_PARTY_TO_CU",
+      "domain": [
+        "energy",
+        "trade",
+        "finance",
+        "logistics"
+      ],
+      "edge_state": "EXISTS_BUT_SUPPLIER_SET_INCOMPLETE",
+      "boundary_state": "RAISED_COMPLIANCE_AND_TARIFF_RISK",
+      "relational_configuration": "Supplier decisions heterogeneous/unknown",
+      "effective_coupling": "NOT_QUANTIFIED",
+      "realized_flow": "EO 14380 created authority for tariffs on countries providing oil; actual supplier-by-supplier flow and withdrawal data not in this package",
+      "adaptation_mode": [
+        "possible_rerouting_or_substitution_unverified"
+      ],
+      "evidence_ids": [
+        "SRC-002",
+        "SRC-013"
+      ],
+      "confidence": null,
+      "notes": "Do not mark all third-party energy access as severed."
+    }
+  ]
+}
