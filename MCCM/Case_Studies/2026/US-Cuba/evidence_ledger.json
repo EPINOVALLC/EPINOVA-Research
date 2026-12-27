@@ -131,6 +131,140 @@
       "tier": "T1_PRIMARY_OFFICIAL",
       "claim_status": "OFFICIAL_POLICY_SUMMARY",
       "use": "Summarizes the tariff mechanism for countries providing oil to Cuba and the administration's stated policy position."
+    },
+    {
+      "source_id": "SRC-014",
+      "publisher": "OLADE / SIELAC",
+      "published_date": "2026",
+      "publication_precision": "YEAR",
+      "title": "Panorama Energético de América Latina y el Caribe 2026 — Cuba country profile",
+      "url": "https://sielac.olacde.org/WebForms/Reportes/VisorDocumentos.aspx?documentoId=10000021&or=453",
+      "tier": "T1_REGIONAL_INTERGOVERNMENTAL_DATA",
+      "claim_status": "STRUCTURED_2025_BASELINE",
+      "use": "2025 population, GDP, energy supply/production/imports, energy mix, installed capacity, generation and electricity access. The report's 2025 statistical baseline is not a 2026 outcome."
+    },
+    {
+      "source_id": "SRC-015",
+      "publisher": "United Nations Transcripts / UN Resident Coordinator in Cuba",
+      "published_date": "2026-12-15",
+      "title": "Pablo Ruiz Hiebra on the humanitarian situation on the ground — press conference transcript",
+      "url": "https://transcripts.un.org/en/asset/k1g/k1g2yur0ry",
+      "tier": "T1_OFFICIAL_UN_BRIEFING_TRANSCRIPT_AUTOMATIC_TRANSCRIPTION",
+      "claim_status": "ATTRIBUTED_UN_OFFICIAL_STATEMENTS",
+      "use": "UN says operations reached 1.7m against a 2m target, roughly 60% of requested funding, WFP regularly supports nearly 1m people; fuel affects water/sanitation and service delivery. Transcript itself warns it is ASR, not an official record."
+    },
+    {
+      "source_id": "SRC-016",
+      "publisher": "Centro de Estudios de la Economía Cubana, Universidad de La Habana",
+      "published_date": "2026-10",
+      "publication_precision": "MONTH",
+      "title": "Reporte sobre Economía Cubana Enero-Junio 2026",
+      "url": "https://www.netzwerk-cuba.org/wp-content/uploads/2026/10/Reporte-CEEC-sobre-Economia-Cubana-Enero-Junio-2026-1.pdf",
+      "tier": "T2_UNIVERSITY_RESEARCH_REPORT_CITING_UNE_AND_MINISTRY",
+      "claim_status": "REPORTED_MEASUREMENTS_WITH_METHOD_NOTES",
+      "use": "First-half 2026 power deficit, reported average 22-hour outages on affected circuits, demand served at one-third, 1,203 MW average June deficit and source mix. Treat methodology and coverage window explicitly."
+    },
+    {
+      "source_id": "SRC-017",
+      "publisher": "Cuba Study Group / Ricardo Torres Pérez",
+      "published_date": "2026-03",
+      "publication_precision": "MONTH",
+      "title": "Without Power, There Is No Country: Cuba's Electricity Generation Crisis",
+      "url": "https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf",
+      "tier": "T2_RESEARCH_REPORT_WITH_TRANSPARENT_SECONDARY_CALCULATIONS",
+      "claim_status": "ANALYST_ESTIMATES_BASED_ON_UNE_AND_ELTOQUE",
+      "use": "Generation decline to 15,918 GWh in 2025, 25% below 2019; blackout/deficit observations and available capacity estimates. The report discloses where values are estimated."
+    },
+    {
+      "source_id": "SRC-018",
+      "publisher": "Sherritt International Corporation",
+      "published_date": "2026-11-13",
+      "title": "Q3 2026 Third Quarter Report / Management's Discussion and Analysis",
+      "url": "https://sherritt.com/wp-content/uploads/2026/11/Q3-2026-Interim-Report-Final.pdf",
+      "tier": "T1_PRIMARY_CORPORATE_FILING",
+      "claim_status": "COMPANY_REPORTED_OPERATING_DATA",
+      "use": "Mining and processing in Cuba ceased at end-Q2 due to fuel and input shortages; no finished nickel/cobalt production in Q3 after mixed-sulphide inventory depleted June 22; Energas gas-fired electricity generation continued."
+    },
+    {
+      "source_id": "SRC-019",
+      "publisher": "PEMEX / U.S. Securities and Exchange Commission",
+      "published_date": "2026-12-04",
+      "title": "Form 6-K, period ended September 30, 2026 — Servicios Logísticos y Recursos Estratégicos",
+      "url": "https://www.sec.gov/Archives/edgar/data/932782/000093278226000033/ck0000932782-20260930.htm",
+      "tier": "T1_PRIMARY_REGULATORY_FILING",
+      "claim_status": "COMPANY_REPORTED_EXPORT_DATA",
+      "use": "PEMEX reports 0.9 thousand barrels/day of petroleum products exported to Cuba in the nine months to Sep. 30, worth Ps.256.2m; no crude exports are stated in this section. It does not by itself establish total Cuba imports from all suppliers."
+    },
+    {
+      "source_id": "SRC-020",
+      "publisher": "Associated Press",
+      "published_date": "2026-12-24",
+      "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
+      "url": "https://apnews.com/article/4f2d3f28c89754a9a7797e67504491fb",
+      "tier": "T2_WIRE_REPORTED_CONDITIONS_WITH_ATTRIBUTION",
+      "claim_status": "REPORTED_CONDITIONS_AND_ATTRIBUTED_COUNTS",
+      "use": "Reports shortages, service disruptions, health and water stress and household hardship. Some figures (surgery backlog, medicines, water access) are attributed/compiled, not a single audited national statistical series."
+    },
+    {
+      "source_id": "SRC-021",
+      "publisher": "CiberCuba citing ONEI data",
+      "published_date": "2026-12-23",
+      "title": "Tourism in Cuba plunges 67% by November",
+      "url": "https://en.cibercuba.com/noticias/2026-12-23-u1-e199894-s27061-nid349026-turismo-cuba-hunde-67-noviembre-solo-30745",
+      "tier": "T2_SECONDARY_REPORT_OF_OFFICIAL_STATISTICS",
+      "claim_status": "REPORTED_ONEI_VISITOR_COUNTS",
+      "use": "Reports 537,828 international visitors Jan-Nov 2026 versus 1,629,719 Jan-Nov 2025 (-67%); November 30,745 versus 151,573 (-80%). Source points to ONEI figures; retain secondary-source caveat."
+    },
+    {
+      "source_id": "SRC-022",
+      "publisher": "S&P Global Commodities at Sea",
+      "published_date": "2026-02-09",
+      "title": "Cuba faces fuel crunch as US policies squeeze oil imports",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/020926-cuba-faces-fuel-crunch-as-us-policies-squeeze-oil-imports",
+      "tier": "T1_COMMERCIAL_SHIPPING_DATA_ANALYSIS",
+      "claim_status": "OBSERVED_SHIPPING_DATA_WITH_ANALYST_INTERPRETATION",
+      "use": "2025 crude imports 13.7m barrels, supplier shares: Venezuela 61%, Mexico 25%, Russia 10%, Algeria 4%; no crude shipments in Jan-Feb 2026 in the stated dataset."
+    },
+    {
+      "source_id": "SRC-023",
+      "publisher": "Reuters / LSEG and shipping data",
+      "published_date": "2026-03-31",
+      "title": "Russian oil tanker begins discharging cargo in Cuba's Matanzas terminal",
+      "url": "https://www.investing.com/news/commodities-news/russian-oil-tanker-enters-anchorage-of-cubas-matanzas-port-ship-data-says-4590123",
+      "tier": "T2_WIRE_WITH_SHIPPING_DATA",
+      "claim_status": "REPORTED_CARGO_ARRIVAL",
+      "use": "Russian-flagged tanker carrying about 700,000 barrels docked at Matanzas on March 31, described as first significant delivery since U.S. restrictions intensified. Demonstrates that supply interruption was not total or exceptionless."
+    },
+    {
+      "source_id": "SRC-024",
+      "publisher": "Reuters",
+      "published_date": "2026-12-26",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "tier": "T2_WIRE_VISUAL_AND_TRACKING_VERIFICATION",
+      "claim_status": "VESSEL_IDENTITY_AND_SIGHTING_VERIFIED_PURPOSE_UNKNOWN",
+      "use": "Hershel 'Woody' Williams sighting about 12km off Cuba on Dec. 24 verified by imagery and tracking; mission not confirmed by SOUTHCOM."
+    },
+    {
+      "source_id": "SRC-025",
+      "publisher": "The Washington Post",
+      "published_date": "2026-12-26",
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/26/lawmakers-warn-trump-administration-against-preemptive-strike-cuba/",
+      "tier": "T2_REPORTED_CONGRESSIONAL_POSITIONS_AND_OFFICIAL_RESPONSE",
+      "claim_status": "ATTRIBUTED_POLITICAL_POSITIONS",
+      "use": "Reports bipartisan congressional objections, unclear transition plan, public flight-tracker uptick, and about 6,000 people at Guantanamo including personnel, dependents and contractors. This is not a troop-count surge."
+    },
+    {
+      "source_id": "SRC-026",
+      "publisher": "ABC News citing U.S. Southern Command and Pentagon",
+      "published_date": "2026-12-26",
+      "title": "U.S. Navy warship spotted near Cuba amid mounting tensions",
+      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+      "tier": "T2_WIRE_WITH_OFFICIAL_ATTRIBUTION",
+      "claim_status": "OFFICIAL_EXERCISE_DESCRIPTION_AND_REPORTED_PLANNING",
+      "use": "SOUTHCOM describes maritime and amphibious training events near Guantanamo; Pentagon calls force movement routine readiness; ABC cites two U.S. officials saying Pentagon officials reviewed possible operation plans. Keep confirmed exercise separate from anonymously reported contingency planning."
     }
-  ]
+  ],
+  "assessment_note": "Evidence additions support best-estimate v1. The current source packet is heterogeneous; primary regulatory/corporate/institutional data are distinguished from secondary reports and analyst estimates."
 }
