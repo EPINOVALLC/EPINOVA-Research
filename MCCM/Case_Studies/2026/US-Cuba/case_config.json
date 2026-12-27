@@ -11,7 +11,7 @@
     "nbns_version": "2.1",
     "diagnostic_policy": "No universal scalar; preserve seven-dimensional system-state vector."
   },
-  "status": "IN_PROGRESS / PARTIAL_QUALITATIVE_BASELINE",
+  "status": "IN_PROGRESS / BEST_ESTIMATE_BASELINE_V1 / PARTIAL_VALIDATION",
   "cutoff_date": "2026-12-26",
   "time_standard": {
     "timezone": "America/New_York",
@@ -58,5 +58,59 @@
     "GDP forecast and humanitarian statistics retain source attribution and are not independently re-estimated here.",
     "U.S. administration allegations in executive orders remain attributed official claims.",
     "The purpose of the U.S. naval vessel sighting is unresolved."
-  ]
+  ],
+  "scoring": {
+    "version": "case_best_estimate_calibration_v1.0",
+    "unit": "U.S.-directed coercive conflict system affecting the Cuban state/economic system",
+    "range": "0.00–1.00",
+    "confidence_field": "Coder confidence in estimate, not event probability",
+    "bounds": "Plausible sensitivity range, not statistical confidence interval",
+    "anchor_bands": {
+      "0.00": "No activation observed for bounded mechanism/unit/window",
+      "0.01-0.20": "Low",
+      "0.21-0.40": "Limited",
+      "0.41-0.60": "Material / moderate",
+      "0.61-0.80": "High",
+      "0.81-1.00": "Acute / system-wide"
+    },
+    "mcea": {
+      "formula": "Mean of 35 risk-oriented MCCM-35 entries",
+      "inversion_set": [
+        "LC",
+        "NSI",
+        "EET",
+        "SCI",
+        "WJC",
+        "DRI",
+        "MLI"
+      ],
+      "esnri_formula": "ESNDI × SRBT for same matched node/function/window",
+      "point_estimate": 0.5615,
+      "lower_bound": 0.4657,
+      "upper_bound": 0.6577,
+      "probability_interpretation": false
+    },
+    "actor_specific_dimensions": [
+      "NEC",
+      "SFC",
+      "OPT"
+    ],
+    "scope_caution": "NEC/TDI describe U.S. coercive capability/posture relevant to Cuba; EMAI/LC/NSI/EET describe Cuban system condition. SFC/OPT values are actor-specific and must not be averaged."
+  },
+  "data_coverage": {
+    "source_records": 26,
+    "canonical_events": 20,
+    "nbns_relations": 6,
+    "mechanisms_numeric": 35,
+    "numeric_na_count": 0,
+    "system_state": "Pi/CTL/FNC/REC/GS numeric; SFC and OPT actor-specific",
+    "remaining_data_gaps": [
+      "Cuban armed forces readiness and usable capability",
+      "all-supplier monthly oil and refined-product imports after March",
+      "national subnational outage and water service panel",
+      "representative public opinion and narrative time series",
+      "complete U.S. force-posture inventory and committed reserves",
+      "published content and implementation details of bilateral talks"
+    ]
+  }
 }
