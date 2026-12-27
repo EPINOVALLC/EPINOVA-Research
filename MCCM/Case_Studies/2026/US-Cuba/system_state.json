@@ -1,0 +1,105 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "as_of": "2026-12-26",
+  "schema_version": "3.0.0",
+  "core_version": "2.3.4",
+  "nbns_version": "2.1",
+  "assessment_stage": "PRE_KINETIC_COERCIVE_CRISIS",
+  "vector": [
+    {
+      "component": "Pi",
+      "name": "Systemic Pressure",
+      "qualitative_state": "HIGH_PROVISIONAL",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-002",
+        "EVT-004",
+        "EVT-005",
+        "EVT-006",
+        "EVT-007"
+      ],
+      "interpretation": "Multi-domain economic, institutional and diplomatic pressure is observable. A formal normalized pressure value is not yet calculated."
+    },
+    {
+      "component": "CTL",
+      "name": "Control / Threshold",
+      "qualitative_state": "ELEVATED_SIGNALING_NO_VERIFIED_BREACH",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-007",
+        "EVT-008",
+        "EVT-011",
+        "EVT-012"
+      ],
+      "interpretation": "Military signaling and public threat language have increased, but no confirmed U.S.–Cuba kinetic event or independently defined hard-threshold breach is established."
+    },
+    {
+      "component": "FNC",
+      "name": "Functional Network Condition",
+      "qualitative_state": "IMPAIRMENT_REPORTED_NOT_FULLY_QUANTIFIED",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-003",
+        "EVT-005",
+        "EVT-006"
+      ],
+      "interpretation": "Energy, transport, water, medical and economic functions show reported stress. Attribution, magnitude and service-specific continuity require disaggregated data."
+    },
+    {
+      "component": "REC",
+      "name": "Reconstitution",
+      "qualitative_state": "ADAPTATION_REPORTED_EFFECTIVENESS_UNVERIFIED",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-005",
+        "EVT-006"
+      ],
+      "interpretation": "Adaptation and reform efforts are mentioned in reporting, but restored capacity, reliability, throughput and durability are not measured in this package."
+    },
+    {
+      "component": "SFC",
+      "name": "Strategic Free Capacity",
+      "qualitative_state": "NA_DATA_INSUFFICIENT",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [],
+      "interpretation": "Must be calculated separately for U.S., Cuban state institutions and external partners using dimension-specific stocks, encumbrance, reserves and regeneration."
+    },
+    {
+      "component": "OPT",
+      "name": "Strategic Optionality",
+      "qualitative_state": "ACTOR_SPECIFIC_NOT_QUANTIFIED",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-007",
+        "EVT-009",
+        "EVT-010",
+        "EVT-012"
+      ],
+      "interpretation": "The U.S. retains multiple policy instruments; Cuba's options are constrained but not eliminated. No common scalar is justified."
+    },
+    {
+      "component": "GS",
+      "name": "Global Shock",
+      "qualitative_state": "REGIONAL_AND_SECTORAL_SPILLOVER_OBSERVED_GLOBAL_SYSTEMIC_SHOCK_NOT_ESTABLISHED",
+      "numeric_value": null,
+      "confidence": null,
+      "evidence_ids": [
+        "EVT-003",
+        "EVT-006",
+        "EVT-008",
+        "EVT-009",
+        "EVT-010"
+      ],
+      "interpretation": "Regional diplomatic, energy and migration-related exposure warrants monitoring; evidence does not establish a global systemic shock."
+    }
+  ],
+  "scalar_composite": null,
+  "overall_status": "PARTIAL_QUALITATIVE_BASELINE",
+  "scoring_note": "No 0–1 mechanism values or composite are assigned in this initial package. MCCM v3.0 requires evidence-backed coding, unit/window definitions, versioned transformations and sensitivity analysis. Missing data are not zero."
+}
