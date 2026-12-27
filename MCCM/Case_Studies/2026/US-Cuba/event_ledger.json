@@ -124,9 +124,7 @@
       "candidate_mechanisms": [
         "ASSI",
         "EET",
-        "EMAI",
-        "LC",
-        "NSI"
+        "EMAI"
       ],
       "coding_note": "Preserve forecast/realized distinction and competing causes including pre-existing structural weaknesses."
     },
@@ -151,8 +149,7 @@
         "DPCP",
         "LC",
         "NSI",
-        "EET",
-        "MLI"
+        "EET"
       ],
       "coding_note": "Do not convert a composite news story into one unqualified national statistic; disaggregate source, denominator, reference period and measurement method."
     },
@@ -176,10 +173,12 @@
       "candidate_mechanisms": [
         "SRS",
         "WJC",
-        "DFI",
-        "NFI_RELATED"
+        "DFI"
       ],
-      "coding_note": "A public statement is not proof that a military decision has been made or that negotiations have substantive agreement."
+      "coding_note": "A public statement is not proof that a military decision has been made or that negotiations have substantive agreement.",
+      "candidate_diagnostics": [
+        "NFI"
+      ]
     },
     {
       "event_id": "EVT-008",
@@ -201,7 +200,6 @@
       "candidate_mechanisms": [
         "TDI",
         "SRS",
-        "MRV",
         "LUB"
       ],
       "coding_note": "Do not infer strike preparation, target, mission or imminent attack from vessel proximity alone."
@@ -225,11 +223,7 @@
         "SRC-009"
       ],
       "candidate_mechanisms": [
-        "ACI",
-        "WJC",
-        "MLI",
-        "ESNDI",
-        "SRBT"
+        "ACI"
       ],
       "coding_note": "Diplomatic support is not a mutual-defense guarantee or evidence of direct military intervention."
     },
@@ -252,11 +246,7 @@
         "SRC-010"
       ],
       "candidate_mechanisms": [
-        "ACI",
-        "WJC",
-        "MLI",
-        "ESNDI",
-        "SRBT"
+        "ACI"
       ],
       "coding_note": "Do not convert solidarity language into a defense commitment or military-capability score."
     },
@@ -305,10 +295,7 @@
       ],
       "candidate_mechanisms": [
         "DFI",
-        "RCI",
-        "RPI",
-        "DRI",
-        "SRS"
+        "RCI"
       ],
       "coding_note": "This is evidence of domestic political/institutional friction, not a definitive legal adjudication or proof that action is impossible."
     }
