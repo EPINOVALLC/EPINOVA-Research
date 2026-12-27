@@ -5,101 +5,132 @@
   "core_version": "2.3.4",
   "nbns_version": "2.1",
   "assessment_stage": "PRE_KINETIC_COERCIVE_CRISIS",
+  "score_method": "case_best_estimate_calibration_v1.0",
+  "mcea": {
+    "calculation": "Equal-weight mean of 35 risk-oriented MCCM-35 entries. Invert LC, NSI, EET, SCI, WJC, DRI, MLI; ESNRI=ESNDI×SRBT for the same matched node/function/window.",
+    "point_estimate": 0.5615,
+    "lower_bound": 0.4657,
+    "upper_bound": 0.6577,
+    "interpretation": "Moderate-high systemic pressure. Plausible sensitivity band 0.4657–0.6577; not a probability of war, regime collapse or military action.",
+    "mean_coder_confidence": 0.7,
+    "risk_oriented_realm_means": {
+      "I Situation & Perception": 0.513,
+      "II Escalation Dynamics": 0.032,
+      "III Transmission": 0.733,
+      "IV Capability & Mobilization": 0.57,
+      "V Structural Resilience": 0.745,
+      "VI Threshold & Control": 0.6,
+      "VII Rule & Institutional Order": 0.632,
+      "VIII Normative, Uncertainty & Risk": 0.752,
+      "IX Narrative Warfare": 0.508,
+      "X External Strategic Node Dependency": 0.765
+    },
+    "count_scored": 35,
+    "missing_numeric_scores": 0
+  },
   "vector": [
     {
       "component": "Pi",
       "name": "Systemic Pressure",
-      "qualitative_state": "HIGH_PROVISIONAL",
-      "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-002",
-        "EVT-004",
-        "EVT-005",
-        "EVT-006",
-        "EVT-007"
-      ],
-      "interpretation": "Multi-domain economic, institutional and diplomatic pressure is observable. A formal normalized pressure value is not yet calculated."
+      "numeric_value": 0.562,
+      "lower_bound": 0.466,
+      "upper_bound": 0.658,
+      "confidence": 0.7,
+      "method": "MCEA equal-weight mean using frozen transformation set",
+      "interpretation": "Moderate-high; economic/energy/functional and institutional pressure dominates, while kinetic-war mechanisms remain at zero."
     },
     {
       "component": "CTL",
       "name": "Control / Threshold",
-      "qualitative_state": "ELEVATED_SIGNALING_NO_VERIFIED_BREACH",
-      "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-007",
-        "EVT-008",
-        "EVT-011",
-        "EVT-012"
-      ],
-      "interpretation": "Military signaling and public threat language have increased, but no confirmed U.S.–Cuba kinetic event or independently defined hard-threshold breach is established."
+      "numeric_value": 0.56,
+      "lower_bound": 0.43,
+      "upper_bound": 0.7,
+      "confidence": 0.61,
+      "method": "HTI best estimate as direct threshold-proximity proxy; no threshold breach",
+      "interpretation": "Elevated threshold proximity, not evidence of an actual breach and not strike probability."
     },
     {
       "component": "FNC",
       "name": "Functional Network Condition",
-      "qualitative_state": "IMPAIRMENT_REPORTED_NOT_FULLY_QUANTIFIED",
-      "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-003",
-        "EVT-005",
-        "EVT-006"
-      ],
-      "interpretation": "Energy, transport, water, medical and economic functions show reported stress. Attribution, magnitude and service-specific continuity require disaggregated data."
+      "numeric_value": 0.26,
+      "lower_bound": 0.17,
+      "upper_bound": 0.36,
+      "confidence": 0.78,
+      "method": "Mean of raw LC, NSI, EET, SCI (each retains positive stability direction)",
+      "interpretation": "Low functional condition, driven by power, fuel, water, transport and industrial continuity problems."
     },
     {
       "component": "REC",
       "name": "Reconstitution",
-      "qualitative_state": "ADAPTATION_REPORTED_EFFECTIVENESS_UNVERIFIED",
-      "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-005",
-        "EVT-006"
-      ],
-      "interpretation": "Adaptation and reform efforts are mentioned in reporting, but restored capacity, reliability, throughput and durability are not measured in this package."
+      "numeric_value": 0.43,
+      "lower_bound": 0.31,
+      "upper_bound": 0.56,
+      "confidence": 0.64,
+      "method": "EMAI proxy plus solar, private-enterprise and alternative-supply adaptation evidence; not a measured recovery ratio",
+      "interpretation": "Some adaptation; durable restoration of energy and economic throughput not demonstrated."
     },
     {
       "component": "SFC",
       "name": "Strategic Free Capacity",
-      "qualitative_state": "NA_DATA_INSUFFICIENT",
       "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [],
-      "interpretation": "Must be calculated separately for U.S., Cuban state institutions and external partners using dimension-specific stocks, encumbrance, reserves and regeneration."
+      "actor_specific": [
+        {
+          "actor": "United States",
+          "numeric_value": 0.68,
+          "lower_bound": 0.54,
+          "upper_bound": 0.8,
+          "confidence": 0.48,
+          "scope": "regional coercive/military-political capacity",
+          "method": "Low-confidence proxy from no major publicly confirmed force surge, established regional base/access and continuing global commitments; no complete readiness/reserve inventory."
+        },
+        {
+          "actor": "Cuba",
+          "numeric_value": 0.15,
+          "lower_bound": 0.08,
+          "upper_bound": 0.28,
+          "confidence": 0.57,
+          "scope": "economic-energy-public-service free capacity; excludes unverified military reserves",
+          "method": "Proxy from severe energy shortfall, 22-hour affected-circuit outages, industrial shutdowns, tourism collapse and humanitarian pressure."
+        }
+      ],
+      "interpretation": "Do not average actors. U.S. retains materially more policy/military capacity; Cuban economic/service free capacity is severely constrained. Cuban military reserve capacity remains separately unmeasured."
     },
     {
       "component": "OPT",
       "name": "Strategic Optionality",
-      "qualitative_state": "ACTOR_SPECIFIC_NOT_QUANTIFIED",
       "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-007",
-        "EVT-009",
-        "EVT-010",
-        "EVT-012"
+      "actor_specific": [
+        {
+          "actor": "United States",
+          "numeric_value": 0.67,
+          "lower_bound": 0.54,
+          "upper_bound": 0.8,
+          "confidence": 0.55,
+          "method": "Multiple available policy routes—sanctions, negotiation, pressure and military option—but domestic political/legal and post-transition costs constrain choices."
+        },
+        {
+          "actor": "Cuba",
+          "numeric_value": 0.25,
+          "lower_bound": 0.15,
+          "upper_bound": 0.38,
+          "confidence": 0.53,
+          "method": "Constrained by energy/economic dependence, but retains diplomacy, domestic reforms and limited external partners."
+        }
       ],
-      "interpretation": "The U.S. retains multiple policy instruments; Cuba's options are constrained but not eliminated. No common scalar is justified."
+      "interpretation": "Actor-specific decision space; not a bilateral scalar."
     },
     {
       "component": "GS",
       "name": "Global Shock",
-      "qualitative_state": "REGIONAL_AND_SECTORAL_SPILLOVER_OBSERVED_GLOBAL_SYSTEMIC_SHOCK_NOT_ESTABLISHED",
-      "numeric_value": null,
-      "confidence": null,
-      "evidence_ids": [
-        "EVT-003",
-        "EVT-006",
-        "EVT-008",
-        "EVT-009",
-        "EVT-010"
-      ],
-      "interpretation": "Regional diplomatic, energy and migration-related exposure warrants monitoring; evidence does not establish a global systemic shock."
+      "numeric_value": 0.49,
+      "lower_bound": 0.36,
+      "upper_bound": 0.63,
+      "confidence": 0.58,
+      "method": "Regional energy, humanitarian and maritime/diplomatic spillover proxy; no measured global market-shock series",
+      "interpretation": "Material regional spillover; global systemic shock not established."
     }
   ],
   "scalar_composite": null,
-  "overall_status": "PARTIAL_QUALITATIVE_BASELINE",
-  "scoring_note": "No 0–1 mechanism values or composite are assigned in this initial package. MCCM v3.0 requires evidence-backed coding, unit/window definitions, versioned transformations and sensitivity analysis. Missing data are not zero."
+  "overall_status": "BEST_ESTIMATE_BASELINE_V1_PARTIAL_VALIDATION",
+  "scoring_note": "Every MCCM-35 code has a numeric best estimate, lower/upper plausible bound, confidence, unit scope, estimate class, evidence IDs and rationale. SFC/OPT are actor-specific. The plausible range is not a statistical confidence interval."
 }
