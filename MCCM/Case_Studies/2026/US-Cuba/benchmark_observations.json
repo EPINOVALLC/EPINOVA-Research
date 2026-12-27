@@ -1,0 +1,93 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "as_of": "2026-12-26",
+  "energy_2025": {
+    "population_millions": 10.9,
+    "gdp_usd_millions": 85561,
+    "total_energy_supply_mtoe": 8.05,
+    "domestic_energy_production_mtoe": 3.4,
+    "energy_imports_mtoe": 4.66,
+    "import_dependency_ratio": 0.5789,
+    "domestic_autarky_ratio": 0.4224,
+    "oil_and_derivatives_share_of_primary_energy": 0.84,
+    "natural_gas_share": 0.1,
+    "renewable_primary_energy_share": 0.06,
+    "installed_electricity_capacity_mw": 5345,
+    "generation_gwh": 17420,
+    "thermal_nonrenewable_generation_share": 0.96,
+    "formal_electricity_access": 0.9998,
+    "crude_imports_2025_million_barrels": 13.7,
+    "crude_import_average_bpd": 37534,
+    "crude_supplier_shares": {
+      "Venezuela": 0.61,
+      "Mexico": 0.25,
+      "Russia": 0.1,
+      "Algeria": 0.04
+    },
+    "crude_supplier_volumes_million_barrels": {
+      "Venezuela": 8.357,
+      "Mexico": 3.425,
+      "Russia": 1.37,
+      "Algeria": 0.548
+    }
+  },
+  "oil_2026": {
+    "jan_feb_crude_arrivals": "No crude shipments recorded in S&P Global Commodities at Sea dataset for January-February 2026",
+    "march_russia_cargo_barrels": 700000,
+    "march_venezuela_cargo_barrels": 1000000,
+    "pemex_jan_sep_products_bpd": 900,
+    "pemex_jan_sep_crude_bpd": 0,
+    "pemex_jan_sep_value_usd_millions": 14.4,
+    "pemex_jan_sep_2025_crude_bpd": 17200,
+    "pemex_jan_sep_2025_products_bpd": 2000,
+    "pemex_products_only_declared_2026": true,
+    "pemex_disclosed_crude_plus_products_decline_vs_2025_percent": 95.3,
+    "caution": "PEMEX SEC 6-K is supplier-specific; it does not provide Cuba's total imports from all sources. Cargo-level March deliveries demonstrate partial reconstitution after Jan-Feb interruption."
+  },
+  "electricity_2026_h1": {
+    "demand_satisfaction_share": 0.333,
+    "reported_average_daily_deficit_mw_june": 1203,
+    "average_outage_hours_on_affected_circuits_per_day": 22,
+    "reported_sustained_loss_of_available_generation_capacity_share": 0.5,
+    "generation_mix_under_fuel_constraint": {
+      "national_crude_thermoelectric": 0.62,
+      "associated_gas": 0.26,
+      "solar": 0.12
+    },
+    "battery_supported_renewable_capacity_mw_reported": 200,
+    "caution": "CEEC outage statistic refers to affected circuits and should not be treated as a nationwide per-customer mean. The 200 MW is the reported renewable/battery-supported capacity figure, not added to national installed generation without a consistent series."
+  },
+  "tourism_2026": {
+    "jan_nov_visitors": 537828,
+    "jan_nov_2025_visitors": 1629719,
+    "jan_nov_yoy_decline": 0.67,
+    "nov_2026_visitors": 30745,
+    "nov_2025_visitors": 151573,
+    "nov_yoy_decline": 0.7971
+  },
+  "industry_2026": {
+    "sherritt_q3_finished_nickel_tonnes": 0,
+    "sherritt_q3_finished_cobalt_tonnes": 0,
+    "sherritt_9m_nickel_tonnes": 3204,
+    "sherritt_9m_cobalt_tonnes": 348,
+    "mining_processing_ceased_at_end_of_q2": true,
+    "reported_reason": "Fuel-supply disruptions and inability to procure other input commodities and supplies; company specific, not all Cuban mines."
+  },
+  "humanitarian_2026": {
+    "un_reach_millions": 1.7,
+    "un_original_target_millions": 2,
+    "un_target_coverage_ratio": 0.85,
+    "wfp_regularly_supported_people_estimate": 1000000,
+    "humanitarian_funding_share_of_requested": 0.6,
+    "ap_reported_surgery_waiting_list": 100000,
+    "ap_reported_share_of_medicines_unavailable": 0.8,
+    "ap_reported_people_without_water": 2500000,
+    "caution": "UN briefing transcript is automatic transcription and figures remain attributed. AP reports compiled/attributed estimates, not a single audited official dataset."
+  },
+  "military_posture_2026_12": {
+    "verified_vessel_sighting": "USS Hershel 'Woody' Williams filmed about 12 km off Cuban coast on 2026-12-24",
+    "guantanamo_population_personnel_dependents_contractors_approx": 6000,
+    "exercise_description": "SOUTHCOM described maritime/amphibious exercises; Pentagon said troop movement was routine readiness activity.",
+    "unknowns": "Flight tracker uptick was reported, but no verified surge count, operation decision, or ship mission has been published."
+  }
+}
