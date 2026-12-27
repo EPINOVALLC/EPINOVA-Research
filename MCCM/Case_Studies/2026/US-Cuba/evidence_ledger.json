@@ -1,0 +1,136 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "cutoff_date": "2026-12-26",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "published_date": "2026-01-03",
+      "publisher": "Reuters",
+      "title": "Trump says U.S. will run Venezuela after U.S. captures Maduro",
+      "url": "https://www.reuters.com/world/americas/loud-noises-heard-venezuela-capital-southern-area-without-electricity-2026-01-03/",
+      "tier": "T2_WIRE",
+      "claim_status": "REPORTED_EVENT",
+      "use": "Establishes the U.S. operation in Venezuela; does not by itself prove the timing or volume of subsequent Cuba oil-supply changes."
+    },
+    {
+      "source_id": "SRC-002",
+      "published_date": "2026-01-29",
+      "publisher": "The White House",
+      "title": "Executive Order 14380 — Addressing Threats to the United States by the Government of Cuba",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/",
+      "tier": "T1_PRIMARY_OFFICIAL",
+      "claim_status": "OFFICIAL_ACTION_AND_ATTRIBUTED_JUSTIFICATION",
+      "use": "Documents tariff authority tied to third-country oil provision to Cuba and the U.S. administration's stated threat rationale. Stated allegations are not independently validated by this record."
+    },
+    {
+      "source_id": "SRC-003",
+      "published_date": "2026-02-02",
+      "publisher": "Reuters",
+      "title": "Venezuela's oil exports rise sharply in January under U.S. control, data shows",
+      "url": "https://www.reuters.com/business/energy/venezuelas-oil-exports-bounce-800000-bpd-january-under-us-control-shipping-data-2026-02-02/",
+      "tier": "T2_WIRE_WITH_SHIPPING_DATA",
+      "claim_status": "REPORTED_FLOW_OBSERVATION",
+      "use": "Reports that January 2026 Venezuelan exports to Cuba were zero in the cited shipping data. Applies to the stated coverage window only."
+    },
+    {
+      "source_id": "SRC-004",
+      "published_date": "2026-05-01",
+      "publisher": "The White House",
+      "title": "Executive Order 14404 — Imposing Sanctions on Those Responsible for Repression in Cuba and for Threats to U.S. National Security and Foreign Policy",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/05/imposing-sanctions-on-those-responsible-for-repression-in-cuba-and-for-threats-to-united-states-national-security-and-foreign-policy/",
+      "tier": "T1_PRIMARY_OFFICIAL",
+      "claim_status": "OFFICIAL_ACTION_AND_ATTRIBUTED_JUSTIFICATION",
+      "use": "Documents additional sanctions authority and the administration's stated rationale."
+    },
+    {
+      "source_id": "SRC-005",
+      "published_date": "2026-12-18",
+      "publisher": "Agence France-Presse",
+      "title": "Cuba's GDP to fall 12% in 2026 under U.S. pressure: economy minister",
+      "url": "https://www.afp.com/en/cubas-gdp-fall-12-2026-under-us-pressure-economy-minister",
+      "tier": "T2_WIRE_ATTRIBUTED_OFFICIAL_STATEMENT",
+      "claim_status": "FORECAST_ATTRIBUTED_TO_CUBAN_ECONOMY_MINISTER",
+      "use": "Records the Cuban economy minister's forecast of a 12% GDP contraction for 2026. It is a forecast, not a finalized national-accounts observation or independent causal estimate."
+    },
+    {
+      "source_id": "SRC-006",
+      "published_date": "2026-12-24",
+      "publisher": "Associated Press",
+      "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
+      "url": "https://apnews.com/article/4f2d3f28c89754a9a7797e67504491fb",
+      "tier": "T2_WIRE_REPORTED_CONDITIONS",
+      "claim_status": "REPORTED_CONDITIONS_WITH_ATTRIBUTED_STATISTICS",
+      "use": "Documents reported shortages, blackouts, water and medical-service stress, while retaining attribution and limitations for individual statistics."
+    },
+    {
+      "source_id": "SRC-007",
+      "published_date": "2026-12-25",
+      "publisher": "Reuters",
+      "title": "Trump says Rubio speaking to Cuba, describes country as in a very weakened state",
+      "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-as-in-a-very-weakened-state-2026-12-25/",
+      "tier": "T2_WIRE_DIRECT_QUOTATION",
+      "claim_status": "PUBLIC_STATEMENT_CONFIRMED_CONTENT_ATTRIBUTED",
+      "use": "Records Trump's Dec. 24 public remarks that Rubio had been speaking with Cuba; no details of the talks or decision to use force were supplied."
+    },
+    {
+      "source_id": "SRC-008",
+      "published_date": "2026-12-26",
+      "publisher": "Reuters",
+      "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "tier": "T2_WIRE_VISUAL_AND_TRACKING_VERIFICATION",
+      "claim_status": "VESSEL_IDENTITY_AND_SIGHTING_VERIFIED_PURPOSE_UNKNOWN",
+      "use": "Verifies the vessel identity and sighting on Dec. 24; the mission/purpose was not established by Reuters."
+    },
+    {
+      "source_id": "SRC-009",
+      "published_date": "2026-12-25",
+      "publisher": "Ministry of Foreign Affairs of the People's Republic of China",
+      "title": "Foreign Ministry Spokesperson Guo Jiakun's Regular Press Conference on December 25, 2026",
+      "url": "https://www.fmprc.gov.cn/eng./xw/fyrbt/202612/t20261225_12086533.html",
+      "tier": "T1_PRIMARY_OFFICIAL",
+      "claim_status": "OFFICIAL_DIPLOMATIC_POSITION",
+      "use": "Documents China's public opposition to threats/use of force and statement of support for Cuba's sovereignty. Does not establish a defense commitment."
+    },
+    {
+      "source_id": "SRC-010",
+      "published_date": "2026-12-23",
+      "publisher": "Associated Press via NBC Miami",
+      "title": "Russia warns U.S. over possible military action in Cuba",
+      "url": "https://www.nbcmiami.com/news/local/cuba/russia-warns-u-s-over-possible-military-action-in-cuba/3903994/",
+      "tier": "T2_WIRE_REPORT_OF_OFFICIAL_STATEMENT",
+      "claim_status": "OFFICIAL_DIPLOMATIC_POSITION_AS_REPORTED",
+      "use": "Documents Deputy Foreign Minister Sergey Ryabkov's warning and solidarity statement. Does not establish a Russian military intervention pledge."
+    },
+    {
+      "source_id": "SRC-011",
+      "published_date": "2026-12-21",
+      "publisher": "Associated Press",
+      "title": "U.S. plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+      "url": "https://apnews.com/article/b6bccd3040fc57fa1ccf8023ee34b009",
+      "tier": "T2_WIRE_WITH_OFFICIAL_ATTRIBUTION",
+      "claim_status": "REPORTED_PLANNING_OFFICIALS_SAY_NO_DECISION_ON_MILITARY_ACTION",
+      "use": "Reports planned additional personnel/resources for exercises and counterdrug operations; officials said the movement was not necessarily directed at Cuba and no action decision had been made."
+    },
+    {
+      "source_id": "SRC-012",
+      "published_date": "2026-12-26",
+      "publisher": "The Washington Post",
+      "title": "Lawmakers warn Trump administration against preemptive strike on Cuba",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/26/lawmakers-warn-trump-administration-against-preemptive-strike-cuba/",
+      "tier": "T2_REPORTED_POLITICAL_REACTION",
+      "claim_status": "ATTRIBUTED_LAWMAKER_POSITIONS_AND_PENTAGON_RESPONSE",
+      "use": "Documents bipartisan congressional objections to a preemptive strike and a Pentagon description of regional movement as routine readiness activity."
+    },
+    {
+      "source_id": "SRC-013",
+      "published_date": "2026-01-29",
+      "publisher": "The White House",
+      "title": "Fact Sheet: President Donald J. Trump Addresses Threats to the United States by the Government of Cuba",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-addresses-threats-to-the-united-states-by-the-government-of-cuba/",
+      "tier": "T1_PRIMARY_OFFICIAL",
+      "claim_status": "OFFICIAL_POLICY_SUMMARY",
+      "use": "Summarizes the tariff mechanism for countries providing oil to Cuba and the administration's stated policy position."
+    }
+  ]
+}
