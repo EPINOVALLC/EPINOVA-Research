@@ -298,6 +298,223 @@
         "RCI"
       ],
       "coding_note": "This is evidence of domestic political/institutional friction, not a definitive legal adjudication or proof that action is impossible."
+    },
+    {
+      "event_id": "EVT-013",
+      "event_time_or_period": "2025 calendar year",
+      "time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "ENERGY_SYSTEM_BASELINE",
+      "actors": [
+        "Cuba",
+        "Venezuela",
+        "Mexico",
+        "Russia",
+        "Algeria"
+      ],
+      "description": "SIELAC reports Cuba's 2025 total energy supply of 8.05 Mtoe, domestic production of 3.40 Mtoe and energy imports of 4.66 Mtoe; derived import dependence 57.89%. S&P CAS reports 13.7 million barrels crude imports in 2025, suppliers Venezuela 61%, Mexico 25%, Russia 10%, Algeria 4%.",
+      "claim_status": "STRUCTURED_BASELINE_AND_DERIVED_RATIOS",
+      "attribution_status": "SIELAC_AND_S&P_CAS",
+      "source_ids": [
+        "SRC-014",
+        "SRC-022"
+      ],
+      "candidate_mechanisms": [
+        "EET",
+        "ESNDI",
+        "ACI"
+      ],
+      "coder_note": "Do not conflate 2025 baseline with 2026 realized flows; derived ratios retain formulas."
+    },
+    {
+      "event_id": "EVT-014",
+      "event_time_or_period": "2026-01-01/2026-06-30",
+      "time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "ELECTRICITY_SERVICE_STATE",
+      "actors": [
+        "Cuba"
+      ],
+      "description": "CEEC reports in H1 2026 the system met about one-third of electricity demand; affected circuits faced an average 22 hours/day of outages; June average daily deficit 1,203 MW; about 50% of total available generation capacity was persistently unavailable. The affected-circuit measure is not a nationwide individual-customer average.",
+      "claim_status": "REPORTED_MEASUREMENTS_WITH_SCOPE_CAVEATS",
+      "attribution_status": "CEEC_REPORT_CITING_UNE_AND_MINISTRY",
+      "source_ids": [
+        "SRC-016",
+        "SRC-017"
+      ],
+      "candidate_mechanisms": [
+        "DPCP",
+        "LC",
+        "NSI",
+        "EET",
+        "ASSI"
+      ],
+      "coder_note": "Observed state data; do not treat every household as experiencing identical outage duration."
+    },
+    {
+      "event_id": "EVT-015",
+      "event_time_or_period": "2026-03-01/2026-03-31",
+      "time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "ENERGY_SHIPMENT_RECONSTITUTION",
+      "actors": [
+        "Russia",
+        "Venezuela",
+        "Cuba"
+      ],
+      "description": "Shipping reports indicate a Russian crude tanker of roughly 700,000 barrels arrived at Matanzas on March 31; S&P CAS reporting also indicated a Venezuelan cargo of about 1 million barrels in the week ended March 27. This demonstrates partial supply reconstitution after Jan-Feb interruption, not restoration to 2025 normal flows.",
+      "claim_status": "REPORTED_CARGO_ARRIVALS",
+      "attribution_status": "REUTERS_AND_S&P_SHIPPING_DATA",
+      "source_ids": [
+        "SRC-023",
+        "SRC-022"
+      ],
+      "candidate_mechanisms": [
+        "EMAI",
+        "EET",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coder_note": "Do not code a complete uninterrupted blockade; record cargo-level exceptions."
+    },
+    {
+      "event_id": "EVT-016",
+      "event_time_or_period": "2026-01-01/2026-09-30",
+      "time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "PEMEX_EXPORT_FLOW_OBSERVATION",
+      "actors": [
+        "Mexico",
+        "PEMEX",
+        "Cuba"
+      ],
+      "description": "PEMEX SEC Form 6-K reports 0.9 thousand barrels/day petroleum products exported to Cuba in the first nine months of 2026, value Ps.256.2m; no crude volume is reported in the corresponding Cuba subsidiary disclosure. The measure is Pemex-specific and does not cover all suppliers.",
+      "claim_status": "PRIMARY_REGULATORY_FILING",
+      "attribution_status": "PEMEX_SEC_6K",
+      "source_ids": [
+        "SRC-019"
+      ],
+      "candidate_mechanisms": [
+        "EET",
+        "DPCP",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coder_note": "Compare like-for-like periods and product type; do not infer zero total Mexico-to-Cuba fuel flow beyond Pemex disclosure."
+    },
+    {
+      "event_id": "EVT-017",
+      "event_time_or_period": "2026-01-01/2026-11-30",
+      "time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "TOURISM_THROUGHPUT_OBSERVATION",
+      "actors": [
+        "Cuba",
+        "International visitors"
+      ],
+      "description": "ONEI figures reported by media: 537,828 international visitors Jan-Nov 2026 vs 1,629,719 Jan-Nov 2025, a derived 67.0% year-on-year decline. November arrivals alone were 30,745 vs 151,573, about 79.7% lower.",
+      "claim_status": "SECONDARY_REPORT_OF_OFFICIAL_STATISTICS",
+      "attribution_status": "ONEI_AS_REPORTED_BY_CIBERCUBA",
+      "source_ids": [
+        "SRC-021"
+      ],
+      "candidate_mechanisms": [
+        "EET",
+        "EMAI",
+        "ASSI",
+        "LC"
+      ],
+      "coder_note": "This is international visitor throughput, not the entire tourism revenue series."
+    },
+    {
+      "event_id": "EVT-018",
+      "event_time_or_period": "2026-06-30/2026-09-30",
+      "time_precision": "BOUNDED_EVENT_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "INDUSTRIAL_PRODUCTION_INTERRUPTION",
+      "actors": [
+        "Cuba",
+        "Sherritt International"
+      ],
+      "description": "Sherritt's Q3 filing says Cuban mining/processing operations ceased at end-Q2 due to fuel supply disruptions and inability to procure inputs; no finished nickel/cobalt production in Q3 after mixed-sulphide inventory was exhausted June 22.",
+      "claim_status": "PRIMARY_CORPORATE_REPORTING",
+      "attribution_status": "COMPANY_FILING",
+      "source_ids": [
+        "SRC-018"
+      ],
+      "candidate_mechanisms": [
+        "EET",
+        "DPCP",
+        "LC",
+        "NSI",
+        "EMAI"
+      ],
+      "coder_note": "Covers Sherritt operations, not all Cuban mining production."
+    },
+    {
+      "event_id": "EVT-019",
+      "event_time_or_period": "2026-12-15",
+      "time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "HUMANITARIAN_SERVICE_AND_AID_OBSERVATION",
+      "actors": [
+        "Cuba",
+        "United Nations",
+        "WFP"
+      ],
+      "description": "UN Resident Coordinator reported the humanitarian operation had reached 1.7m people against a 2m target, roughly 60% of requested funding, and WFP regularly supported nearly 1m people; fuel restrictions were affecting water/sanitation and service delivery. Transcript is automated and explicitly not an official UN record.",
+      "claim_status": "ATTRIBUTED_UN_BRIEFING_STATEMENTS",
+      "attribution_status": "UN_RESIDENT_COORDINATOR_AUTOMATIC_TRANSCRIPT",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "candidate_mechanisms": [
+        "DPCP",
+        "LC",
+        "NSI",
+        "EET",
+        "SCI",
+        "MLI"
+      ],
+      "coder_note": "Keep programme reach distinct from total number of people in need."
+    },
+    {
+      "event_id": "EVT-020",
+      "event_time_or_period": "2026-12-21/2026-12-26",
+      "time_precision": "BOUNDED_EVENT_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "REGIONAL_MILITARY_POSTURE_AND_POLITICAL_CONSTRAINT",
+      "actors": [
+        "United States",
+        "Cuba",
+        "U.S. Congress"
+      ],
+      "description": "Reuters verified a U.S. expeditionary sea-base vessel sighting about 12 km off Cuba on Dec. 24. SOUTHCOM described maritime/amphibious training in the region; Pentagon characterized movement as routine readiness. Washington Post reported Guantanamo's roughly 6,000 personnel/dependents/contractors and bipartisan objections to a preemptive strike; no official decision to strike and no complete troop-surge count are established.",
+      "claim_status": "MIXED_VERIFIED_SIGHTING_AND_ATTRIBUTED_OFFICIAL_STATEMENTS",
+      "attribution_status": "REUTERS_ABC_WAPO",
+      "source_ids": [
+        "SRC-024",
+        "SRC-025",
+        "SRC-026"
+      ],
+      "candidate_mechanisms": [
+        "TDI",
+        "SRS",
+        "HTI",
+        "DFI",
+        "LUB",
+        "DRI"
+      ],
+      "coder_note": "Do not treat 6,000 people at Guantanamo as deployed combat troops; do not infer imminent action from proximity."
     }
-  ]
+  ],
+  "version_note": "Best-estimate v1 adds quantitative state observations through Dec. 26, 2026. For measurement periods, analytical_day remains null; event-time precision is not fabricated."
 }
