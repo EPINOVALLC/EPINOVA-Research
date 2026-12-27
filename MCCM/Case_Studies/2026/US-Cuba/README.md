@@ -1,54 +1,42 @@
 # MCCM v3.0 Case Package — United States–Cuba
 
-**Case ID:** `MCCM-2026-US-CUBA-01`  
-**Cutoff:** 2026-12-26  
-**Status:** `IN PROGRESS / PARTIAL QUALITATIVE BASELINE`  
+**Case ID:** `MCCM-2026-US-CUBA-01` | **Cutoff:** 2026-12-26  
+**Status:** BEST_ESTIMATE_BASELINE_V1 / PARTIAL VALIDATION  
 **Framework:** MCCM schema 3.0.0 + frozen MCCM-35 core 2.3.4 + NBNS 2.1
 
-## Purpose
+## Quantitative baseline
 
-This is an additive, case-specific MCCM v3.0 implementation for the U.S.–Cuba pre-kinetic coercive crisis. It does not modify the MCCM white paper, the frozen 35-mechanism codebook, or any historical U.S.–Israel–Iran series.
+- All **35/35 mechanisms** now have numeric best estimates, plausible low/high bounds, confidence, unit scope, evidence IDs and rationale.
+- **MCEA = 0.5615**, plausible sensitivity range **0.4657–0.6577**.
+- System-state vector: **Π 0.562 | CTL 0.56 | FNC 0.26 | REC 0.43 | GS 0.49**.
+- SFC and OPT are actor-specific: U.S. and Cuba values are kept separate.
+- The MCEA value is a risk-oriented composite, **not** a probability of war or an estimate that an attack will occur.
 
-The unit of analysis is an actor–node–function–direction–domain–time relation, linked to canonical events and state observations.
+## Key observed benchmarks
 
-## Package files
+2025 energy import dependence is derived as 4.66/8.05 = **57.89%**. S&P Global CAS reports 13.7m barrels crude imports in 2025, with Venezuela 61%, Mexico 25%, Russia 10%, Algeria 4%. The 2026 record shows severe interruption but also Russian and Venezuelan cargoes in March; Pemex's SEC filing shows 0.9 thousand bpd products and no crude volume in its Jan-Sep 2026 Cuba disclosure.
 
-- `case_config.json`: scope, version, time and coding rules.
-- `evidence_ledger.json`: source register, publication dates, evidence tiers and claim status.
-- `event_ledger.json`: canonical events/state observations with event-time provenance.
-- `nbns_relations.json`: function-specific external-node and bilateral relations.
-- `mechanism_status.csv`: all frozen 35 mechanisms and initial coding readiness. Numeric values are intentionally blank.
-- `system_state.json`: qualitative seven-component state vector; no invented 0–1 values or scalar composite.
-- `validate_case.py`: structural and evidence-link validator (Python standard library only).
+CEEC reports only one-third of electricity demand met in H1 2026, 22-hour average daily outages for affected circuits and June average deficit of 1,203 MW. ONEI international visitor data indicate a 67% Jan-Nov year-over-year drop. Sherritt reported mining/processing stopped at end-Q2 and no Q3 finished nickel/cobalt production.
 
-## Initial assessment discipline
+## Files
 
-The current baseline records high provisional systemic pressure, elevated signaling without a verified hard-threshold breach, reported functional impairment, and incomplete evidence for reconstitution, strategic free capacity and optionality.
+- `case_config.json`: case/version and scoring configuration.
+- `evidence_ledger.json`: 26 sources and provenance.
+- `benchmark_observations.json`: numerical benchmarks and derived ratios.
+- `event_ledger.json`: 20 canonical events and state observations.
+- `nbns_relations.json`: six external/bilateral relations with estimates.
+- `mechanism_status.csv`: all 35 mechanism estimates and MCEA values.
+- `actor_capacity.json`: actor-specific NEC, SFC and OPT estimates.
+- `system_state.json`: MCEA and seven-dimensional outputs.
+- `scoring_method.md`: case-specific anchor scale, formula, bounds and limits.
+- `score_case.py`: reproducible calculation.
+- `validate_case.py`: structural and evidence-link validation.
 
-The vessel sighting on 2026-12-24 is recorded as a verified sighting with **unknown purpose**. Public remarks about talks are not treated as proof of an agreement or a decision to use force. China and Russia public statements are coded as diplomatic signals, not as mutual-defense commitments.
-
-A date-only event is not assigned to an MCCM analytical day unless its event time can be resolved against the [12:00 ET, next-day 12:00 ET) window. Missing values are not zero.
-
-## Run validation
-
-From this directory:
+## Run
 
 ```bash
+python score_case.py
 python validate_case.py
 ```
 
-A passing result validates schema and reference integrity only. It does not validate causal attribution, indicator calibration, inter-coder reliability, prediction or the substantive assessment.
-
-## Next data requirements
-
-1. Disaggregated Cuban energy imports by supplier, volume, product and month.
-2. Electricity generation, outages, fuel inventories, water and hospital service continuity.
-3. U.S. sanctions designations, implementation and third-country compliance by date.
-4. Verified U.S./Cuban force-posture time series and official mission descriptions.
-5. Representative public-opinion and narrative corpus with stable sampling.
-6. U.S. and Cuban actor-specific capacity, reserves, commitments and regeneration data.
-7. Detailed, corroborated record of bilateral negotiation positions and implementation.
-
-## Provenance and limitations
-
-Source claims remain attributed. U.S. executive-order allegations are recorded as official U.S. justifications, not independently verified findings. The Cuban GDP figure is an official forecast as reported by AFP, not a finalized national-accounts result. The package is a preliminary open-source baseline and must not be described as a complete audited dataset or a calibrated forecasting model.
+Passing validation checks structure and arithmetic only, not external validity, causal attribution, inter-coder reliability, or predictive accuracy.
