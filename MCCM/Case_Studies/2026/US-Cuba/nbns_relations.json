@@ -8,7 +8,7 @@
       "target_node": "Cuba",
       "actor_controller": "U.S. federal executive",
       "function": "Economic coercion and political bargaining",
-      "direction": "US_TO_CUBA",
+      "direction": "US_TO_CU",
       "domain": [
         "economic",
         "institutional",
@@ -17,9 +17,9 @@
       ],
       "edge_state": "EXISTS",
       "boundary_state": "TIGHTENED",
-      "relational_configuration": "Adversarial; selective engagement reportedly remains open",
-      "effective_coupling": "NOT_QUANTIFIED",
-      "realized_flow": "Sanctions/tariff policy and public diplomatic statements observed; negotiation content unknown",
+      "relational_configuration": "Adversarial; reported selective dialogue remains open",
+      "effective_coupling": "HIGH_INTERACTION_UNDER_ADVERSARIAL_CONDITIONS",
+      "realized_flow": "Sanctions/tariff rules and public diplomatic/military signals are observed; detailed negotiation content unknown",
       "adaptation_mode": [
         "pressure",
         "selective_dialogue"
@@ -27,17 +27,26 @@
       "evidence_ids": [
         "SRC-002",
         "SRC-004",
-        "SRC-007"
+        "SRC-007",
+        "SRC-024",
+        "SRC-025",
+        "SRC-026"
       ],
-      "confidence": null,
-      "notes": "Do not infer full maritime blockade or imminent force from tariff and sanction instruments alone."
+      "estimate": {
+        "coercive_pressure": 0.84,
+        "lower": 0.75,
+        "upper": 0.92,
+        "confidence": 0.81,
+        "method": "case best estimate; not an NBNS universal edge formula"
+      },
+      "notes": "Economic and diplomatic linkage is active. Do not infer a full naval blockade or imminent attack from sanctions and vessel proximity alone."
     },
     {
       "relation_id": "REL-002",
       "source_node": "Venezuela",
       "target_node": "Cuba",
       "actor_controller": "Venezuelan state oil/export system",
-      "function": "Oil and fuel supply",
+      "function": "Crude oil and fuel supply",
       "direction": "VE_TO_CU",
       "domain": [
         "energy",
@@ -45,76 +54,130 @@
         "logistics"
       ],
       "edge_state": "HISTORICALLY_ESTABLISHED",
-      "boundary_state": "CONDITIONED_BY_US_POLICY_AND_POST-JANUARY_POLITICAL_CHANGE",
-      "relational_configuration": "Disrupted/uncertain",
-      "effective_coupling": "NOT_QUANTIFIED",
-      "realized_flow": "Reuters shipping-data reporting found zero Venezuela-to-Cuba shipments in January 2026; later periods not established by this record",
+      "boundary_state": "DISRUPTED_AND_CONDITIONAL",
+      "relational_configuration": "Severely weakened; partial cargo-level reconstitution reported in March",
+      "effective_coupling": "HIGH_DEPENDENCY_BUT_VOLATILE_FLOW",
+      "realized_flow": "2025 Venezuela supplied 61% of Cuba's crude imports; a ~1m-barrel cargo was reported in March 2026 after Jan-Feb interruption; current full-year flow not available.",
       "adaptation_mode": [
-        "potential_substitution_not_yet_measured"
+        "partial_substitution",
+        "intermittent_reconstitution"
       ],
       "evidence_ids": [
-        "SRC-001",
-        "SRC-003"
+        "SRC-003",
+        "SRC-014",
+        "SRC-022",
+        "SRC-023"
       ],
-      "confidence": null,
-      "notes": "Monthly flow observation is not proof of permanent relationship rupture."
+      "estimate": {
+        "ESNDI": 0.84,
+        "ESNDI_range": [
+          0.76,
+          0.91
+        ],
+        "SRBT": 0.79,
+        "SRBT_range": [
+          0.67,
+          0.89
+        ],
+        "ESNRI": 0.6636,
+        "ESNRI_range": [
+          0.5092,
+          0.8099
+        ],
+        "confidence": 0.79,
+        "method": "matched Venezuela–Cuba energy node; ESNRI=ESNDI×SRBT"
+      },
+      "notes": "Relationship is under severe pressure, but March cargo shows not a permanently severed link."
     },
     {
       "relation_id": "REL-003",
       "source_node": "China",
       "target_node": "Cuba",
-      "actor_controller": "Chinese government",
-      "function": "Diplomatic support and sovereignty signaling",
+      "actor_controller": "Chinese government and firms",
+      "function": "Solar/electricity equipment, economic cooperation and diplomatic support",
       "direction": "CN_TO_CU",
       "domain": [
-        "diplomatic",
-        "institutional"
+        "economic",
+        "infrastructure",
+        "technical",
+        "diplomatic"
       ],
       "edge_state": "EXISTS",
-      "boundary_state": "OPEN_FOR_PUBLIC_DIPLOMACY",
-      "relational_configuration": "Publicly supportive",
-      "effective_coupling": "DIPLOMATIC_SIGNAL_OBSERVED; material support not quantified here",
-      "realized_flow": "Official public opposition to use/threat of force; no defense guarantee stated",
+      "boundary_state": "OPEN_FOR_REPORTED_SUPPORT",
+      "relational_configuration": "Publicly supportive; material/technology flows continue selectively",
+      "effective_coupling": "PARTIAL_FUNCTIONAL_SUPPORT",
+      "realized_flow": "China publicly opposes threats/use of force; reported solar equipment and technical support. Not evidence of a defense guarantee.",
       "adaptation_mode": [
+        "technical_substitution",
         "diplomatic_support"
       ],
       "evidence_ids": [
-        "SRC-009"
+        "SRC-009",
+        "SRC-014",
+        "SRC-020"
       ],
-      "confidence": null,
-      "notes": "Do not infer military intervention or quantified economic assistance from this statement."
+      "estimate": {
+        "dependency": 0.38,
+        "dependency_range": [
+          0.25,
+          0.52
+        ],
+        "break_pressure": 0.2,
+        "break_range": [
+          0.1,
+          0.35
+        ],
+        "confidence": 0.45,
+        "method": "low-confidence relation estimate; no complete bilateral flow ledger"
+      },
+      "notes": "Support matters but cannot replace all petroleum, finance, logistics or security functions."
     },
     {
       "relation_id": "REL-004",
       "source_node": "Russia",
       "target_node": "Cuba",
-      "actor_controller": "Russian government",
-      "function": "Diplomatic support and possible assistance",
+      "actor_controller": "Russian government and energy suppliers",
+      "function": "Crude oil supply, military-technical ties and diplomatic support",
       "direction": "RU_TO_CU",
       "domain": [
-        "diplomatic",
+        "energy",
         "security",
-        "humanitarian"
+        "diplomatic"
       ],
       "edge_state": "EXISTS",
-      "boundary_state": "OPEN_FOR_PUBLIC_DIPLOMACY",
-      "relational_configuration": "Publicly supportive; operational commitments unresolved",
-      "effective_coupling": "DIPLOMATIC_SIGNAL_OBSERVED; material flows not quantified",
-      "realized_flow": "Public solidarity and calls for aid reported; no collective-defense trigger established",
+      "boundary_state": "OPEN_BUT_SANCTIONS_AND_CAPACITY_CONSTRAINED",
+      "relational_configuration": "Supportive; flows intermittent",
+      "effective_coupling": "PARTIAL",
+      "realized_flow": "A Russian tanker with about 700,000 barrels arrived March 31; Russia publicly expressed support. This does not establish sustained supply or a military intervention commitment.",
       "adaptation_mode": [
+        "intermittent_energy_substitution",
         "diplomatic_support"
       ],
       "evidence_ids": [
-        "SRC-010"
+        "SRC-010",
+        "SRC-023"
       ],
-      "confidence": null,
-      "notes": "A bilateral military-cooperation framework is not automatically a mutual-defense treaty."
+      "estimate": {
+        "dependency": 0.45,
+        "dependency_range": [
+          0.31,
+          0.6
+        ],
+        "break_pressure": 0.28,
+        "break_range": [
+          0.15,
+          0.44
+        ],
+        "confidence": 0.48,
+        "method": "low-confidence node-specific proxy"
+      },
+      "notes": "No automatic collective-defense commitment inferred."
     },
     {
       "relation_id": "REL-005",
       "source_node": "United States",
       "target_node": "Cuba",
-      "actor_controller": "U.S. Secretary of State and Cuban counterparts (details undisclosed)",
+      "actor_controller": "U.S. Secretary of State / Cuban counterparts (details undisclosed)",
       "function": "Diplomatic negotiation",
       "direction": "BIDIRECTIONAL",
       "domain": [
@@ -123,24 +186,34 @@
       ],
       "edge_state": "REPORTED_CONTACT",
       "boundary_state": "OPEN_BUT_UNSPECIFIED",
-      "relational_configuration": "Unknown",
-      "effective_coupling": "UNKNOWN",
-      "realized_flow": "U.S. president stated Rubio had been speaking with Cuba; no agreed agenda/outcome disclosed",
+      "relational_configuration": "Unknown; terms and agenda undisclosed",
+      "effective_coupling": "LOW_TO_MODERATE_UNVERIFIED",
+      "realized_flow": "President Trump said Rubio had been speaking with Cuba; no published agenda, concessions or implementation record.",
       "adaptation_mode": [
         "selective_dialogue"
       ],
       "evidence_ids": [
-        "SRC-007"
+        "SRC-007",
+        "SRC-025"
       ],
-      "confidence": null,
-      "notes": "Do not score NFI without terms, channels, positions and implementation evidence."
+      "estimate": {
+        "NFI": 0.32,
+        "NFI_range": [
+          0.16,
+          0.48
+        ],
+        "NFI_risk": 0.68,
+        "confidence": 0.38,
+        "method": "low-confidence proxy from opaque agenda, public pressure, congressional constraints and no published framework"
+      },
+      "notes": "NFI is a sidecar diagnostic and must not be treated as a calibrated probability of agreement."
     },
     {
       "relation_id": "REL-006",
       "source_node": "Third-country oil suppliers",
       "target_node": "Cuba",
-      "actor_controller": "Multiple sovereign supplier states and commercial actors",
-      "function": "Fuel supply and trade",
+      "actor_controller": "Multiple sovereign suppliers and commercial actors",
+      "function": "External fuel supply",
       "direction": "THIRD_PARTY_TO_CU",
       "domain": [
         "energy",
@@ -148,20 +221,37 @@
         "finance",
         "logistics"
       ],
-      "edge_state": "EXISTS_BUT_SUPPLIER_SET_INCOMPLETE",
-      "boundary_state": "RAISED_COMPLIANCE_AND_TARIFF_RISK",
-      "relational_configuration": "Supplier decisions heterogeneous/unknown",
-      "effective_coupling": "NOT_QUANTIFIED",
-      "realized_flow": "EO 14380 created authority for tariffs on countries providing oil; actual supplier-by-supplier flow and withdrawal data not in this package",
+      "edge_state": "EXISTS_BUT_HIGHLY_CONSTRAINED",
+      "boundary_state": "HIGH_COMPLIANCE_AND_TARIFF_RISK",
+      "relational_configuration": "Supplier decisions heterogeneous; Russia/Venezuela cargoes show remaining exceptions",
+      "effective_coupling": "LOWER_THAN_2025_BASELINE",
+      "realized_flow": "2025 imports 13.7m bbl crude; Jan-Feb 2026 no crude cargoes in S&P CAS, March Russian/Venezuelan cargoes occurred; Pemex SEC records 0.9 kbpd products and no crude in Jan-Sep 2026.",
       "adaptation_mode": [
-        "possible_rerouting_or_substitution_unverified"
+        "intermittent_substitution",
+        "partial_rerouting"
       ],
       "evidence_ids": [
         "SRC-002",
-        "SRC-013"
+        "SRC-014",
+        "SRC-019",
+        "SRC-022",
+        "SRC-023"
       ],
-      "confidence": null,
-      "notes": "Do not mark all third-party energy access as severed."
+      "estimate": {
+        "dependency": 0.84,
+        "dependency_range": [
+          0.76,
+          0.91
+        ],
+        "break_pressure": 0.79,
+        "break_range": [
+          0.67,
+          0.89
+        ],
+        "confidence": 0.81,
+        "method": "external oil-supply network estimate; keep supplier-specific flows separate"
+      },
+      "notes": "No claim that all foreign supply is cut off throughout 2026."
     }
   ]
 }
