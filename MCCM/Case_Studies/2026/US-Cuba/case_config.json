@@ -1,0 +1,62 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "title": "United States–Cuba Coercive Conflict System",
+  "canonical_label": "U.S.–Cuba Pre-Kinetic Multi-Domain Coercive Conflict System",
+  "framework": {
+    "name": "Multi-Domain Conflict and Coupling Model",
+    "schema_version": "3.0.0",
+    "frozen_core_version": "2.3.4",
+    "core_mechanisms": 35,
+    "core_realms": 10,
+    "nbns_version": "2.1",
+    "diagnostic_policy": "No universal scalar; preserve seven-dimensional system-state vector."
+  },
+  "status": "IN_PROGRESS / PARTIAL_QUALITATIVE_BASELINE",
+  "cutoff_date": "2026-12-26",
+  "time_standard": {
+    "timezone": "America/New_York",
+    "analytical_day_rule": "[12:00 ET on date D, 12:00 ET on D+1)",
+    "date_only_rule": "If event time is date-only and the boundary cannot be resolved, keep analytical_day null and time_resolved false; never infer from publication date.",
+    "measurement_rule": "State and flow observations use their actual measurement or coverage period."
+  },
+  "scope": {
+    "primary_actors": [
+      "United States",
+      "Cuba"
+    ],
+    "external_nodes": [
+      "Venezuela",
+      "China",
+      "Russia",
+      "Third-country oil suppliers",
+      "Mexico and Caribbean states (where evidence is added)"
+    ],
+    "period_start": "2026-01-03",
+    "period_end": "2026-12-26",
+    "baseline": "2025 and pre-2026-01-03 state where comparable evidence exists",
+    "unit_of_analysis": "Actor–node–function–direction–domain–time relation plus canonical event/state observation"
+  },
+  "case_type": "PRE_KINETIC_COERCIVE_CRISIS",
+  "scenarios": [
+    "S1_CONTINUED_SANCTIONS_AND_DIPLOMATIC_BARGAINING",
+    "S2_LIMITED_KINETIC_ACTION_WITHOUT_REGIME_TRANSITION",
+    "S3_STATE_BREAKDOWN_AND_EXTERNAL_GOVERNANCE_CRISIS"
+  ],
+  "coding_rules": [
+    "Preserve v2.3.4 mechanism meanings; no retroactive recoding.",
+    "Use date/event/observation/publication time separately.",
+    "Separate official allegations from verified facts.",
+    "Do not infer military action from posture or proximity alone.",
+    "No battle-loss or war-intensity coding absent verified kinetic conflict.",
+    "Use actor-specific SFC and OPT; do not combine unlike stocks.",
+    "ESNRI is derived only from matched ESNDI and SRBT values.",
+    "Numeric score remains null until evidence, unit, window and transformation are explicitly defined."
+  ],
+  "limitations": [
+    "MCCM v3.0 is a monitoring and theory-building architecture, not an independently validated probability engine.",
+    "The present case pack is a preliminary open-source baseline; it is not an audited complete dataset.",
+    "GDP forecast and humanitarian statistics retain source attribution and are not independently re-estimated here.",
+    "U.S. administration allegations in executive orders remain attributed official claims.",
+    "The purpose of the U.S. naval vessel sighting is unresolved."
+  ]
+}
