@@ -1,0 +1,100 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "as_of": "2026-12-26",
+  "profiles": [
+    {
+      "actor": "United States",
+      "dimension": "NEC",
+      "raw_best_estimate": 0.94,
+      "lower_bound": 0.88,
+      "upper_bound": 0.98,
+      "confidence": 0.72,
+      "scope": "usable coercive capability relevant to Cuba",
+      "evidence_ids": [
+        "SRC-024",
+        "SRC-025",
+        "SRC-026"
+      ],
+      "notes": "Regional military overmatch is clear; operation-specific readiness and authorized force packages are not public."
+    },
+    {
+      "actor": "Cuba",
+      "dimension": "NEC",
+      "raw_best_estimate": 0.34,
+      "lower_bound": 0.24,
+      "upper_bound": 0.47,
+      "confidence": 0.42,
+      "scope": "conventional military usable capability relevant to external coercion",
+      "evidence_ids": [
+        "SRC-024",
+        "SRC-025",
+        "SRC-026"
+      ],
+      "notes": "Low-confidence estimate due lack of public readiness, serviceability, stockpile and training data; does not imply absence of resistance capacity."
+    },
+    {
+      "actor": "United States",
+      "dimension": "SFC",
+      "raw_best_estimate": 0.68,
+      "lower_bound": 0.54,
+      "upper_bound": 0.8,
+      "confidence": 0.48,
+      "scope": "regional military-political free capacity",
+      "evidence_ids": [
+        "SRC-024",
+        "SRC-025",
+        "SRC-026"
+      ],
+      "notes": "Proxy only; no complete readiness/reserve inventory or force-commitment stock data."
+    },
+    {
+      "actor": "Cuba",
+      "dimension": "SFC",
+      "raw_best_estimate": 0.15,
+      "lower_bound": 0.08,
+      "upper_bound": 0.28,
+      "confidence": 0.57,
+      "scope": "economic-energy-public-service free capacity",
+      "evidence_ids": [
+        "SRC-014",
+        "SRC-016",
+        "SRC-018",
+        "SRC-020",
+        "SRC-021"
+      ],
+      "notes": "Does not measure Cuban military reserves; measures residual economic/service capacity under observed stress."
+    },
+    {
+      "actor": "United States",
+      "dimension": "OPT",
+      "raw_best_estimate": 0.67,
+      "lower_bound": 0.54,
+      "upper_bound": 0.8,
+      "confidence": 0.55,
+      "scope": "policy decision optionality",
+      "evidence_ids": [
+        "SRC-007",
+        "SRC-025",
+        "SRC-026"
+      ],
+      "notes": "Sanctions, negotiation and military options exist, constrained by domestic/international costs and unclear transition design."
+    },
+    {
+      "actor": "Cuba",
+      "dimension": "OPT",
+      "raw_best_estimate": 0.25,
+      "lower_bound": 0.15,
+      "upper_bound": 0.38,
+      "confidence": 0.53,
+      "scope": "economic/diplomatic/political optionality",
+      "evidence_ids": [
+        "SRC-009",
+        "SRC-010",
+        "SRC-015",
+        "SRC-016",
+        "SRC-020"
+      ],
+      "notes": "Highly constrained, but non-zero due to diplomacy, reforms and surviving external ties."
+    }
+  ]
+}
