@@ -1,0 +1,316 @@
+{
+  "case_id": "MCCM-2026-US-CUBA-01",
+  "time_rule": "[12:00 ET on date D, 12:00 ET on D+1)",
+  "events": [
+    {
+      "event_id": "EVT-001",
+      "event_date": "2026-01-03",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "KINETIC_AND_POLITICAL",
+      "actors": [
+        "United States",
+        "Venezuela",
+        "Cuba"
+      ],
+      "description": "U.S. forces captured Venezuelan President Nicolás Maduro. This is included as a regional-system event relevant to Cuba's external-support environment; the capture itself is not coded as direct physical damage or a direct U.S.–Cuba kinetic event.",
+      "claim_status": "REPORTED_EVENT",
+      "attribution_status": "CONFIRMED_BY_MULTIPLE_REPORTING",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "candidate_mechanisms": [
+        "ACI",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coding_note": "Only code downstream Cuban energy-flow changes from separately observed flow data; do not infer them solely from the capture."
+    },
+    {
+      "event_id": "EVT-002",
+      "event_date": "2026-01-29",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "LEGAL_AND_ECONOMIC_POLICY",
+      "actors": [
+        "United States",
+        "Cuba",
+        "Third-country oil suppliers"
+      ],
+      "description": "Executive Order 14380 declared a U.S. national emergency and established authority for additional tariffs on imports from countries providing oil to Cuba. The executive order also contains U.S. government allegations about Cuban ties to hostile actors; those allegations remain attributed claims, not independently verified facts in this dataset.",
+      "claim_status": "OFFICIAL_ACTION",
+      "attribution_status": "PRIMARY_DOCUMENT",
+      "source_ids": [
+        "SRC-002",
+        "SRC-013"
+      ],
+      "candidate_mechanisms": [
+        "RCI",
+        "RPI",
+        "SRBT",
+        "ESNDI"
+      ],
+      "coding_note": "Record the legal measure and the stated rationale separately. Do not code an actual third-country oil-flow interruption without flow evidence."
+    },
+    {
+      "event_id": "EVT-003",
+      "observation_start": "2026-01-01",
+      "observation_end": "2026-01-31",
+      "event_time_precision": "OBSERVATION_PERIOD",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "ENERGY_FLOW_OBSERVATION",
+      "actors": [
+        "Venezuela",
+        "Cuba"
+      ],
+      "description": "Reuters reported, citing shipping data, that no Venezuelan oil shipments to Cuba were recorded for January 2026. This observation is restricted to the stated monthly coverage window.",
+      "claim_status": "REPORTED_FLOW_OBSERVATION",
+      "attribution_status": "SHIPPING_DATA_REPORTED_BY_WIRE_SERVICE",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "candidate_mechanisms": [
+        "DPCP",
+        "EET",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coding_note": "No shipment in this monthly observation does not prove zero supply from all sources or a permanent rupture of the Venezuela–Cuba relationship."
+    },
+    {
+      "event_id": "EVT-004",
+      "event_date": "2026-05-01",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "SANCTIONS_AND_POLICY",
+      "actors": [
+        "United States",
+        "Cuba"
+      ],
+      "description": "Executive Order 14404 imposed additional sanctions measures targeting persons described by the administration as responsible for repression in Cuba or threats to U.S. national security and foreign policy.",
+      "claim_status": "OFFICIAL_ACTION",
+      "attribution_status": "PRIMARY_DOCUMENT",
+      "source_ids": [
+        "SRC-004"
+      ],
+      "candidate_mechanisms": [
+        "RCI",
+        "RPI",
+        "REI",
+        "DFI"
+      ],
+      "coding_note": "Measure is confirmed; its realized enforcement coverage and macroeconomic marginal effect require separate evidence."
+    },
+    {
+      "event_id": "EVT-005",
+      "event_date": "2026-12-18",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "MACROECONOMIC_STATE_OBSERVATION",
+      "actors": [
+        "Cuba"
+      ],
+      "description": "Cuba's economy minister forecast that GDP would contract by 12% in 2026. Treat as an attributed government forecast, not a finalized GDP result or independently identified causal effect of U.S. policy alone.",
+      "claim_status": "FORECAST_ATTRIBUTED_TO_OFFICIAL",
+      "attribution_status": "DIRECTLY_REPORTED_STATEMENT",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "candidate_mechanisms": [
+        "ASSI",
+        "EET",
+        "EMAI",
+        "LC",
+        "NSI"
+      ],
+      "coding_note": "Preserve forecast/realized distinction and competing causes including pre-existing structural weaknesses."
+    },
+    {
+      "event_id": "EVT-006",
+      "event_date": "2026-12-24",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "HUMANITARIAN_AND_INFRASTRUCTURE_OBSERVATION",
+      "actors": [
+        "Cuba",
+        "United States"
+      ],
+      "description": "AP reported severe shortages and disruptions affecting electricity, water, medicine, transport and public services, with several quantitative claims attributed to residents, officials or experts. Store individual statistics with their original attribution before using them in numerical indicators.",
+      "claim_status": "REPORTED_CONDITIONS",
+      "attribution_status": "MULTIPLE_ATTRIBUTED_REPORTS",
+      "source_ids": [
+        "SRC-006"
+      ],
+      "candidate_mechanisms": [
+        "DPCP",
+        "LC",
+        "NSI",
+        "EET",
+        "MLI"
+      ],
+      "coding_note": "Do not convert a composite news story into one unqualified national statistic; disaggregate source, denominator, reference period and measurement method."
+    },
+    {
+      "event_id": "EVT-007",
+      "event_date": "2026-12-24",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "OFFICIAL_SIGNAL_AND_DIPLOMATIC_CONTACT",
+      "actors": [
+        "United States",
+        "Cuba"
+      ],
+      "description": "President Trump publicly said Secretary of State Marco Rubio had been speaking with Cuba, described Cuba as very weakened, and left the question of regime change/action unresolved. The content and status of the talks were not disclosed.",
+      "claim_status": "PUBLIC_STATEMENT_CONFIRMED_CONTENT",
+      "attribution_status": "DIRECT_QUOTATION_REPORTED_BY_REUTERS",
+      "source_ids": [
+        "SRC-007"
+      ],
+      "candidate_mechanisms": [
+        "SRS",
+        "WJC",
+        "DFI",
+        "NFI_RELATED"
+      ],
+      "coding_note": "A public statement is not proof that a military decision has been made or that negotiations have substantive agreement."
+    },
+    {
+      "event_id": "EVT-008",
+      "event_date": "2026-12-24",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "MILITARY_POSTURE_OBSERVATION",
+      "actors": [
+        "United States",
+        "Cuba"
+      ],
+      "description": "The U.S. Navy vessel Hershel 'Woody' Williams was observed approximately 12 km off Cuba; Reuters verified vessel identity using imagery and tracking data. The mission/purpose was not established; U.S. Southern Command did not provide an explanation to Reuters.",
+      "claim_status": "SIGHTING_AND_IDENTITY_VERIFIED_PURPOSE_UNKNOWN",
+      "attribution_status": "VISUAL_AND_TRACKING_VERIFICATION",
+      "source_ids": [
+        "SRC-008"
+      ],
+      "candidate_mechanisms": [
+        "TDI",
+        "SRS",
+        "MRV",
+        "LUB"
+      ],
+      "coding_note": "Do not infer strike preparation, target, mission or imminent attack from vessel proximity alone."
+    },
+    {
+      "event_id": "EVT-009",
+      "event_date": "2026-12-25",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "DIPLOMATIC_SIGNAL",
+      "actors": [
+        "China",
+        "United States",
+        "Cuba"
+      ],
+      "description": "China's Foreign Ministry publicly opposed threats or use of force against Cuba and stated that China would continue supporting Cuba's sovereignty and opposition to external interference.",
+      "claim_status": "OFFICIAL_DIPLOMATIC_POSITION",
+      "attribution_status": "PRIMARY_DOCUMENT",
+      "source_ids": [
+        "SRC-009"
+      ],
+      "candidate_mechanisms": [
+        "ACI",
+        "WJC",
+        "MLI",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coding_note": "Diplomatic support is not a mutual-defense guarantee or evidence of direct military intervention."
+    },
+    {
+      "event_id": "EVT-010",
+      "event_date": "2026-12-23",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "DIPLOMATIC_SIGNAL",
+      "actors": [
+        "Russia",
+        "United States",
+        "Cuba"
+      ],
+      "description": "Russian Deputy Foreign Minister Sergey Ryabkov warned Washington against further ill-considered steps and described Cuba as a close strategic partner. The report records public diplomatic signaling, not a pledge to enter a military conflict.",
+      "claim_status": "OFFICIAL_POSITION_REPORTED_BY_AP",
+      "attribution_status": "ATTRIBUTED_OFFICIAL_STATEMENT",
+      "source_ids": [
+        "SRC-010"
+      ],
+      "candidate_mechanisms": [
+        "ACI",
+        "WJC",
+        "MLI",
+        "ESNDI",
+        "SRBT"
+      ],
+      "coding_note": "Do not convert solidarity language into a defense commitment or military-capability score."
+    },
+    {
+      "event_id": "EVT-011",
+      "event_date": "2026-12-21",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "MILITARY_POSTURE_AND_OFFICIAL_CLARIFICATION",
+      "actors": [
+        "United States",
+        "Cuba"
+      ],
+      "description": "AP reported planned additional U.S. personnel/resources at Guantanamo Bay for exercises. A U.S. official said the activity was linked to counterdrug operations and was not necessarily directed at Cuba; officials said no decision on military action had been made.",
+      "claim_status": "REPORTED_PLANNING_WITH_OFFICIAL_QUALIFICATION",
+      "attribution_status": "ATTRIBUTED_TO_U.S_OFFICIALS",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "candidate_mechanisms": [
+        "TDI",
+        "SRS",
+        "LUB",
+        "DFI"
+      ],
+      "coding_note": "Preserve competing interpretations and official qualification; no inference of an approved Cuba operation."
+    },
+    {
+      "event_id": "EVT-012",
+      "event_date": "2026-12-26",
+      "event_time_precision": "DATE_ONLY",
+      "time_resolved": false,
+      "analytical_day": null,
+      "event_type": "DOMESTIC_INSTITUTIONAL_CONSTRAINT",
+      "actors": [
+        "United States",
+        "U.S. Congress",
+        "Cuba"
+      ],
+      "description": "The Washington Post reported bipartisan lawmaker objections to a preemptive strike absent an imminent threat/congressional authorization; the Pentagon described regional force movements as routine readiness activity.",
+      "claim_status": "ATTRIBUTED_POLITICAL_POSITIONS_AND_OFFICIAL_RESPONSE",
+      "attribution_status": "REPORTED_STATEMENTS",
+      "source_ids": [
+        "SRC-012"
+      ],
+      "candidate_mechanisms": [
+        "DFI",
+        "RCI",
+        "RPI",
+        "DRI",
+        "SRS"
+      ],
+      "coding_note": "This is evidence of domestic political/institutional friction, not a definitive legal adjudication or proof that action is impossible."
+    }
+  ]
+}
