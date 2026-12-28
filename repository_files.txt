@@ -1,6 +1,7 @@
-Research Report/2026/EPINOVA–2026–RR-04/EPINOVA_RR04.pdf
-Research Report/2026/EPINOVA–2026–RR-04/metadata.json
-docs/epinova-rr-2026-004/index.html
+Policy Brief/2026/EPINOVA–2026–PB-83/EPINOVA-2026-PB-83.pdf
+Policy Brief/2026/EPINOVA–2026–PB-83/metadata.json
+docs/epinova-pb-2026-083/index.html
+docs/files/epinova-pb-2026-083/EPINOVA-2026-PB-83.pdf
 .gitignore
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.html
 Articles/2025-02-13_how-ai-and-corporate-principles-are-reshaping-government/article.md
@@ -1003,6 +1004,8 @@ Research Report/2026/EPINOVA–2026–RR-02/The U.S.–Israel–Iran Conflict on
 Research Report/2026/EPINOVA–2026–RR-02/metadata.json
 Research Report/2026/EPINOVA–2026–RR-03/From Connections to Consequences Cross-Theater Conflict Coupling and Strategic Capacity in Interconnected Wars.pdf
 Research Report/2026/EPINOVA–2026–RR-03/metadata.json
+Research Report/2026/EPINOVA–2026–RR-04/EPINOVA_RR04.pdf
+Research Report/2026/EPINOVA–2026–RR-04/metadata.json
 White Paper/2026/IWB-2026-01/AI-Strategic Node Framework (AI-SNF) Conceptual and Methodological White Book.pdf
 White Paper/2026/IWB-2026-01/metadata.json
 Working Paper/A/2026/EPINOVA–WP–A–2026–01/Greenland as a Structural AI Strategic Node（EPINOVA–WP–A–2026–01）.pdf
@@ -1979,6 +1982,7 @@ docs/epinova-rr-2025-01/index.html
 docs/epinova-rr-2026-001/index.html
 docs/epinova-rr-2026-002/index.html
 docs/epinova-rr-2026-003/index.html
+docs/epinova-rr-2026-004/index.html
 docs/epinova-wp-2025-001/index.html
 docs/epinova-wp-2025-01/index.html
 docs/epinova-wp-a-2026-001/index.html

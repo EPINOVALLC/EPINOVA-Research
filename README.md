@@ -231,6 +231,13 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
 
 ### Policy Briefs
 
+- **EPINOVA-PB-2026-083** (2026-12-28)  
+  **From Military Intervention to Strategic Governance: Escalation Risks, Maritime Trade Spillovers, and Geopolitical Consequences of the Emerging U.S.–Cuba Conflict**  
+  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
+  DOI: [10.67037/epinova.pb.2026.083](https://doi.org/10.67037/epinova.pb.2026.083)  
+  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-83/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-83)  
+  Source PDF: [`EPINOVA-2026-PB-83.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-83/EPINOVA-2026-PB-83.pdf)
+
 - **EPINOVA-PB-2026-082** (2026-12-22)  
   **Who Controls Access to Frontier AI? Platform Power, Public Responsibility, and the Risk of an AI-Privileged Society**  
   Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
@@ -258,13 +265,6 @@ DOI: Temporary archival DOI shown when available; otherwise to be assigned or up
   DOI: [10.67037/epinova.pb.2026.079](https://doi.org/10.67037/epinova.pb.2026.079)  
   Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-79/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-79)  
   Source PDF: [`Beyond SpaceX The Philippines and the Networked Restructuring of Indo-Pacific Strategic Power.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-79/Beyond%20SpaceX%20The%20Philippines%20and%20the%20Networked%20Restructuring%20of%20Indo-Pacific%20Strategic%20Power.pdf)
-
-- **EPINOVA-PB-2026-078** (2026-11-16)  
-  **AI in China's Higher Education: From National Strategy to Educational Value: Faculty Development, Disciplinary Implementation, and the Evidence Needed to Assess Learning**  
-  Publication page: [https://epinova.org/policy-brief-1](https://epinova.org/policy-brief-1)  
-  DOI: [10.67037/epinova.pb.2026.078](https://doi.org/10.67037/epinova.pb.2026.078)  
-  Source folder: [`Policy Brief/2026/EPINOVA–2026–PB-78/`](https://github.com/EPINOVALLC/EPINOVA-Research/tree/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-78)  
-  Source PDF: [`AI in China's Higher Education From National Strategy to Educational Value.pdf`](https://github.com/EPINOVALLC/EPINOVA-Research/blob/main/Policy%20Brief/2026/EPINOVA%E2%80%932026%E2%80%93PB-78/AI%20in%20China%27s%20Higher%20Education%20From%20National%20Strategy%20to%20Educational%20Value.pdf)
 
 ---
 

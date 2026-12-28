@@ -1,0 +1,528 @@
+{
+  "epinova_id": "EPINOVA-PB-2026-083",
+  "record_type": "Publication",
+  "resource_type": "Report",
+  "publication_type": "Policy Brief",
+  "category": "policy-briefs",
+  "publication_series": "EPINOVA Policy Brief Series",
+  "series_code": "PB",
+  "series_number": "2026-083",
+  "title": "From Military Intervention to Strategic Governance",
+  "subtitle": "Escalation Risks, Maritime Trade Spillovers, and Geopolitical Consequences of the Emerging U.S.–Cuba Conflict",
+  "full_title": "From Military Intervention to Strategic Governance: Escalation Risks, Maritime Trade Spillovers, and Geopolitical Consequences of the Emerging U.S.–Cuba Conflict",
+  "title_normalized": "from military intervention to strategic governance escalation risks maritime trade spillovers and geopolitical consequences of the emerging u s cuba conflict",
+  "publication_date": "2026-12-28",
+  "version": "2026-12-28-rev15",
+  "language": "en",
+  "status": "Final",
+  "visibility": "not_verified",
+  "creators": [
+    {
+      "name": "Wu, Shaoyuan",
+      "given_name": "Shaoyuan",
+      "family_name": "Wu",
+      "affiliation": "Global AI Governance and Policy Research Center, EPINOVA LLC",
+      "orcid": "https://orcid.org/0009-0008-0660-8232",
+      "role": "author"
+    }
+  ],
+  "contributors": [],
+  "publisher": "EPINOVA LLC",
+  "publisher_unit": "Global AI Governance and Policy Research Center",
+  "place": "United States",
+  "doi": "https://doi.org/10.67037/epinova.pb.2026.083",
+  "landing_page": "https://publications.epinova.org/epinova-pb-2026-083/",
+  "official_page": "https://epinova.org/policy-brief-1",
+  "alternate_identifiers": [
+    {
+      "identifier": "EPINOVA–2026–PB–83",
+      "scheme": "EPINOVA publication number",
+      "description": "Number printed on the PDF cover"
+    },
+    {
+      "identifier": "EPINOVA-2026-PB-83(2).pdf",
+      "scheme": "Source PDF filename"
+    }
+  ],
+  "description": "This policy brief examines the emerging U.S.–Cuba conflict through the MCCM v3.1-Cuba framework and conditional fiscal scenarios. It compares U.S. policy options, assessing selected military and civilian costs, governance obligations, civilian vulnerability, maritime trade exposure and geopolitical consequences. It distinguishes temporary military control from durable strategic gains and identifies the evidence needed to evaluate policy outcomes.",
+  "short_description": "A comparative assessment of U.S.–Cuba escalation, conditional fiscal exposure, civilian governance and durable strategic outcomes.",
+  "abstract": "This policy brief examines the emerging U.S.–Cuba conflict following the December 28, 2026 strike acknowledged by both governments. It distinguishes official claims from verified evidence, strategic objectives from policy instruments, and temporary military control from durable political and security gains. Using MCCM v3.1-Cuba, it compares provisional pre- and post-strike mechanism profiles without estimating war probabilities. Five conditional 12-month fiscal scenarios and an unpriced nonmilitary comparator examine negotiated settlement, sustained pressure, leadership removal, limited strikes and full-scale war. The analysis assesses selected fiscal exposure, civilian stabilization, governance capacity, commercial and maritime spillovers, regional stability, and international and domestic legal constraints. It emphasizes sensitivity to omitted expenses and transition duration, and the need to assess incremental strategic returns against feasible alternatives. The scenarios are illustrative benchmarks, not forecasts or comprehensive cost estimates; independent model validation remains pending.",
+  "keywords": [
+    "U.S.–Cuba relations",
+    "military intervention",
+    "strategic governance",
+    "conflict escalation",
+    "MCCM",
+    "scenario analysis",
+    "fiscal exposure",
+    "civilian stabilization",
+    "maritime trade",
+    "regional security",
+    "geopolitical competition",
+    "war powers",
+    "Panama Canal"
+  ],
+  "subjects": [
+    "International security",
+    "U.S.–Cuba relations",
+    "Strategic governance",
+    "Conflict system analysis",
+    "Military expenditure",
+    "Civilian stabilization",
+    "Maritime trade and regional stability",
+    "International law and congressional authorization"
+  ],
+  "dates": [
+    {
+      "date": "2026-12-28",
+      "date_type": "Issued",
+      "description": "Publication date printed on cover"
+    },
+    {
+      "date": "2026-12-28T07:00:00-05:00",
+      "date_type": "Evidence cutoff",
+      "description": "Statement and evidence review cutoff in the brief"
+    },
+    {
+      "date": "2026-12-28",
+      "date_type": "Metadata generated",
+      "description": "Generated from the newly supplied 25-page PDF"
+    }
+  ],
+  "license": {
+    "status": "not_specified_in_pdf",
+    "note": "No redistribution license inferred from the PDF."
+  },
+  "files": [
+    {
+      "label": "Download PDF",
+      "filename": "EPINOVA-2026-PB-83.pdf",
+      "source_filename": "EPINOVA-2026-PB-83(2).pdf",
+      "content_type": "application/pdf",
+      "format": "application/pdf",
+      "description": "Full-text 25-page policy brief; canonical publication filename proposed for repository use.",
+      "pages": 25,
+      "sha256": "5ec596af74b0875f04f71462b075f45556aa3d74a38a29c4567ae8313cd303f7",
+      "file_size_bytes": 2291420
+    }
+  ],
+  "repository_url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+  "repository_folder": "Policy Brief/2026/EPINOVA–2026–PB–83",
+  "source_repository": {
+    "platform": "GitHub",
+    "organization": "EPINOVALLC",
+    "repository": "EPINOVA-Research",
+    "url": "https://github.com/EPINOVALLC/EPINOVA-Research",
+    "archive_status": "not_verified",
+    "notes": "Expected repository location inherited from the supplied template; no upload or website deployment performed or verified."
+  },
+  "series_information": {
+    "series_name": "EPINOVA Policy Brief Series on AI Governance, Strategic Competition, Geopolitics, and Emerging Security",
+    "series_code": "PB",
+    "series_number": "2026-083"
+  },
+  "methodology": {
+    "framework_name": "MCCM v3.1-Cuba; comparative strategic outcome and conditional fiscal assessment",
+    "research_design": "Evidence-bounded comparative analysis of an emerging conflict system; archived direction-adjusted mechanism comparisons, conditional first-year expenditure benchmarks, deterministic sensitivity and break-even analysis, scenario-based commercial exposure, and governance and legal analysis.",
+    "evidence_cutoff": "2026-12-28T07:00:00-05:00",
+    "baseline_cutoff": "2026-12-27T16:15:00-05:00",
+    "scoring_snapshot": "v0.3 date-only cutoff, preserved; later statements reviewed separately",
+    "mechanisms": 35,
+    "domains": 10,
+    "direction_reversed": [
+      "LC",
+      "NSI",
+      "EET",
+      "SCI",
+      "WJC",
+      "DRI",
+      "MLI"
+    ],
+    "matched_nonwithheld": {
+      "count": 25,
+      "pre_mean": 0.6773,
+      "post_mean": 0.7177
+    },
+    "matched_archival": {
+      "count": 33,
+      "pre_mean": 0.6107,
+      "post_mean": 0.6444
+    },
+    "reassessed": 9,
+    "carried_forward": 24,
+    "evidence_withheld": 8,
+    "missing": [
+      "MSDI",
+      "MDF"
+    ],
+    "post_missing_only_bounds": [
+      0.6075,
+      0.6647
+    ],
+    "visual_high_score_threshold": 0.85,
+    "threshold_interpretation": "Inherited visualization convention, not a calibrated risk threshold.",
+    "scenario_horizon_months": 12,
+    "limitations": "Provisional analyst estimates; no calibrated aggregate or war probabilities. Fiscal scopes differ and omit actual strike expenditure, comprehensive occupation, major reconstruction, long-term care and agreement implementation. F0 and failure branches remain unpriced.",
+    "research_status": "Internal descriptive and conditional arithmetic analysis; independent model validation pending."
+  },
+  "ctcc_evidence_gates": [],
+  "propositions": [],
+  "case_evidence_stages": [],
+  "energy_buffer_measurements": [],
+  "scenario_matrix": {
+    "unit": "USD billion except export exposure in USD million",
+    "horizon_months": 12,
+    "scope": "Selected central modeled incremental costs, not actual expenditure or complete comparable budgets. F0 is unpriced.",
+    "us_civilian_funding_share": 0.5,
+    "scenarios": [
+      {
+        "code": "A",
+        "option": "Negotiated Security Settlement and Drawdown",
+        "selected_military_bn": 0.08,
+        "us_civilian_share_bn": 0,
+        "selected_us_cost_bn": 0.08,
+        "adverse_increase_bn": 0.94,
+        "export_exposure_m": [
+          0,
+          0
+        ],
+        "political_commitments": "0 of 4"
+      },
+      {
+        "code": "B",
+        "option": "Sustained Military Pressure",
+        "selected_military_bn": 1.02,
+        "us_civilian_share_bn": 0,
+        "selected_us_cost_bn": 1.02,
+        "adverse_increase_bn": 0.67,
+        "export_exposure_m": [
+          30,
+          48
+        ],
+        "political_commitments": "1 of 4"
+      },
+      {
+        "code": "C",
+        "option": "Leadership Removal",
+        "selected_military_bn": 0.46,
+        "us_civilian_share_bn": 0.33,
+        "selected_us_cost_bn": 0.79,
+        "adverse_increase_bn": 1.77,
+        "export_exposure_m": [
+          129,
+          207
+        ],
+        "political_commitments": "2 of 4"
+      },
+      {
+        "code": "D",
+        "option": "Limited Military Strikes",
+        "selected_military_bn": 1.08,
+        "us_civilian_share_bn": 0.11,
+        "selected_us_cost_bn": 1.19,
+        "adverse_increase_bn": 1.38,
+        "export_exposure_m": [
+          60,
+          96
+        ],
+        "political_commitments": "1 of 4"
+      },
+      {
+        "code": "E",
+        "option": "Full-Scale War",
+        "selected_military_bn": 55.5,
+        "us_civilian_share_bn": 1.33,
+        "selected_us_cost_bn": 56.83,
+        "adverse_increase_bn": 3.5,
+        "export_exposure_m": [
+          387,
+          620
+        ],
+        "political_commitments": "3–4 of 4"
+      },
+      {
+        "code": "F0",
+        "option": "Existing Nonmilitary Policy (Unpriced Comparator)",
+        "selected_military_bn": null,
+        "us_civilian_share_bn": null,
+        "selected_us_cost_bn": null,
+        "adverse_increase_bn": null,
+        "export_exposure_m": null,
+        "political_commitments": null
+      }
+    ]
+  },
+  "key_findings": [
+    "Both governments acknowledge the December 28 strike; alleged threat, damage and effectiveness remain incompletely established.",
+    "MCCM records provisional changes in mechanism scores, not estimated probabilities or policy rankings.",
+    "A year of additional deployment costs approximately $1.02 billion at the reference incremental rate; a 30-day drawdown avoids about $938 million in deployment costs, excluding agreement costs.",
+    "The selected central leadership-removal scenario costs about $230 million less than sustained pressure; omitted expenses or extended stabilization can reverse the comparison.",
+    "The Iran-scale first-year war stress test is $56.83 billion before comprehensive occupation, reconstruction and long-term care; it is not a Cuba war budget.",
+    "Durable security and political gains depend on institutional viability, legitimacy and verifiable commitments; territorial control alone does not establish net strategic benefit.",
+    "Regional humanitarian, migration and trade exposure require separate verification; illustrative commercial exposure is not realized loss."
+  ],
+  "policy_recommendations": [
+    "U.S. executive branch: establish verifiable objectives, assess threat and strike effects independently, test reciprocal restraint and lawful phased relief, and compare prospective alternatives.",
+    "U.S. Congress: require case-specific legal and fiscal justification, authorization, funding, review, termination conditions and separate justification for territorial administration.",
+    "Cuban authorities: clarify negotiable security commitments, safeguard essential services and civil liberties, and preserve administrative continuity and locally legitimate processes.",
+    "CARICOM and regional governments: coordinate consent-based mediation, verification and regional contingency responses.",
+    "China and Russia: support reciprocal restraint, lawful economic engagement and mutually accepted security restrictions.",
+    "UN agencies, donors and financial partners: maintain impartial humanitarian access and condition additional stabilization financing on transparent delivery, service continuity and shared funding."
+  ],
+  "decision_triggers": [
+    {
+      "question": "Should a military commitment be extended?",
+      "required_evidence": "Verified incremental security benefit, applicable legal authority, prospective cost, readiness, civilian effects and alternatives.",
+      "status": "Conditional; no ranking assigned."
+    },
+    {
+      "question": "Is transition support sustainable?",
+      "required_evidence": "Local legitimacy, institutional continuity, services, fiscal capacity, burden sharing and a viable handover.",
+      "status": "Unresolved."
+    },
+    {
+      "question": "Has escalation disrupted regional trade or migration?",
+      "required_evidence": "Documented freight, insurance, port, reception and rescue data relative to appropriate baselines.",
+      "status": "Exposure scenarios only."
+    }
+  ],
+  "related_works": [
+    {
+      "relation": "IsPartOf",
+      "identifier": "https://epinova.org/policy-brief-1",
+      "scheme": "URL",
+      "resource_type": "Publication series",
+      "description": "EPINOVA Policy Brief Series"
+    },
+    {
+      "relation": "IsSupplementedBy",
+      "identifier": "PB83_Reproducible_2026-12-28_rev15.zip",
+      "scheme": "Archive filename",
+      "resource_type": "Research data and code",
+      "description": "Companion replication archive identified on p.6; no public URL established in the PDF."
+    }
+  ],
+  "references": [
+    "Agence France-Presse. (2026a, December 18). Cuba’s GDP to fall 12% in 2026 under U.S. pressure: Economy minister. https://www.afp.com/en/cubas-gdp-fall-12-2026-under-us-pressure-economy-minister",
+    "Agence France-Presse. (2026b, December 27). Wave of U.S. military aircraft positioning near Cuba: AFP analysis. https://www.afp.com/en/wave-us-military-aircraft-positioning-near-cuba-afp-analysis",
+    "Associated Press. (2026, October 28). Iran war’s cost to American taxpayers grows to an estimated $47.1 billion. https://apnews.com/article/81d781a54149709d1ca6754d2aab78bc",
+    "Balima, H., Lagerborg, A., & Weaver, E. (2026, April 8). Wars impose lasting economic costs, while more defense spending means hard choices. International Monetary Fund. https://www.imf.org/en/Blogs/Articles/2026/04/08/wars-impose-lasting-economic-costs-while-more-defense-spending-means-hard-choices",
+    "Bozmoski, M. F. (2026, December 23). Why Trump can’t count on a Venezuela model for Cuba. Atlantic Council. https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
+    "Cancian, M. F., & Park, C. H. (2026, January 20). Ongoing military operations around Venezuela cost $31 million per day—$2.8 million is unbudgeted. Center for Strategic and International Studies. https://www.csis.org/analysis/ongoing-military-operations-around-venezuela-cost-31-million-day-28-million-unbudgeted",
+    "Caribbean Community. (2026, December 27). Statement by the Conference of Heads of Government on the latest developments on the situation in the Republic of Cuba. Statement reproduced by Times Caribbean Online. https://timescaribbeanonline.com/statement-by-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-the-latest-developmentson-the-situation-in-the-republic-of-cuba/",
+    "CiberCuba. (2026a, December 23). Tourism in Cuba plummets by 67% until November: Only 30,745 visitors at the start of the high season. https://en.cibercuba.com/noticias/2026-12-23-u1-e199894-s27061-nid349026-turismo-cuba-hunde-67-noviembre-solo-30745",
+    "CiberCuba. (2026b, December 26). Apagones en Cuba: Afectación máxima de 1.387 MW. https://www.cibercuba.com/apagones/2026/12/26/",
+    "CiberCuba. (2026c, December 26). Parte del SEN: Prevé 1.260 MW de afectación en pico. https://www.cibercuba.com/apagones/sen/partes/2026/12/26/",
+    "CiberCuba. (2026d, December 27). Parte del SEN: prevé 1.400 MW de afectación en el pico [UNE bulletin reproduction]. https://www.cibercuba.com/apagones/sen/partes/2026/12/27/",
+    "CiberCuba Editorial Team. (2026, March 11). Carlos Saladrigas: Stabilizing Cuba will cost between 6 billion and 10 billion dollars and would take between 2 and 4 years. CiberCuba. https://en.cibercuba.com/noticias/2026-03-11-u1-e2-s27061-nid322818-carlos-saladrigas-reconstruir-cuba-costara-6000-10000",
+    "Commander, Navy Region Southeast. (n.d.). Naval Station Guantanamo Bay: Mission and vision. U.S. Navy. https://cnrse.cnic.navy.mil/installations/ns-guantanamo-bay/about/mission-and-vision/",
+    "Congressional Budget Office. (2026, September 15). Estimating the cost of combat operations against Iran. https://www.cbo.gov/publication/62756",
+    "Congressional Research Service. (2011, March 30). Operation Odyssey Dawn (Libya): Background and issues for Congress (R41725). EveryCRSReport. https://www.everycrsreport.com/files/20110330_R41725_bb82159244743cdcd092ea840833f4ac98a4d92d.html",
+    "Congressional Research Service. (2026, November 30). Venezuela’s post-Maduro political transition and U.S. policy (R49186). EveryCRSReport. https://www.everycrsreport.com/reports/R49186.html",
+    "Economist/YouGov. (2026, December 18–21). The Economist/YouGov poll [Toplines, questions 49–51]. https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_8EPEXZa.pdf",
+    "EFE. (2026, January 19). Cuba recibirá 30.000 toneladas de arroz de China. https://efe.com/economia/2026-01-19/cuba-china-arroz/",
+    "EPINOVA. (2026a, December 26). MCCM-2026-US-CUBA-01: Frozen case-scoring package [Archived research data and code]. Internal research archive.",
+    "EPINOVA. (2026b, December 27). MCCM v3.1-Cuba v0.2: Recomputed case and evidence ledger [Archived research data and code]. Internal research archive.",
+    "EPINOVA. (2026c, December 27). PB-USC-2026-01 v2.9: Evidence review and replication files [Internal research data and code]. Internal research archive.",
+    "EPINOVA. (2026d, December 27). PB-USC-2026-01 v3.0: Five U.S. policy scenarios for Cuba [Assumptions, computations, and sensitivity tests]. Internal research archive.",
+    "EPINOVA. (2026e, December 27). PB-USC-2026-01 v3.1: Incremental benefits and the cost of continued control [Sensitivity calculations]. Internal research archive.",
+    "EPINOVA. (2026f, December 28). MCCM v3.1-Cuba v0.3: Provisional post-intervention reassessment, comparative mechanism scores, and evidence ledger [Internal research data and code]. Internal research archive.",
+    "Federal Aviation Administration. (2026a, December 25). ATCSCC advisory 008: Flow-constrained area routing requirement. https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12252026&advn=8",
+    "Federal Aviation Administration. (2026b, December 27). ATCSCC advisory 024: Flow-constrained area routing requirement. https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12272026&advn=24",
+    "Freeman, W. (2026, September 21). Inside Cuba’s mass exodus: How losing a quarter of the population has changed the island. Council on Foreign Relations. https://www.cfr.org/articles/inside-cubas-mass-exodus-how-losing-a-quarter-of-the-population-has-changed-the-island",
+    "Funaiole, M. P., Hart, B., Bermudez, J. S., Jr., & Powers-Riggs, A. (2026, June 18). New activity at possible Chinese intelligence facilities in Cuba. Center for Strategic and International Studies. https://www.csis.org/analysis/new-activity-possible-chinese-intelligence-facilities-cuba",
+    "Grenier, G. J., & Lai, Q. (2026). The 2026 FIU Cuba Poll: How Cuban Americans in South Florida view U.S. policies toward Cuba, critical national issues and the upcoming elections. Florida International University. https://ics.fiu.edu/research/fiu-cuba-poll/2026_cuba_poll.pdf",
+    "Gungor, Y. (2026, December 27). Cuban president thanks international, US supporters for solidarity against military threats. Anadolu Agency. https://www.aa.com.tr/en/americas/cuban-president-thanks-international-us-supporters-for-solidarity-against-military-threats/4172712",
+    "Hernandez-Roy, C., Cancian, M. F., & Ziemer, H. (2026, June 3). The next Caribbean crisis? Assessing U.S. military options toward Cuba. Center for Strategic and International Studies. https://www.csis.org/analysis/next-caribbean-crisis-assessing-us-military-options-toward-cuba",
+    "Homestead, H., & Kavanagh, J. (2026, April 23). Budgetary costs of U.S. military operations in Venezuela, the Caribbean, and the Eastern Pacific, August 1, 2025–March 31, 2026. Costs of War, Brown University. https://costsofwar.watson.brown.edu/paper/boatstrikes_venezuela",
+    "International Committee of the Red Cross. (2004, August 4). Occupation and international humanitarian law: Questions and answers. https://www.icrc.org/en/article/occupation-international-humanitarian-law-questions",
+    "Klein, J., & Rosen, L. W. (2026, December 2). U.S.–Cuba policy: Selected issues in the 119th Congress and policy outlook (R49526). Congressional Research Service. https://www.everycrsreport.com/reports/R49526.html",
+    "Latin American and Caribbean Energy Organization. (2026). Panorama energético de América Latina y el Caribe 2026 (Cuba, p. 98). https://www.olacde.org/wp-content/uploads/2026/12/Panorama-2025-2026_final.pdf#page=100",
+    "Lead Inspector General. (2026). Operation Epic Fury: Lead Inspector General report to the United States Congress, July 1–September 30, 2026 (p. 3). https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+    "Mazzetti, M., Pager, T., Barnes, J. E., Schmitt, E., Kurmanaev, A., & Nicas, J. (2026, December 11). U.S. escalates pressure on Cuban leadership: Accept exile or risk invasion. The New York Times (via The Philadelphia Inquirer). https://www.inquirer.com/news/nation-world/trump-cuba-leaders-exile-20261211.html",
+    "McCracken, F. (2026, December 24). Panetta on idea of Cuba strikes: It “doesn’t make a hell of a lot of sense”. The Hill (via AOL). https://www.aol.com/articles/panetta-idea-cuba-strikes-doesn-133516000.html",
+    "Ministry of Foreign Affairs of the People’s Republic of China. (2026, December 25). Foreign Ministry spokesperson Guo Jiakun’s regular press conference. https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261225_12086533.html",
+    "NBC6, Lee, M., & Amiri, F. (2026, December 23). Russia warns U.S. over possible military action in Cuba. NBC 6 South Florida / Associated Press. https://www.nbcmiami.com/news/local/cuba/russia-warns-u-s-over-possible-military-action-in-cuba/3903994/",
+    "Panama Canal Authority. (2026a, February). Annual report 2025 (p. 47). https://pancanal.com/wp-content/uploads/2026/02/Informe-2025Eng.pdf#page=49",
+    "Panama Canal Authority. (2026b, December 26). The Panama Canal announces draft adjustment as part of its operational water strategy. https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+    "Reuters. (2026a, March 31). Russian oil tanker begins discharging cargo in Cuba’s Matanzas terminal. Investing.com. https://www.investing.com/news/commodities-news/russian-oil-tanker-enters-anchorage-of-cubas-matanzas-port-ship-data-says-4590123",
+    "Reuters. (2026b, December 27). U.S. Democrats, some Republicans warn against Trump attack on Cuba. https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+    "Reuters. (2026c, December 28). Trump says US struck military targets in Cuba, destroyed weapons. https://www.reuters.com/world/us/trump-says-us-struck-military-targets-cuba-destroyed-weapons-2026-12-28/",
+    "Reuters. (2026d, December 28). Cuba’s Diaz-Canel rejects US justification for strike, says military ready to respond. https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/",
+    "Rodríguez, A., Toropin, K., & Janetsky, M. (2026, December 28). Trump says US has launched strikes on Cuba in a major escalation. Associated Press. https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916",
+    "Rueda, M. (2026, December 26). Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba. WLRN (Associated Press). https://www.wlrn.org/light/americas/2026-12-26/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba",
+    "Sherritt International Corporation. (2026, November 16). Sherritt reports third quarter 2026 results. https://sherritt.com/sherritt-reports-third-quarter-2026-results/",
+    "Speck, M. (2026, December 16). The high cost of delaying Venezuela’s transition. Center for Strategic and International Studies. https://www.csis.org/analysis/high-cost-delaying-venezuelas-transition",
+    "Trump, D. J. (2026, December 24). Remarks during Santa NORAD calls at Mar-a-Lago [Transcript]. Roll Call. https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-santa-norad-tracking-calls-mar-a-lago-december-24-2026/",
+    "U.S. Bureau of Labor Statistics. (2011, April 15). Consumer Price Index — March 2011. https://www.bls.gov/news.release/archives/cpi_04152011.pdf",
+    "U.S. Bureau of Labor Statistics. (2026, December 10). Consumer Price Index — November 2026. https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "U.S. Census Bureau. (2026). Trade in goods with Cuba [Monthly data, January–October 2026]. https://www.census.gov/foreign-trade/balance/c2390.html",
+    "U.S. Department of Justice. (2026, May 20). United States unseals superseding indictment charging Raul Castro and five Castro regime co-defendants for 1996 shoot-down of Brothers to the Rescue aircraft. https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co",
+    "U.S. Department of State. (2023, April 12). U.S.–Cuba migration talks held April 12 in Washington. https://2021-2025.state.gov/u-s-cuba-migration-talks-held-april-12-in-washington/",
+    "U.S. International Trade Commission. (2016, April 18). U.S. exports of agricultural, manufactured goods to Cuba could increase if U.S. trade restrictions were lifted, but significant Cuban barriers to foreign trade and investment would remain (News Release 16-040). https://www.usitc.gov/press_room/news_release/2016/er0418ll582.htm",
+    "United Nations. (1945). Charter of the United Nations (Arts. 2, 39–42, 51). https://www.un.org/en/about-us/un-charter/full-text",
+    "United Nations. (2026, December 15). Pablo Ruiz Hiebra on the humanitarian situation on the ground [Automatic press-conference transcript]. https://transcripts.un.org/en/asset/k1g/k1g2yur0ry",
+    "United Nations Office for the Coordination of Humanitarian Affairs. (2026, March 27). Latin America and the Caribbean weekly situation update as of 27 March 2026. https://www.unocha.org/publications/report/cuba/latin-america-caribbean-weekly-situation-update-27-march-2026",
+    "United States Code. (n.d.-a). 22 U.S.C. § 6032: Enforcement of the economic embargo of Cuba. https://uscode.house.gov/us/usc/t22/s6032/",
+    "United States Code. (n.d.-b). 22 U.S.C. § 6064: Termination of the economic embargo of Cuba. https://uscode.house.gov/us/usc/t22/s6064/",
+    "United States Code. (n.d.-c). 22 U.S.C. § 6065: Requirements and factors for determining transition government. https://uscode.house.gov/us/usc/119-118/t22/s6065/",
+    "United States Code. (n.d.-d). 50 U.S.C. §§ 1542–1544: Consultation, reporting, and congressional action. https://uscode.house.gov/us/usc/t50/chapter33.html",
+    "VOA News. (2026, December 26). Pentagon official to VOA: Military movements near Cuba “routine”. https://www.voanews.com/a/pentagon-official-to-voa-military-movements-near-cuba-routine/8240355.html",
+    "White House. (2025a, February 4). National Security Presidential Memorandum/NSPM-2. https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/",
+    "White House. (2025b, November). National security strategy of the United States of America (pp. 15–17). https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+    "White House. (2026a, January 29). Executive Order 14380: Addressing threats to the United States by the government of Cuba. https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/",
+    "White House. (2026b, February 20). Executive Order 14389: Ending certain tariff actions (sec. 1). https://www.whitehouse.gov/wp-content/uploads/2026/02/eo-14389.pdf",
+    "White House. (2026c, May 1). Executive Order 14404: Imposing sanctions on those responsible for repression in Cuba and for threats to United States national security and foreign policy. https://www.whitehouse.gov/presidential-actions/2026/05/imposing-sanctions-on-those-responsible-for-repression-in-cuba-and-for-threats-to-united-states-national-security-and-foreign-policy/",
+    "Wilkinson, B. (2026, December 27). Caribbean nations offer to mediate as tensions between U.S., Cuba escalate. Associated Press (via Los Angeles Times). https://www.latimes.com/world-nation/story/2026-12-27/caribbean-nations-offer-to-mediate-as-tensions-between-u-s-cuba-escalate",
+    "Wu, S. (2026, September 21). MCCM v3.0: Integrated conflict-system architecture for pressure, conditional connectivity, reconstitution, and strategic optionality [White paper, version 3.0.0, working draft]. Global AI Governance and Policy Research Center, EPINOVA LLC."
+  ],
+  "recommended_citation": "Wu, S. (2026). From military intervention to strategic governance: Escalation risks, maritime trade spillovers, and geopolitical consequences of the emerging U.S.–Cuba conflict (Policy Brief No. EPINOVA–2026–PB–83). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.083",
+  "citation_apa": "Wu, S. (2026). From military intervention to strategic governance: Escalation risks, maritime trade spillovers, and geopolitical consequences of the emerging U.S.–Cuba conflict (Policy Brief No. EPINOVA–2026–PB–83). Global AI Governance and Policy Research Center, EPINOVA LLC. https://doi.org/10.67037/epinova.pb.2026.083",
+  "short_citation": "Wu (2026), From Military Intervention to Strategic Governance, EPINOVA–2026–PB–83.",
+  "figures": [
+    {
+      "number": "Figure 1",
+      "title": "Cuba’s Electricity Shortfall as a Share of Demand, December 26–27, 2026",
+      "pages": [
+        5
+      ],
+      "description": "Observed morning and forecast evening shortfalls as shares of demand."
+    },
+    {
+      "number": "Figure 2",
+      "title": "MCCM–35 Comparative Assessment of the U.S.–Cuba Conflict System Before and After the December 28 Strike",
+      "pages": [
+        7
+      ],
+      "description": "Direction-adjusted provisional radar profiles, missing and evidence-withheld mechanisms explicitly distinguished."
+    },
+    {
+      "number": "Figure 3",
+      "title": "Fiscal Break-Even Duration of Civilian Stabilization After Leadership Removal",
+      "pages": [
+        13
+      ],
+      "description": "Conditional break-even comparisons against sustained pressure under alternative U.S. civilian funding shares."
+    }
+  ],
+  "tables": [
+    {
+      "number": "Table 1",
+      "title": "Selected First-Year Fiscal, Commercial, and Political Exposure",
+      "pages": [
+        11
+      ],
+      "description": "Five selected cost scenarios and unpriced F0 comparator."
+    },
+    {
+      "number": "Table 2",
+      "title": "Selected First-Year U.S. Expenditure Under Alternative Assumptions",
+      "pages": [
+        12
+      ],
+      "description": "Lower, central and higher military and financing assumptions."
+    },
+    {
+      "number": "Table 3",
+      "title": "Additional Selected Expenditure Under Adverse Assumptions",
+      "pages": [
+        14
+      ],
+      "description": "Conditional adverse-cost increases, not worst-case losses."
+    },
+    {
+      "number": "Table 4",
+      "title": "U.S. Export Exposure and Political Commitments by Policy Option",
+      "pages": [
+        16
+      ],
+      "description": "Scenario-assumed disruption days and unweighted political commitments; gross exposure, not realized losses."
+    }
+  ],
+  "appendices": [],
+  "measurement_rules": {
+    "evidence": "Distinguish official claims, observed events, attributed reports, hypotheses and conditional estimates.",
+    "mccm": "Direction-adjusted scores have mechanism-specific semantics; no score mean or radar area constitutes a calibrated risk indicator. Missingness differs from event-based zero.",
+    "fiscal": "Use original scope and scenario clock; actual strike expense unverified. Do not sum overlapping pathways or infer total costs.",
+    "trade": "Gross shipment exposure is not realized economic loss; illustrative surcharges are different measures.",
+    "governance": "Distinguish leadership change, territorial control, local legitimacy and durable strategic returns.",
+    "legal": "Legal requirements are independent constraints and are not offset by favorable financial estimates."
+  },
+  "funding": {
+    "statement": "No publication-specific funding acknowledgment identified in the supplied PDF.",
+    "funders": [],
+    "awards": []
+  },
+  "software": {
+    "statement": "The PDF identifies PB83_Reproducible_2026-12-28_rev15.zip as its companion archive. The archive is not embedded in the submitted PDF.",
+    "repository_url": ""
+  },
+  "conference": null,
+  "journal": null,
+  "thesis": null,
+  "disclaimer": "This publication is based on publicly available information, official documents, relevant research, and the author’s independent analysis. It does not represent the official views of any government, institution, or organization discussed. The findings and recommendations are intended solely for independent research and policy discussion and do not constitute legal, regulatory, or professional advice.",
+  "metadata_source": {
+    "source_file": "EPINOVA-2026-PB-83(2).pdf",
+    "source_type": "PDF",
+    "extraction_method": "PyMuPDF page text, native metadata, page mapping and bibliography enumeration; wrapped URL text joined and unique embedded-link extensions checked. SHA-256 calculated on original source bytes. PB–81 JSON field schema used as template.",
+    "schema_template": "metadata(3).json (PB–81; publication-specific values not inherited)",
+    "created_by": "EPINOVA LLC",
+    "created_date": "2026-12-28",
+    "last_updated": "2026-12-28",
+    "notes": "25 physical pages; three figures, four tables, 72 bibliography entries (18/19/18/17 on pp.22–25). Rev15 designation inherited from companion archive and previous master. The source PDF is unchanged. ORCID and series-level URLs inherited from the same author/institution template; DOI supplied on cover. Crossref confirmation was reported by the author; external resolution, original-reference completeness and public repository status not independently verified.",
+    "reference_url_repairs_from_embedded_links": []
+  },
+  "pdf_metadata": {
+    "title": "From Military Intervention to Strategic Governance: Escalation Risks, Maritime Trade Spillovers, and Geopolitical Consequences of the Emerging U.S.–Cuba Conflict",
+    "author": "Shaoyuan Wu",
+    "subject": "U.S.–Cuba conflict: strategic objectives, fiscal exposure, governance and regional spillovers",
+    "keywords": "U.S.–Cuba Conflict; Military Intervention; Strategic Governance; Conflict Escalation; Regime Change; Fiscal Sustainability; Maritime Security; Geopolitical Risk; Strategic Power Conversion; Caribbean Security; MCCM; Panama Canal.",
+    "creator": "Microsoft® PowerPoint® 2024",
+    "producer": "Microsoft® PowerPoint® 2024",
+    "creation_date": "D:20261228075219-05'00'",
+    "modification_date": "D:20261228075219-05'00'",
+    "pages": 25,
+    "sha256": "5ec596af74b0875f04f71462b075f45556aa3d74a38a29c4567ae8313cd303f7",
+    "file_size_bytes": 2291420,
+    "file_format": "PDF 1.7",
+    "source_filename": "EPINOVA-2026-PB-83(2).pdf",
+    "xmp_present": true
+  },
+  "crossref": {
+    "status": "registered_author_reported",
+    "doi": "10.67037/epinova.pb.2026.083",
+    "deposit_ready": true,
+    "crossref_url": "https://publications.epinova.org/epinova-pb-2026-083/",
+    "crossref_doi_suffix": "epinova.pb.2026.083",
+    "record_type": "report",
+    "registration_status": "Author-reported Crossref confirmation; provider log and live resolution not independently verified."
+  },
+  "datacite": {
+    "status": "not_verified_for_this_publication",
+    "doi": "",
+    "deposit_ready": false,
+    "resource_type_general": "Text",
+    "resource_type": "Policy Brief"
+  },
+  "orcid": {
+    "put_code": "",
+    "source": "",
+    "record_date": ""
+  },
+  "crossref_deposit": {
+    "deposit_method": "Crossref Web Deposit Form",
+    "web_deposit_form_version": "1.12.9",
+    "record_type_selected": "Report",
+    "report_deposit_type": "Report",
+    "submission_status": "registered_author_reported",
+    "confirmation_status": "confirmed_by_email_author_reported",
+    "deposit_xml_file": "",
+    "registered_doi": "10.67037/epinova.pb.2026.083",
+    "registered_doi_url": "https://doi.org/10.67037/epinova.pb.2026.083",
+    "registered_url": "https://publications.epinova.org/epinova-pb-2026-083/",
+    "registration_date": null,
+    "registration_agency": "Crossref",
+    "reference_deposit_status": "not_confirmed",
+    "reference_count_in_pdf": 72
+  }
+}
